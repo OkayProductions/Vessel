@@ -1,0 +1,142 @@
+[gd_scene load_steps=22 format=3 uid="uid://wfnuoe54gfie"]
+
+[ext_resource type="Script" uid="uid://fqn8fwdchygx" path="res://character_select.gd" id="1_lb8x7"]
+[ext_resource type="Texture2D" uid="uid://cdvncspkted6e" path="res://Assets/Character Select/Character Select_20260302194320.jpg" id="2_03uj1"]
+[ext_resource type="Script" uid="uid://btl1gg37w07p4" path="res://left_arrow_button.gd" id="3_q0j51"]
+[ext_resource type="Texture2D" uid="uid://jk40iinkcnxa" path="res://Assets/Character Select/Character Select_20260302203646.png" id="4_ce6yi"]
+[ext_resource type="Script" uid="uid://bwp0gldeoutks" path="res://right_arrow_button.gd" id="5_qp4uv"]
+[ext_resource type="Texture2D" uid="uid://bodaelgwpxpqi" path="res://Assets/Character Select/Character Select_20260302203637.png" id="6_roljd"]
+[ext_resource type="Script" uid="uid://cn87s3ob8sw1" path="res://select_levri.gd" id="7_mkiyc"]
+[ext_resource type="Texture2D" uid="uid://divd4hf1x8p3f" path="res://Assets/Character Select/Character Select_20260302194357.png" id="8_6hrvr"]
+[ext_resource type="Texture2D" uid="uid://b2a3jvk3ipkpk" path="res://Assets/Character Select/Character Select_20260302194655.png" id="9_aveud"]
+[ext_resource type="Script" uid="uid://dcks35dbse3h4" path="res://select_lyx.gd" id="10_03uj1"]
+[ext_resource type="Texture2D" uid="uid://bongcspidv7xx" path="res://Assets/Character Select/Character Select_20260302194404.png" id="10_gycqm"]
+[ext_resource type="Texture2D" uid="uid://q0ae1vpdhepj" path="res://Assets/Character Select/Character Select_20260302194624.png" id="11_puhab"]
+[ext_resource type="Script" uid="uid://cdus4koshcwv7" path="res://battle_button.gd" id="12_4bii4"]
+[ext_resource type="Texture2D" uid="uid://bqg0xyk82d4ap" path="res://Assets/Character Select/Character Select_20260302195214.png" id="13_5ffgd"]
+[ext_resource type="Texture2D" uid="uid://digw0xw3j6xi7" path="res://Assets/Character Select/Character Select_20260302203609.png" id="14_px54l"]
+[ext_resource type="Texture2D" uid="uid://clrak7oq3pgiw" path="res://Assets/Character Select/Character Select_20260302203447.png" id="15_db7kw"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hkdro"]
+size = Vector2(206, 219)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_b1gye"]
+size = Vector2(210, 216)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jqf11"]
+size = Vector2(330, 1038)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qku3p"]
+size = Vector2(341, 982)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wrvxb"]
+size = Vector2(465.5, 166)
+
+[node name="Character Select" type="Node2D"]
+script = ExtResource("1_lb8x7")
+
+[node name="Background" type="Sprite2D" parent="."]
+texture = ExtResource("2_03uj1")
+centered = false
+metadata/_edit_lock_ = true
+
+[node name="Levri PFP" type="Sprite2D" parent="."]
+visible = false
+texture = ExtResource("9_aveud")
+centered = false
+
+[node name="Lyx PFP" type="Sprite2D" parent="."]
+visible = false
+texture = ExtResource("11_puhab")
+centered = false
+
+[node name="Left Arrow" type="Area2D" parent="."]
+script = ExtResource("3_q0j51")
+
+[node name="Left Press" type="Sprite2D" parent="Left Arrow"]
+visible = false
+texture = ExtResource("4_ce6yi")
+centered = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Left Arrow"]
+position = Vector2(682, 256.5)
+shape = SubResource("RectangleShape2D_hkdro")
+
+[node name="Timer" type="Timer" parent="Left Arrow"]
+wait_time = 0.1
+one_shot = true
+
+[node name="Right Arrow" type="Area2D" parent="."]
+script = ExtResource("5_qp4uv")
+
+[node name="Right Press" type="Sprite2D" parent="Right Arrow"]
+visible = false
+texture = ExtResource("6_roljd")
+centered = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Right Arrow"]
+position = Vector2(1265, 256)
+shape = SubResource("RectangleShape2D_b1gye")
+
+[node name="Timer" type="Timer" parent="Right Arrow"]
+wait_time = 0.1
+
+[node name="Select Levri" type="Area2D" parent="."]
+script = ExtResource("7_mkiyc")
+
+[node name="Levri" type="Sprite2D" parent="Select Levri"]
+texture = ExtResource("8_6hrvr")
+centered = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Select Levri"]
+position = Vector2(974, 567)
+shape = SubResource("RectangleShape2D_jqf11")
+
+[node name="Select Lyx" type="Area2D" parent="."]
+visible = false
+script = ExtResource("10_03uj1")
+
+[node name="Lyx" type="Sprite2D" parent="Select Lyx"]
+texture = ExtResource("10_gycqm")
+centered = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Select Lyx"]
+position = Vector2(970.5, 595)
+shape = SubResource("RectangleShape2D_qku3p")
+
+[node name="Battle Button" type="Area2D" parent="."]
+script = ExtResource("12_4bii4")
+
+[node name="Battle" type="Sprite2D" parent="Battle Button"]
+texture = ExtResource("13_5ffgd")
+centered = false
+
+[node name="Battle Press" type="Sprite2D" parent="Battle Button"]
+visible = false
+texture = ExtResource("14_px54l")
+centered = false
+
+[node name="Warning" type="Sprite2D" parent="Battle Button"]
+visible = false
+texture = ExtResource("15_db7kw")
+centered = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Battle Button"]
+position = Vector2(1754.75, 1028)
+shape = SubResource("RectangleShape2D_wrvxb")
+
+[node name="Button Timer" type="Timer" parent="Battle Button"]
+wait_time = 3.0
+
+[node name="Warning Timer" type="Timer" parent="Battle Button"]
+wait_time = 0.1
+
+[connection signal="permissiongranted" from="." to="Battle Button" method="_on_character_select_permissiongranted"]
+[connection signal="next" from="Left Arrow" to="." method="_on_left_arrow_next"]
+[connection signal="timeout" from="Left Arrow/Timer" to="Left Arrow" method="_on_timer_timeout"]
+[connection signal="next" from="Right Arrow" to="." method="_on_right_arrow_next"]
+[connection signal="timeout" from="Right Arrow/Timer" to="Right Arrow" method="_on_timer_timeout"]
+[connection signal="LevriPFP" from="Select Levri" to="." method="_on_select_levri_levri_pfp"]
+[connection signal="LyxPFP" from="Select Lyx" to="." method="_on_select_lyx_lyx_pfp"]
+[connection signal="timeout" from="Battle Button/Button Timer" to="Battle Button" method="_on_button_timer_timeout"]
+[connection signal="timeout" from="Battle Button/Warning Timer" to="Battle Button" method="_on_warning_timer_timeout"]
