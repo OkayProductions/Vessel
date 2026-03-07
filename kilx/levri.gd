@@ -5,6 +5,7 @@ var myturn := true
 
 signal waityourturn
 signal youturn
+signal levriturnover
 
 func _ready():
 	connect("mouse_entered", Callable(self, "_on_mouse_entered"))
@@ -47,6 +48,8 @@ func _on_spells_royalorder_over() -> void:
 	$LevriIdle.show()
 	$LevriIdle.play()
 	myturn = true
+	emit_signal("youturn")
+	emit_signal("levriturnover")
 
 func _on_strike_strike() -> void:
 	$LevriIdle.hide()
@@ -57,6 +60,8 @@ func _on_spells_strike_over() -> void:
 	$LevriIdle.show()
 	$LevriIdle.play()
 	myturn = true
+	emit_signal("youturn")
+	emit_signal("levriturnover")
 
 func _on_rip_rip() -> void:
 	$LevriIdle.hide()
@@ -67,6 +72,8 @@ func _on_spells_rip_over() -> void:
 	$LevriIdle.show()
 	$LevriIdle.play()
 	myturn = true
+	emit_signal("youturn")
+	emit_signal("levriturnover")
 
 func _on_rush_rush() -> void:
 	$LevriIdle.hide()
@@ -77,6 +84,8 @@ func _on_spells_rush_over() -> void:
 	$LevriIdle.show()
 	$LevriIdle.play()
 	myturn = true
+	emit_signal("youturn")
+	emit_signal("levriturnover")
 
 func _on_guard_guard() -> void:
 	$LevriIdle.hide()
@@ -87,3 +96,5 @@ func _on_spells_guard_over() -> void:
 	$LevriIdle.show()
 	$LevriIdle.play()
 	myturn = true
+	emit_signal("youturn")
+	emit_signal("levriturnover")

@@ -33,4 +33,9 @@ func _on_button_timer_timeout() -> void:
 
 func _on_warning_timer_timeout() -> void:
 	$"Battle Press".hide()
-	# insert fade to black here
+	$BlackFade.show()
+	$BlackFade.play()
+	
+	await $BlackFade.animation_finished
+	if is_inside_tree():
+		get_tree().change_scene_to_file("res://arena_1.tscn")

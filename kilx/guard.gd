@@ -3,6 +3,7 @@ extends Area2D
 var inside := false
 var info := false
 var shown := false
+var turn := true
 
 signal guard
 
@@ -25,5 +26,15 @@ func _process(_delta):
 	else:
 		$Sprite2D.hide()
 	
-	if Input.is_action_just_pressed("Interact") and inside and shown:
+	if Input.is_action_just_pressed("Interact") and inside and shown and turn:
 		emit_signal("guard")
+
+
+func _on_turns_levri_turn() -> void:
+	turn = false
+
+func _on_turns_lyx_turn() -> void:
+	turn = true
+
+func _on_turns_flame_claw_turn() -> void:
+	turn = false

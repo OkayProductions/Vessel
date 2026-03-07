@@ -24,6 +24,6 @@ func _on_select_levri_levri_pfp() -> void:
 func _on_select_lyx_lyx_pfp() -> void:
 	$"Lyx PFP".show()
 
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	if $"Levri PFP".visible and $"Lyx PFP".visible:
 		emit_signal("permissiongranted")

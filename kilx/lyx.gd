@@ -5,6 +5,7 @@ var myturn := true
 
 signal waityourturn
 signal youturn
+signal lyxturnover
 
 func _ready():
 	connect("mouse_entered", Callable(self, "_on_mouse_entered"))
@@ -47,6 +48,8 @@ func _on_spells_guard_over() -> void:
 	$LyxIdle.show()
 	$LyxIdle.play()
 	myturn = true
+	emit_signal("youturn")
+	emit_signal("lyxturnover")
 
 func _on_heavy_guard_heavyguard() -> void:
 	$LyxIdle.hide()
@@ -57,6 +60,8 @@ func _on_spells_heavyguard_over() -> void:
 	$LyxIdle.show()
 	$LyxIdle.play()
 	myturn = true
+	emit_signal("youturn")
+	emit_signal("lyxturnover")
 
 func _on_aid_aid() -> void:
 	$LyxIdle.hide()
@@ -67,6 +72,8 @@ func _on_spells_aid_over() -> void:
 	$LyxIdle.show()
 	$LyxIdle.play()
 	myturn = true
+	emit_signal("youturn")
+	emit_signal("lyxturnover")
 
 func _on_giver_giver() -> void:
 	$LyxIdle.hide()
@@ -77,3 +84,5 @@ func _on_spells_giver_over() -> void:
 	$LyxIdle.show()
 	$LyxIdle.play()
 	myturn = true
+	emit_signal("youturn")
+	emit_signal("lyxturnover")
