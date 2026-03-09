@@ -56,3 +56,20 @@ func _on_giver_giver() -> void:
 	$LyxAttack.hide()
 	$Giver.hide()
 	emit_signal("giver_over")
+
+
+func _on_lyx_lyxguarddown() -> void:
+	$Guard.stop()
+	$Guard.hide()
+
+func _on_turns_guardofflyx() -> void:
+	$Guard.stop()
+	$Guard.hide()
+
+func _on_levri_heavyguarddown() -> void:
+	$"Heavy Guard".stop()
+	$"Heavy Guard".hide()
+
+func _on_turns_heavyguardofflyx() -> void:
+	$"Heavy Guard".stop()
+	$"Heavy Guard".hide()

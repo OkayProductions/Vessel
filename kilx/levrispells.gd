@@ -57,6 +57,7 @@ func _on_rush_rush() -> void:
 	$LevriAttack.hide()
 	$Rush.hide()
 	emit_signal("rush_over")
+	print("spell finished")
 
 func _on_guard_guard() -> void:
 	$LevriAttack.show()
@@ -70,3 +71,20 @@ func _on_guard_guard() -> void:
 	$LevriAttack.hide()
 	$Guard.play("Guard")
 	emit_signal("guard_over")
+
+signal burnstatusover
+
+func _on_turns_burnstatus() -> void:
+	$Rip.show()
+	$Rip.play("default")
+	await $Rip.animation_finished
+	$Rip.hide()
+	emit_signal("burnstatusover")
+
+func _on_levri_gaurddown() -> void:
+	$Guard.stop()
+	$Guard.hide()
+
+func _on_turns_guardoff() -> void:
+	$Guard.stop()
+	$Guard.hide()

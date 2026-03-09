@@ -28,6 +28,30 @@ func _process(_delta):
 			emit_signal("waityourturn")
 	else:
 		pass
+	
+	if health >= 99:
+		$LyxHealthBar.play("100")
+	if health >= 89 and health <= 99:
+		$LyxHealthBar.play("90")
+	if health >= 79 and health <= 89:
+		$LyxHealthBar.play("80")
+	if health >= 69 and health <= 79:
+		$LyxHealthBar.play("70")
+	if health >= 59 and health <= 69:
+		$LyxHealthBar.play("60")
+	if health >= 49 and health <= 59:
+		$LyxHealthBar.play("50")
+	if health >= 39 and health <= 49:
+		$LyxHealthBar.play("40")
+	if health >= 29 and health <= 39:
+		$LyxHealthBar.play("30")
+	if health >= 19 and health <= 29:
+		$LyxHealthBar.play("20")
+	if health >= 9 and health <= 19:
+		$LyxHealthBar.play("10")
+	if health <= 9:
+		$LyxHealthBar.play("0")
+		pass
 
 func _on_levri_waityourturn() -> void: 
 	myturn = false
@@ -50,6 +74,7 @@ func _on_spells_guard_over() -> void:
 	myturn = true
 	emit_signal("youturn")
 	emit_signal("lyxturnover")
+	guard = true
 
 func _on_heavy_guard_heavyguard() -> void:
 	$LyxIdle.hide()
@@ -86,3 +111,38 @@ func _on_spells_giver_over() -> void:
 	myturn = true
 	emit_signal("youturn")
 	emit_signal("lyxturnover")
+	health -= 10
+
+# Damage intake starts here
+signal lyxguarddown
+
+var health := 100
+var guard := false
+
+func _on_spells_lyxfire_over() -> void:
+	if guard:
+		guard = false
+		emit_signal("lyxguarddown")
+	else:
+		health -= 30
+
+func _on_spells_lyxburn_over() -> void:
+	if guard:
+		guard = false
+		emit_signal("lyxguarddown")
+	else:
+		health -= 10
+
+func _on_spells_fcburnstatusover() -> void:
+	if guard:
+		guard = false
+		emit_signal("lyxguarddown")
+	else:
+		health -= 10
+
+func _on_turns_guardofflyx() -> void:
+	guard = false
+
+
+func _on_spells_fcburnstatusoverlyx() -> void:
+	pass # Replace with function body.

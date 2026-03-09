@@ -83,3 +83,28 @@ func _on_flame_claw_cauterize() -> void:
 	$Cauterize.hide()
 	emit_signal("cauterize_over")
 	emit_signal("showidle")
+
+signal fcburnstatusover
+signal fcburnstatusoverlyx
+
+func _on_turns_fcburnstatus() -> void:
+	$"Burn (Levri)".show()
+	$"Burn (Levri)".play("default")
+	await $"Burn (Levri)".animation_finished
+	$"Burn (Levri)".hide()
+	emit_signal("fcburnstatusover")
+
+func _on_turns_fcburnstatuslyx() -> void:
+	$"Burn (Lyx)".show()
+	$"Burn (Lyx)".play("default")
+	await $"Burn (Lyx)".animation_finished
+	$"Burn (Lyx)".hide()
+	emit_signal("fcburnstatusoverlyx")
+
+
+func _on_flame_claw_missed() -> void:
+	$Smoke.show()
+	$Smoke.play("default")
+	
+	await $Smoke.animation_finished
+	$Smoke.hide()

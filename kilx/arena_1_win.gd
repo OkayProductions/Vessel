@@ -1,0 +1,8 @@
+extends Node2D
+
+func _ready():
+	$"Victory 1".play()
+	
+	await $"Victory 1".animation_finished
+	$Fadetoblack.show()
+	$Fadetoblack.play()

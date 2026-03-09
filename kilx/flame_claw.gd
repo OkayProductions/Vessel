@@ -7,6 +7,8 @@ signal waityourturn
 signal youturn
 signal flameclawturnover
 
+signal flameclawdeath
+
 func _ready():
 	connect("mouse_entered", Callable(self, "_on_mouse_entered"))
 	connect("mouse_exited", Callable(self, "_on_mouse_exited"))
@@ -28,6 +30,32 @@ func _process(_delta):
 			emit_signal("waityourturn")
 	else:
 		pass
+	
+	
+	if health >= 99:
+		$FlameClawHealthBar.play("100")
+	if health >= 89 and health <= 99:
+		$FlameClawHealthBar.play("90")
+	if health >= 79 and health <= 89:
+		$FlameClawHealthBar.play("80")
+	if health >= 69 and health <= 79:
+		$FlameClawHealthBar.play("70")
+	if health >= 59 and health <= 69:
+		$FlameClawHealthBar.play("60")
+	if health >= 49 and health <= 59:
+		$FlameClawHealthBar.play("50")
+	if health >= 39 and health <= 49:
+		$FlameClawHealthBar.play("40")
+	if health >= 29 and health <= 39:
+		$FlameClawHealthBar.play("30")
+	if health >= 19 and health <= 29:
+		$FlameClawHealthBar.play("20")
+	if health >= 9 and health <= 19:
+		$FlameClawHealthBar.play("10")
+	if health <= 9:
+		$FlameClawHealthBar.play("0")
+		emit_signal("flameclawdeath")
+		queue_free()
 
 func _on_spells_showidle() -> void:
 	$FlameClawIdle.show()
@@ -90,3 +118,106 @@ func _on_spells_levriburn_over() -> void:
 
 func _on_spells_cauterize_over() -> void:
 	emit_signal("flameclawturnover")
+	health += 10
+	emit_signal("statusbegone")
+
+# Damage intake starts here
+signal statusbegone
+var health := 100
+
+signal missed
+var miss := false
+
+func smoke_trait():
+	var random_float = randf()
+	
+	if random_float < 0.25:
+		pass
+	elif random_float < 0.50:
+		pass
+	elif random_float < 0.75:
+		pass
+	else:
+		miss = true
+
+func _on_spells_strike_over() -> void:
+	for i in range(1):
+		smoke_trait()
+	if miss:
+		emit_signal("missed")
+		miss = false
+	else:
+		if doubledamage:
+			health -= 40
+		else:
+			health -= 20
+			print(health)
+
+signal ripmissed
+
+func _on_spells_rip_over() -> void:
+	for i in range(1):
+		smoke_trait()
+	if miss:
+		emit_signal("missed")
+		miss = false
+		emit_signal("ripmissed")
+	else:
+		if doubledamage:
+			health -= 20
+		else:
+			health -= 10
+			print(health)
+
+func _on_spells_burnstatusover() -> void:
+	health -= 10
+	print(health)
+
+
+func _on_spells_rush_over() -> void:
+	for i in range(1):
+		smoke_trait()
+	if miss:
+		emit_signal("missed")
+		miss = false
+	else:
+		for i in range(1):
+			print("spell hits")
+			rush_damage()
+
+func rush_damage():
+	var random_float = randf()
+	var damagedone := false
+	
+	if damagedone:
+		damagedone = false
+		pass
+	else:
+		if random_float < 0.25:
+			if doubledamage:
+				health -= 20
+				damagedone = true
+			else:
+				health -= 10
+				print(health)
+				damagedone = true
+		elif random_float < 0.50:
+			health -= 20
+			print(health)
+			damagedone = true
+		elif random_float < 0.75:
+			health -= 30
+			print(health)
+			damagedone = true
+		elif random_float < 1:
+			health -= 40
+			print(health)
+			damagedone = true
+
+var doubledamage := false
+
+func _on_levri_infernosdesperationtrait() -> void:
+	doubledamage = true
+
+func _on_levri_idtraitstop() -> void:
+	doubledamage = false
