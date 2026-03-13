@@ -28,7 +28,6 @@ func _process(_delta):
 	
 	if Input.is_action_just_pressed("Interact") and inside and shown and turn:
 		emit_signal("rush")
-		print("spell selected")
 
 
 func _on_turns_lyx_turn() -> void:

@@ -32,7 +32,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("5_v4lmf")
 }, {
-"duration": 1.0,
+"duration": 24.0,
 "texture": ExtResource("6_wyyil")
 }],
 "loop": false,

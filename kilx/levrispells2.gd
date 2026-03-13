@@ -1,10 +1,104 @@
 extends Node2D
 
+signal idlehide
+signal lyxnotyourturn
+
 signal royalorder_over
-signal strike_over
-signal rip_over
-signal rush_over
+signal strikezap_over
+signal strikevortex_over
+signal ripzap_over
+signal ripvortex_over
+signal rushzap_over
+signal rushvortex_over
 signal guard_over
+
+func _process(_delta):
+	if strikezap:
+		strikezap = false
+		emit_signal("idlehide")
+		$LevriAttack.show()
+		$LevriAttack.play()
+		await $LevriAttack.animation_finished
+		$StrikeZap.show()
+		$StrikeZap.play("default")
+		
+		await $StrikeZap.animation_finished
+		$LevriAttack.stop()
+		$LevriAttack.hide()
+		$StrikeZap.hide()
+		emit_signal("strikezap_over")
+	if strikevortex:
+		strikevortex = false
+		emit_signal("idlehide")
+		$LevriAttack.show()
+		$LevriAttack.play()
+		await $LevriAttack.animation_finished
+		$StrikeVortex.show()
+		$StrikeVortex.play("default")
+		
+		await $StrikeVortex.animation_finished
+		$LevriAttack.stop()
+		$LevriAttack.hide()
+		$StrikeVortex.hide()
+		emit_signal("strikevortex_over")
+	
+	if ripzap:
+		ripzap = false
+		emit_signal("idlehide")
+		$LevriAttack.show()
+		$LevriAttack.play()
+		await $LevriAttack.animation_finished
+		$RipZap.show()
+		$RipZap.play("default")
+		
+		await $RipZap.animation_finished
+		$LevriAttack.stop()
+		$LevriAttack.hide()
+		$RipZap.hide()
+		emit_signal("ripzap_over")
+	if ripvortex:
+		ripvortex = false
+		emit_signal("idlehide")
+		$LevriAttack.show()
+		$LevriAttack.play()
+		await $LevriAttack.animation_finished
+		$RipVortex.show()
+		$RipVortex.play("default")
+		
+		await $RipVortex.animation_finished
+		$LevriAttack.stop()
+		$LevriAttack.hide()
+		$RipVortex.hide()
+		emit_signal("ripvortex_over")
+	
+	if rushzap:
+		rushzap = false
+		emit_signal("idlehide")
+		$LevriAttack.show()
+		$LevriAttack.play()
+		await $LevriAttack.animation_finished
+		$RushZap.show()
+		$RushZap.play("default")
+		
+		await $RushZap.animation_finished
+		$LevriAttack.stop()
+		$LevriAttack.hide()
+		$RushZap.hide()
+		emit_signal("rushzap_over")
+	if rushvortex:
+		rushvortex = false
+		emit_signal("idlehide")
+		$LevriAttack.show()
+		$LevriAttack.play()
+		await $LevriAttack.animation_finished
+		$RushVortex.show()
+		$RushVortex.play("default")
+		
+		await $RushVortex.animation_finished
+		$LevriAttack.stop()
+		$LevriAttack.hide()
+		$RushVortex.hide()
+		emit_signal("rushvortex_over")
 
 func _on_royal_order_royalorder() -> void:
 	$LevriAttack.show()
@@ -19,45 +113,38 @@ func _on_royal_order_royalorder() -> void:
 	$"Royal Order".hide()
 	emit_signal("royalorder_over")
 
+signal choose
+var strikezap := false
+var strikevortex := false
 func _on_strike_strike() -> void:
-	$LevriAttack.show()
-	$LevriAttack.play()
-	await $LevriAttack.animation_finished
-	$Strike.show()
-	$Strike.play("default")
-	
-	await $Strike.animation_finished
-	$LevriAttack.stop()
-	$LevriAttack.hide()
-	$Strike.hide()
-	emit_signal("strike_over")
+	emit_signal("choose")
+	emit_signal("lyxnotyourturn")
+func _on_ptsd_zapchosen() -> void:
+	strikezap = true
+func _on_ptsd_vortexchosen() -> void:
+	strikevortex = true
 
+signal chooserip
+var ripzap := false
+var ripvortex := false
 func _on_rip_rip() -> void:
-	$LevriAttack.show()
-	$LevriAttack.play()
-	await $LevriAttack.animation_finished
-	$Rip.show()
-	$Rip.play("default")
-	
-	await $Rip.animation_finished
-	$LevriAttack.stop()
-	$LevriAttack.hide()
-	$Rip.hide()
-	emit_signal("rip_over")
+	emit_signal("chooserip")
+	emit_signal("lyxnotyourturn")
+func _on_ptsd_ripzapchosen() -> void:
+	ripzap = true
+func _on_ptsd_ripvortexchosen() -> void:
+	ripvortex = true
 
+signal chooserush
+var rushzap := false
+var rushvortex := false
 func _on_rush_rush() -> void:
-	$LevriAttack.show()
-	$LevriAttack.play()
-	await $LevriAttack.animation_finished
-	$Rush.show()
-	$Rush.play("default")
-	
-	await $Rush.animation_finished
-	$LevriAttack.stop()
-	$LevriAttack.hide()
-	$Rush.hide()
-	emit_signal("rush_over")
-	print("spell finished")
+	emit_signal("chooserush")
+	emit_signal("lyxnotyourturn")
+func _on_ptsd_rushzapchosen() -> void:
+	rushzap = true
+func _on_ptsd_rushvortexchosen() -> void:
+	rushvortex = true
 
 func _on_guard_guard() -> void:
 	$LevriAttack.show()
@@ -72,15 +159,6 @@ func _on_guard_guard() -> void:
 	$Guard.play("Guard")
 	emit_signal("guard_over")
 
-signal burnstatusover
-
-func _on_turns_burnstatus() -> void:
-	$Rip.show()
-	$Rip.play("default")
-	await $Rip.animation_finished
-	$Rip.hide()
-	emit_signal("burnstatusover")
-
 func _on_levri_gaurddown() -> void:
 	$Guard.stop()
 	$Guard.hide()
@@ -88,3 +166,20 @@ func _on_levri_gaurddown() -> void:
 func _on_turns_guardoff() -> void:
 	$Guard.stop()
 	$Guard.hide()
+
+signal burnstatusoverzap
+signal burnstatusovervortex
+
+func _on_turns_zapburnstatus() -> void:
+	$RipZap.show()
+	$RipZap.play("default")
+	await $RipZap.animation_finished
+	$RipZap.hide()
+	emit_signal("burnstatusoverzap")
+
+func _on_turns_vortexburnstatus() -> void:
+	$RipVortex.show()
+	$RipVortex.play("default")
+	await $RipVortex.animation_finished
+	$RipVortex.hide()
+	emit_signal("burnstatusovervortex")

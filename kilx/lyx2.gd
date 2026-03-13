@@ -57,7 +57,12 @@ func _on_levri_waityourturn() -> void:
 	myturn = false
 func _on_levri_youturn() -> void:
 	myturn = true
-
+func _on_spells_lyxnotyourturn() -> void:
+	myturn = false
+func _on_ptsd_waityourturn() -> void:
+	myturn = false
+func _on_ptsd_youturn() -> void:
+	myturn = true
 
 func _on_guard_guard() -> void:
 	$LyxIdle.hide()
@@ -117,3 +122,17 @@ var guard := false
 
 func _on_turns_guardofflyx() -> void:
 	guard = false
+
+func _on_spells_shocklyx_over() -> void:
+	if guard:
+		guard = false
+		emit_signal("lyxguarddown")
+	else:
+		health -= 20
+
+func _on_spells_breathlesslyx_over() -> void:
+	if guard:
+		guard = false
+		emit_signal("lyxguarddown")
+	else:
+		health -= 20

@@ -67,6 +67,10 @@ func _on_lyx_waityourturn() -> void:
 	myturn = false
 func _on_lyx_youturn() -> void:
 	myturn = true
+func _on_ptsd_waityourturn() -> void:
+	myturn = false
+func _on_ptsd_youturn() -> void:
+	myturn = true
 
 signal infernosdesperationtrait
 signal idtraitstop
@@ -85,7 +89,11 @@ func vampirism_trait():
 			pass
 		else:
 			health += 10
-		
+
+func _on_spells_idlehide() -> void:
+	$LevriIdle.hide()
+	$LevriIdle.stop()
+
 func _on_royal_order_royalorder() -> void:
 	$LevriIdle.hide()
 	$LevriIdle.stop()
@@ -98,11 +106,18 @@ func _on_spells_royalorder_over() -> void:
 	emit_signal("youturn")
 
 func _on_strike_strike() -> void:
-	$LevriIdle.hide()
-	$LevriIdle.stop()
 	$LevriInfo.hide()
 	myturn = false
-func _on_spells_strike_over() -> void:
+func _on_spells_strikezap_over() -> void:
+	$LevriIdle.show()
+	$LevriIdle.play()
+	myturn = true
+	emit_signal("youturn")
+	emit_signal("levriturnover")
+	
+	for i in range(1):
+		vampirism_trait()
+func _on_spells_strikevortex_over() -> void:
 	$LevriIdle.show()
 	$LevriIdle.play()
 	myturn = true
@@ -113,11 +128,18 @@ func _on_spells_strike_over() -> void:
 		vampirism_trait()
 
 func _on_rip_rip() -> void:
-	$LevriIdle.hide()
-	$LevriIdle.stop()
 	$LevriInfo.hide()
 	myturn = false
-func _on_spells_rip_over() -> void:
+func _on_spells_ripzap_over() -> void:
+	$LevriIdle.show()
+	$LevriIdle.play()
+	myturn = true
+	emit_signal("youturn")
+	emit_signal("levriturnover")
+	
+	for i in range(1):
+		vampirism_trait()
+func _on_spells_ripvortex_over() -> void:
 	$LevriIdle.show()
 	$LevriIdle.play()
 	myturn = true
@@ -128,11 +150,18 @@ func _on_spells_rip_over() -> void:
 		vampirism_trait()
 
 func _on_rush_rush() -> void:
-	$LevriIdle.hide()
-	$LevriIdle.stop()
 	$LevriInfo.hide()
 	myturn = false
-func _on_spells_rush_over() -> void:
+func _on_spells_rushzap_over() -> void:
+	$LevriIdle.show()
+	$LevriIdle.play()
+	myturn = true
+	emit_signal("youturn")
+	emit_signal("levriturnover")
+	
+	for i in range(1):
+		vampirism_trait()
+func _on_spells_rushvortex_over() -> void:
 	$LevriIdle.show()
 	$LevriIdle.play()
 	myturn = true
@@ -185,3 +214,24 @@ func _on_spells_giver_over() -> void:
 		health = 100
 	else:
 		health += 10
+
+# Damage yay
+func _on_spells_shocklevri_over() -> void:
+	if guard:
+		guard = false
+		emit_signal("gaurddown")
+	elif heavyguard:
+		heavyguard = false
+		emit_signal("heavyguarddown")
+	else:
+		health -= 20
+
+func _on_spells_breathlesslevri_over() -> void:
+	if guard:
+		guard = false
+		emit_signal("gaurddown")
+	elif heavyguard:
+		heavyguard = false
+		emit_signal("heavyguarddown")
+	else:
+		health -= 20

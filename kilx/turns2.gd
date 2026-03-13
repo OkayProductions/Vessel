@@ -2,11 +2,13 @@ extends Node2D
 
 signal lyx
 signal levri
-signal enemy
+signal zap
+signal vortex
 
 signal LyxTurn
 signal LevriTurn
-signal enemyturn
+signal ZapTurn
+signal VortexTurn
 
 func _on_arena_2_start() -> void:
 	emit_signal("lyx")
@@ -35,7 +37,21 @@ func _on_levri() -> void:
 		await $LevriTurn.animation_finished
 		$LevriTurn.hide()
 
-# Insert "enemy" here
+func _on_zap() -> void:
+	$ZapTurn.show()
+	$ZapTurn.play()
+	
+	await $ZapTurn.animation_finished
+	$ZapTurn.hide()
+	emit_signal("ZapTurn")
+
+func _on_vortex() -> void:
+	$VortexTurn.show()
+	$VortexTurn.play()
+	
+	await $VortexTurn.animation_finished
+	$VortexTurn.hide()
+	emit_signal("VortexTurn")
 
 
 func _on_lyx_lyxturnover() -> void:
@@ -46,14 +62,23 @@ func _on_lyx_lyxturnover() -> void:
 func _on_levri_levriturnover() -> void:
 	$"Turn hesitate".start()
 	await $"Turn hesitate".timeout
-	emit_signal("enemy")
+	emit_signal("zap")
 
-func _on_enemy_enemyturnover() -> void:
+func _on_ptsd_zapturnover() -> void:
 	$"Turn hesitate".start()
 	await $"Turn hesitate".timeout
-	if burn >= 1 and burn <= 2:
-		emit_signal("burnstatus")
-		burn += 1
+	if zapburn >= 1 and zapburn <= 2:
+		emit_signal("zapburnstatus")
+		zapburn += 1
+	else:
+		emit_signal("vortex")
+
+func _on_ptsd_vortexturnover() -> void:
+	$"Turn hesitate".start()
+	await $"Turn hesitate".timeout
+	if vortexburn >= 1 and vortexburn <= 2:
+		emit_signal("vortexburnstatus")
+		vortexburn += 1
 	else:
 		emit_signal("lyx")
 	
@@ -63,20 +88,35 @@ func _on_enemy_enemyturnover() -> void:
 		emit_signal("guardofflyx")
 	if lyxheavyguardon:
 		emit_signal("heavyguardofflyx")
+	
+	if zapshield >= 1:
+		zapshield += 1
+		print(zapshield)
+	if zapshield >= 3:
+		emit_signal("zapshieldoff")
+		print("zapshieldoff")
+	
+	if vortexshield >= 1:
+		vortexshield += 1
+		print(vortexshield)
+	if vortexshield >= 3:
+		emit_signal("vortexshieldoff")
+		print("vortexshieldoff")
+
+var royalorder := false
 
 func _on_spells_royalorder_over() -> void:
+	royalorder = true
 	$"Turn hesitate".start()
 	await $"Turn hesitate".timeout
-	if burn >= 1 and burn <= 2:
-		emit_signal("burnstatus")
-		burn += 1
+	if zapburn >= 1 and zapburn <= 2:
+		emit_signal("zapburnstatus")
+		zapburn += 1
+	if vortexburn >= 1 and vortexburn <= 2:
+		emit_signal("vortexburnstatus")
+		vortexburn += 1
 	else:
 		emit_signal("lyx")
-	
-	if lyxguardon:
-		emit_signal("guardofflyx")
-	if lyxheavyguardon:
-		emit_signal("heavyguardofflyx")
 
 # Lyx
 signal guardofflyx
@@ -109,22 +149,51 @@ func efficient_trait():
 			efficienttrait = true
 
 # Levri
-signal burnstatus
+signal zapburnstatus
+signal vortexburnstatus
 signal guardoff
 
-var burn := 0
+var zapburn := 0
+var vortexburn := 0
 var levriguardon := false
 
-func _on_spells_rip_over() -> void:
-	burn = 0
-	burn += 1
+func _on_spells_ripzap_over() -> void:
+	zapburn = 0
+	zapburn += 1
+func _on_spells_ripvortex_over() -> void:
+	vortexburn = 0
+	vortexburn += 1
 
-func _on_spells_burnstatusover() -> void:
-	$"Turn hesitate".start()
-	await $"Turn hesitate".timeout
-	emit_signal("lyx")
+func _on_spells_burnstatusoverzap() -> void:
+	if royalorder:
+		pass
+	else:
+		$"Turn hesitate".start()
+		await $"Turn hesitate".timeout
+		emit_signal("vortex")
+
+func _on_spells_burnstatusovervortex() -> void:
+	if royalorder:
+		pass
+	else:
+		$"Turn hesitate".start()
+		await $"Turn hesitate".timeout
+		emit_signal("lyx")
 
 func _on_spells_guard_over() -> void:
 	levriguardon = true
 
 # Enemy
+signal zapshieldoff
+signal vortexshieldoff
+
+var zapshield := 0
+var vortexshield := 0
+
+func _on_spells_static_over() -> void:
+	zapshield = 0
+	zapshield += 1
+
+func _on_spells_incorporeal_over() -> void:
+	vortexshield = 0
+	vortexshield += 1
