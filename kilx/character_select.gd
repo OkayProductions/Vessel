@@ -2,6 +2,10 @@ extends Node2D
 
 signal permissiongranted
 
+func _ready():
+	$"Select Lyx/LyxIdle".play()
+	$"Select Levri/LevriIdle".play()
+
 func _on_left_arrow_next() -> void:
 	if $"Select Levri".visible:
 		$"Select Levri".hide()

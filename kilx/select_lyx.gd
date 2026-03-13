@@ -20,3 +20,7 @@ func _on_mouse_exited():
 func _process(_delta):
 	if Input.is_action_just_pressed("Interact") and inside:
 		emit_signal("LyxPFP")
+		$"LyxIdle/Blue Flash".show()
+		$"LyxIdle/Blue Flash".play()
+		await $"LyxIdle/Blue Flash".animation_finished
+		$"LyxIdle/Blue Flash".hide()
