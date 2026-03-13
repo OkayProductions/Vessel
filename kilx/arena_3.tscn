@@ -1,7 +1,9 @@
-[gd_scene load_steps=278 format=3 uid="uid://b0b0ww7wj7b4w"]
+[gd_scene load_steps=299 format=3 uid="uid://b0b0ww7wj7b4w"]
 
+[ext_resource type="Script" uid="uid://daq8hohabaapg" path="res://arena_3.gd" id="1_07wxd"]
 [ext_resource type="Texture2D" uid="uid://cewblhig652um" path="res://Assets/Arena 3/Ballroom_20260310233739.jpg" id="1_o0nvp"]
 [ext_resource type="Texture2D" uid="uid://gilnuskag6ys" path="res://Assets/Arena 3/Ballroom_20260310233750.png" id="2_qthxc"]
+[ext_resource type="Script" uid="uid://cgmou5bvnvluy" path="res://levri3.gd" id="4_13f7t"]
 [ext_resource type="Texture2D" uid="uid://cdvvoeswqoxyr" path="res://Assets/Levri/Health Bar_20260303155456.png" id="4_upute"]
 [ext_resource type="Texture2D" uid="uid://cle1c12ox305v" path="res://Assets/Levri/Health Bar_20260303155452.png" id="5_2qi68"]
 [ext_resource type="Texture2D" uid="uid://b7efc7yd4jeau" path="res://Assets/Levri/Health Bar_20260303155416.png" id="6_bws5a"]
@@ -13,17 +15,25 @@
 [ext_resource type="Texture2D" uid="uid://lmjfxf38hmlr" path="res://Assets/Levri/Health Bar_20260303155430.png" id="12_yae87"]
 [ext_resource type="Texture2D" uid="uid://cmvsrndfmjd76" path="res://Assets/Levri/Health Bar_20260303155425.png" id="13_poold"]
 [ext_resource type="Texture2D" uid="uid://53qtfmpk2gf" path="res://Assets/Levri/Health Bar_20260303155422.png" id="14_dpjay"]
+[ext_resource type="Script" uid="uid://cnohocoebh762" path="res://levri_info3.gd" id="16_e1bqw"]
 [ext_resource type="Texture2D" uid="uid://dry8th5jdhucl" path="res://Assets/Levri/Spell Cards_20260303132315.png" id="16_hm8i5"]
 [ext_resource type="Texture2D" uid="uid://brw2nfky25h81" path="res://Assets/Levri/Spell Cards_20260303132345.png" id="18_1f7jt"]
+[ext_resource type="Script" uid="uid://c754882hfwcvn" path="res://levritraits3.gd" id="18_hdpki"]
+[ext_resource type="Script" uid="uid://d33o8xm22o5p2" path="res://royal_order3.gd" id="20_me0wy"]
 [ext_resource type="Texture2D" uid="uid://bqb7wa3i4m6eg" path="res://Assets/Levri/Spell Cards_20260303132353.png" id="20_p2rbc"]
+[ext_resource type="Script" uid="uid://cd31w4jtu2pxp" path="res://strike3.gd" id="22_3lvtr"]
 [ext_resource type="Texture2D" uid="uid://d1af02r63mh38" path="res://Assets/Levri/Spell Cards_20260303132401.png" id="22_kqae0"]
 [ext_resource type="Texture2D" uid="uid://dfyjxmx3nkecr" path="res://Assets/Levri/Spell Cards_20260303132513.png" id="24_bx8dj"]
+[ext_resource type="Script" uid="uid://5ikvp4t2ppae" path="res://rip3.gd" id="24_rh5bf"]
 [ext_resource type="Texture2D" uid="uid://ca8t1unf2feks" path="res://Assets/Levri/Spell Cards_20260303132521.png" id="26_13gqv"]
+[ext_resource type="Script" uid="uid://cpopdbwpqw448" path="res://rush3.gd" id="26_px0el"]
+[ext_resource type="Script" uid="uid://pr3r8dtq7r8a" path="res://levriguard3.gd" id="28_wnf3i"]
 [ext_resource type="Texture2D" uid="uid://bpnsta06luqsm" path="res://Assets/Levri/Spell Cards_20260303132527.png" id="28_y6iu0"]
 [ext_resource type="Texture2D" uid="uid://g3cmfae7jjn" path="res://Assets/Levri/Levri Idle_20260304084300.png" id="29_iiws5"]
 [ext_resource type="Texture2D" uid="uid://b2dtuyr3nw7qs" path="res://Assets/Levri/Levri Idle_20260304084303.png" id="30_geedh"]
 [ext_resource type="Texture2D" uid="uid://pik15i4878ei" path="res://Assets/Levri/Levri Idle_20260304084307.png" id="31_ap0g3"]
 [ext_resource type="Texture2D" uid="uid://llv6rh6sg1na" path="res://Assets/Levri/Levri Idle_20260304084257.png" id="32_d73ui"]
+[ext_resource type="Script" uid="uid://dk1ag8xkiyvel" path="res://levrispells3.gd" id="34_f4ymb"]
 [ext_resource type="Texture2D" uid="uid://gxn1gg6t1spd" path="res://Assets/Levri/Levri Attack_20260304185548.png" id="34_w1kkt"]
 [ext_resource type="Texture2D" uid="uid://besvbjejp1ix" path="res://Assets/Levri/Levri Attack_20260304185551.png" id="35_uk21x"]
 [ext_resource type="Texture2D" uid="uid://cek6sg4gg1o07" path="res://Assets/Levri/Levri Attack_20260304185554.png" id="36_syopw"]
@@ -55,6 +65,7 @@
 [ext_resource type="Texture2D" uid="uid://d4gta3r8n04ht" path="res://Assets/Levri/Guard_20260305201045.png" id="62_8bn64"]
 [ext_resource type="Texture2D" uid="uid://7y643704syx4" path="res://Assets/Levri/Guard_20260305201048.png" id="63_5x01p"]
 [ext_resource type="Texture2D" uid="uid://df33b2q8sghjx" path="res://Assets/Lyx/Health Bar_20260303155342.png" id="65_nw631"]
+[ext_resource type="Script" uid="uid://cxax4ekeunn82" path="res://lyx3.gd" id="65_uslra"]
 [ext_resource type="Texture2D" uid="uid://bgqfhpoh3lles" path="res://Assets/Lyx/Health Bar_20260303155338.png" id="66_dqdm7"]
 [ext_resource type="Texture2D" uid="uid://bmoqnjasvr6p8" path="res://Assets/Lyx/Health Bar_20260303155306.png" id="67_oiuiy"]
 [ext_resource type="Texture2D" uid="uid://b5xxc12if27x2" path="res://Assets/Lyx/Health Bar_20260303155335.png" id="68_2od7u"]
@@ -66,15 +77,23 @@
 [ext_resource type="Texture2D" uid="uid://ctpvmcpfgexgh" path="res://Assets/Lyx/Health Bar_20260303155313.png" id="74_srk8c"]
 [ext_resource type="Texture2D" uid="uid://cqwfwd0ceals1" path="res://Assets/Lyx/Health Bar_20260303155309.png" id="75_lysex"]
 [ext_resource type="Texture2D" uid="uid://dom82nv14u07t" path="res://Assets/Lyx/Untitled780_20260303122926.png" id="77_aibh7"]
+[ext_resource type="Script" uid="uid://t5c0d3r3ku7k" path="res://lyx_info3.gd" id="77_au032"]
+[ext_resource type="Script" uid="uid://c480rd3fat6bu" path="res://lyxtraits3.gd" id="79_4rrbl"]
 [ext_resource type="Texture2D" uid="uid://c8otnrtg0qxl7" path="res://Assets/Lyx/Untitled780_20260303122933.png" id="79_6f8wl"]
 [ext_resource type="Texture2D" uid="uid://cfh3qjtn6gvqf" path="res://Assets/Lyx/Untitled780_20260303122943.png" id="81_5k7yd"]
+[ext_resource type="Script" uid="uid://umep0iw2ltx5" path="res://special_move3.gd" id="81_wrovv"]
 [ext_resource type="Texture2D" uid="uid://ryekf1r3hqgk" path="res://Assets/Lyx/Untitled780_20260303122956.png" id="83_3wrfk"]
+[ext_resource type="Script" uid="uid://cghf5v1jh00mh" path="res://lyxguard3.gd" id="83_nxptw"]
 [ext_resource type="Texture2D" uid="uid://lh6dfem3ijfi" path="res://Assets/Lyx/Untitled780_20260303123006.png" id="85_0ktye"]
+[ext_resource type="Script" uid="uid://bt7wfp1rjltbb" path="res://heavy_guard3.gd" id="85_rht8n"]
+[ext_resource type="Script" uid="uid://cvq2fhpj2ld8j" path="res://aid3.gd" id="87_c0tyt"]
 [ext_resource type="Texture2D" uid="uid://dwqjn66gkgqet" path="res://Assets/Lyx/Untitled780_20260303123016.png" id="87_tcmki"]
 [ext_resource type="Texture2D" uid="uid://dd3vpx05tfuy2" path="res://Assets/Lyx/Untitled780_20260303123022.png" id="89_f50w5"]
+[ext_resource type="Script" uid="uid://7s21ciekmn8q" path="res://giver3.gd" id="89_hu0li"]
 [ext_resource type="Texture2D" uid="uid://doeh2vwdp7xm5" path="res://Assets/Lyx/Lyx Idle_20260304190841.png" id="90_dwy2d"]
 [ext_resource type="Texture2D" uid="uid://i3vm36762g5t" path="res://Assets/Lyx/Lyx Idle_20260304190853.png" id="91_n6464"]
 [ext_resource type="Texture2D" uid="uid://cyjvg8ykxih5p" path="res://Assets/Lyx/Lyx Idle_20260304190848.png" id="92_cc5td"]
+[ext_resource type="Script" uid="uid://b2effyv5m6skr" path="res://lyxspells3.gd" id="94_4fl24"]
 [ext_resource type="Texture2D" uid="uid://dd61p8v56tjy0" path="res://Assets/Lyx/Lyx Attack_20260304233459.png" id="94_13f7t"]
 [ext_resource type="Texture2D" uid="uid://dskwf8y3yacbp" path="res://Assets/Lyx/Lyx Attack_20260304233502.png" id="95_e1bqw"]
 [ext_resource type="Texture2D" uid="uid://b0qyss2speue0" path="res://Assets/Lyx/Lyx Attack_20260304233505.png" id="96_hdpki"]
@@ -196,6 +215,7 @@
 [ext_resource type="Texture2D" uid="uid://ct6uk5rc32ptj" path="res://Assets/Goober/Coin_20260311103219.png" id="192_vo54s"]
 [ext_resource type="Texture2D" uid="uid://bn44e7b7g763w" path="res://Assets/Goober/Coin_20260311103222.png" id="193_dd3so"]
 [ext_resource type="Texture2D" uid="uid://b3cc3x10n1wg0" path="res://Assets/Goober/Coin_20260311103225.png" id="194_r00km"]
+[ext_resource type="Script" uid="uid://b8gdc4abxb503" path="res://turns3.gd" id="195_gb1td"]
 [ext_resource type="Texture2D" uid="uid://bsien358fmmxj" path="res://Assets/Goopy/Goopy_s Turn_20260310182950.png" id="206_5d00e"]
 [ext_resource type="Texture2D" uid="uid://o20ruf5uaymc" path="res://Assets/Goopy/Goopy_s Turn_20260310182953.png" id="207_qsej1"]
 [ext_resource type="Texture2D" uid="uid://fslv51i71uve" path="res://Assets/Goopy/Goopy_s Turn_20260310182956.png" id="208_sl2nv"]
@@ -211,6 +231,7 @@
 [ext_resource type="Texture2D" uid="uid://c8u7p4fytpvmw" path="res://Assets/VenomKing/VenomKing_s Turn_20260310173526.png" id="214_hdpki"]
 [ext_resource type="Texture2D" uid="uid://ds6crx7vlhxd4" path="res://Assets/Goober/Goober_s Turn_20260310183629.png" id="215_36o66"]
 [ext_resource type="Texture2D" uid="uid://dmur6wp2aa40y" path="res://Assets/VenomKing/VenomKing_s Turn_20260310173530.png" id="215_me0wy"]
+[ext_resource type="Script" uid="uid://dt0xhxw5v18om" path="res://blackscreen3.gd" id="222_rb681"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_5ohdj"]
 animations = [{
@@ -1908,6 +1929,7 @@ animations = [{
 }]
 
 [node name="Arena 3" type="Node2D"]
+script = ExtResource("1_07wxd")
 
 [node name="Background" type="Sprite2D" parent="."]
 texture = ExtResource("1_o0nvp")
@@ -1920,6 +1942,7 @@ centered = false
 metadata/_edit_lock_ = true
 
 [node name="Levri" type="Area2D" parent="."]
+script = ExtResource("4_13f7t")
 
 [node name="LevriHealthBar" type="AnimatedSprite2D" parent="Levri"]
 top_level = true
@@ -1933,6 +1956,7 @@ metadata/_edit_lock_ = true
 visible = false
 top_level = true
 z_index = 1
+script = ExtResource("16_e1bqw")
 
 [node name="Default" type="Area2D" parent="Levri/LevriInfo"]
 
@@ -1942,6 +1966,7 @@ scale = Vector2(0.75, 0.75)
 texture = ExtResource("16_hm8i5")
 
 [node name="Traits" type="Area2D" parent="Levri/LevriInfo"]
+script = ExtResource("18_hdpki")
 
 [node name="Sprite2D" type="Sprite2D" parent="Levri/LevriInfo/Traits"]
 visible = false
@@ -1954,6 +1979,7 @@ position = Vector2(958, 271)
 shape = SubResource("RectangleShape2D_o7v8h")
 
 [node name="Royal Order" type="Area2D" parent="Levri/LevriInfo"]
+script = ExtResource("20_me0wy")
 
 [node name="Sprite2D" type="Sprite2D" parent="Levri/LevriInfo/Royal Order"]
 visible = false
@@ -1966,6 +1992,7 @@ position = Vector2(983, 444.5)
 shape = SubResource("RectangleShape2D_a01ce")
 
 [node name="Strike" type="Area2D" parent="Levri/LevriInfo"]
+script = ExtResource("22_3lvtr")
 
 [node name="Sprite2D" type="Sprite2D" parent="Levri/LevriInfo/Strike"]
 visible = false
@@ -1978,6 +2005,7 @@ position = Vector2(982, 547)
 shape = SubResource("RectangleShape2D_a01ce")
 
 [node name="Rip" type="Area2D" parent="Levri/LevriInfo"]
+script = ExtResource("24_rh5bf")
 
 [node name="Sprite2D" type="Sprite2D" parent="Levri/LevriInfo/Rip"]
 visible = false
@@ -1990,6 +2018,7 @@ position = Vector2(981, 596.75)
 shape = SubResource("RectangleShape2D_a01ce")
 
 [node name="Rush" type="Area2D" parent="Levri/LevriInfo"]
+script = ExtResource("26_px0el")
 
 [node name="Sprite2D" type="Sprite2D" parent="Levri/LevriInfo/Rush"]
 visible = false
@@ -2002,6 +2031,7 @@ position = Vector2(980, 649)
 shape = SubResource("RectangleShape2D_a01ce")
 
 [node name="Guard" type="Area2D" parent="Levri/LevriInfo"]
+script = ExtResource("28_wnf3i")
 
 [node name="Sprite2D" type="Sprite2D" parent="Levri/LevriInfo/Guard"]
 visible = false
@@ -2025,6 +2055,7 @@ shape = SubResource("RectangleShape2D_cdklk")
 metadata/_edit_lock_ = true
 
 [node name="Spells" type="Node2D" parent="Levri"]
+script = ExtResource("34_f4ymb")
 
 [node name="LevriAttack" type="AnimatedSprite2D" parent="Levri/Spells"]
 visible = false
@@ -2072,6 +2103,7 @@ centered = false
 
 [node name="Lyx" type="Area2D" parent="."]
 z_index = 1
+script = ExtResource("65_uslra")
 
 [node name="LyxHealthBar" type="AnimatedSprite2D" parent="Lyx"]
 top_level = true
@@ -2084,6 +2116,7 @@ centered = false
 visible = false
 top_level = true
 z_index = 1
+script = ExtResource("77_au032")
 
 [node name="Default" type="Area2D" parent="Lyx/LyxInfo"]
 
@@ -2095,6 +2128,7 @@ centered = false
 metadata/_edit_lock_ = true
 
 [node name="Traits" type="Area2D" parent="Lyx/LyxInfo"]
+script = ExtResource("79_4rrbl")
 
 [node name="Sprite2D" type="Sprite2D" parent="Lyx/LyxInfo/Traits"]
 visible = false
@@ -2108,6 +2142,7 @@ position = Vector2(677, 375.5)
 shape = SubResource("RectangleShape2D_lnkd4")
 
 [node name="SpecialMove" type="Area2D" parent="Lyx/LyxInfo"]
+script = ExtResource("81_wrovv")
 
 [node name="Sprite2D" type="Sprite2D" parent="Lyx/LyxInfo/SpecialMove"]
 visible = false
@@ -2121,6 +2156,7 @@ position = Vector2(666.5, 545)
 shape = SubResource("RectangleShape2D_kfs6n")
 
 [node name="Guard" type="Area2D" parent="Lyx/LyxInfo"]
+script = ExtResource("83_nxptw")
 
 [node name="Sprite2D" type="Sprite2D" parent="Lyx/LyxInfo/Guard"]
 visible = false
@@ -2134,6 +2170,7 @@ position = Vector2(678.5, 642.5)
 shape = SubResource("RectangleShape2D_ksjpm")
 
 [node name="HeavyGuard" type="Area2D" parent="Lyx/LyxInfo"]
+script = ExtResource("85_rht8n")
 
 [node name="Sprite2D" type="Sprite2D" parent="Lyx/LyxInfo/HeavyGuard"]
 visible = false
@@ -2147,6 +2184,7 @@ position = Vector2(726.5, 696.5)
 shape = SubResource("RectangleShape2D_lr0fq")
 
 [node name="Aid" type="Area2D" parent="Lyx/LyxInfo"]
+script = ExtResource("87_c0tyt")
 
 [node name="Sprite2D" type="Sprite2D" parent="Lyx/LyxInfo/Aid"]
 visible = false
@@ -2160,6 +2198,7 @@ position = Vector2(660, 795.5)
 shape = SubResource("RectangleShape2D_3vutl")
 
 [node name="Giver" type="Area2D" parent="Lyx/LyxInfo"]
+script = ExtResource("89_hu0li")
 
 [node name="Sprite2D" type="Sprite2D" parent="Lyx/LyxInfo/Giver"]
 visible = false
@@ -2185,6 +2224,7 @@ shape = SubResource("RectangleShape2D_6b323")
 metadata/_edit_lock_ = true
 
 [node name="Spells" type="Node2D" parent="Lyx"]
+script = ExtResource("94_4fl24")
 
 [node name="LyxAttack" type="AnimatedSprite2D" parent="Lyx/Spells"]
 visible = false
@@ -2542,6 +2582,7 @@ centered = false
 
 [node name="Turns" type="Node2D" parent="."]
 z_index = 1
+script = ExtResource("195_gb1td")
 
 [node name="LyxTurn" type="AnimatedSprite2D" parent="Turns"]
 visible = false
@@ -2587,6 +2628,7 @@ visible = false
 z_index = 10
 texture = ExtResource("137_p7fv1")
 centered = false
+script = ExtResource("222_rb681")
 
 [node name="Insert Enemy Attack Pose" type="Sprite2D" parent="Blackscreen"]
 clip_children = 1
@@ -2605,3 +2647,88 @@ visible = false
 z_index = 10
 sprite_frames = SubResource("SpriteFrames_ukcua")
 centered = false
+
+[connection signal="start" from="." to="Turns" method="_on_arena_3_start"]
+[connection signal="gaurddown" from="Levri" to="Levri/Spells" method="_on_levri_gaurddown"]
+[connection signal="heavyguarddown" from="Levri" to="Lyx/Spells" method="_on_levri_heavyguarddown"]
+[connection signal="levriturnover" from="Levri" to="Turns" method="_on_levri_levriturnover"]
+[connection signal="waityourturn" from="Levri" to="Lyx" method="_on_levri_waityourturn"]
+[connection signal="youturn" from="Levri" to="Lyx" method="_on_levri_youturn"]
+[connection signal="showlevricard" from="Levri/LevriInfo" to="Levri/LevriInfo/Traits" method="_on_levri_info_showlevricard"]
+[connection signal="showlevricard" from="Levri/LevriInfo" to="Levri/LevriInfo/Royal Order" method="_on_levri_info_showlevricard"]
+[connection signal="showlevricard" from="Levri/LevriInfo" to="Levri/LevriInfo/Strike" method="_on_levri_info_showlevricard"]
+[connection signal="showlevricard" from="Levri/LevriInfo" to="Levri/LevriInfo/Rip" method="_on_levri_info_showlevricard"]
+[connection signal="showlevricard" from="Levri/LevriInfo" to="Levri/LevriInfo/Rush" method="_on_levri_info_showlevricard"]
+[connection signal="showlevricard" from="Levri/LevriInfo" to="Levri/LevriInfo/Guard" method="_on_levri_info_showlevricard"]
+[connection signal="royalorder" from="Levri/LevriInfo/Royal Order" to="Levri" method="_on_royal_order_royalorder"]
+[connection signal="royalorder" from="Levri/LevriInfo/Royal Order" to="Levri/Spells" method="_on_royal_order_royalorder"]
+[connection signal="strike" from="Levri/LevriInfo/Strike" to="Levri" method="_on_strike_strike"]
+[connection signal="strike" from="Levri/LevriInfo/Strike" to="Levri/Spells" method="_on_strike_strike"]
+[connection signal="rip" from="Levri/LevriInfo/Rip" to="Levri" method="_on_rip_rip"]
+[connection signal="rip" from="Levri/LevriInfo/Rip" to="Levri/Spells" method="_on_rip_rip"]
+[connection signal="rush" from="Levri/LevriInfo/Rush" to="Levri" method="_on_rush_rush"]
+[connection signal="rush" from="Levri/LevriInfo/Rush" to="Levri/Spells" method="_on_rush_rush"]
+[connection signal="guard" from="Levri/LevriInfo/Guard" to="Levri" method="_on_guard_guard"]
+[connection signal="guard" from="Levri/LevriInfo/Guard" to="Levri/Spells" method="_on_guard_guard"]
+[connection signal="burnstatusover" from="Levri/Spells" to="Turns" method="_on_spells_burnstatusover"]
+[connection signal="guard_over" from="Levri/Spells" to="Levri" method="_on_spells_guard_over"]
+[connection signal="guard_over" from="Levri/Spells" to="Turns" method="_on_spells_guard_over"]
+[connection signal="rip_over" from="Levri/Spells" to="Levri" method="_on_spells_rip_over"]
+[connection signal="rip_over" from="Levri/Spells" to="Turns" method="_on_spells_rip_over"]
+[connection signal="royalorder_over" from="Levri/Spells" to="Levri" method="_on_spells_royalorder_over"]
+[connection signal="royalorder_over" from="Levri/Spells" to="Turns" method="_on_spells_royalorder_over"]
+[connection signal="rush_over" from="Levri/Spells" to="Levri" method="_on_spells_rush_over"]
+[connection signal="strike_over" from="Levri/Spells" to="Levri" method="_on_spells_strike_over"]
+[connection signal="lyxguarddown" from="Lyx" to="Lyx/Spells" method="_on_lyx_lyxguarddown"]
+[connection signal="lyxturnover" from="Lyx" to="Turns" method="_on_lyx_lyxturnover"]
+[connection signal="waityourturn" from="Lyx" to="Levri" method="_on_lyx_waityourturn"]
+[connection signal="youturn" from="Lyx" to="Levri" method="_on_lyx_youturn"]
+[connection signal="showlyxcard" from="Lyx/LyxInfo" to="Lyx/LyxInfo/Traits" method="_on_lyx_info_showlyxcard"]
+[connection signal="showlyxcard" from="Lyx/LyxInfo" to="Lyx/LyxInfo/SpecialMove" method="_on_lyx_info_showlyxcard"]
+[connection signal="showlyxcard" from="Lyx/LyxInfo" to="Lyx/LyxInfo/Guard" method="_on_lyx_info_showlyxcard"]
+[connection signal="showlyxcard" from="Lyx/LyxInfo" to="Lyx/LyxInfo/HeavyGuard" method="_on_lyx_info_showlyxcard"]
+[connection signal="showlyxcard" from="Lyx/LyxInfo" to="Lyx/LyxInfo/Aid" method="_on_lyx_info_showlyxcard"]
+[connection signal="showlyxcard" from="Lyx/LyxInfo" to="Lyx/LyxInfo/Giver" method="_on_lyx_info_showlyxcard"]
+[connection signal="guard" from="Lyx/LyxInfo/Guard" to="Lyx" method="_on_guard_guard"]
+[connection signal="guard" from="Lyx/LyxInfo/Guard" to="Lyx/Spells" method="_on_guard_guard"]
+[connection signal="heavyguard" from="Lyx/LyxInfo/HeavyGuard" to="Lyx" method="_on_heavy_guard_heavyguard"]
+[connection signal="heavyguard" from="Lyx/LyxInfo/HeavyGuard" to="Lyx/Spells" method="_on_heavy_guard_heavyguard"]
+[connection signal="aid" from="Lyx/LyxInfo/Aid" to="Lyx" method="_on_aid_aid"]
+[connection signal="aid" from="Lyx/LyxInfo/Aid" to="Lyx/Spells" method="_on_aid_aid"]
+[connection signal="giver" from="Lyx/LyxInfo/Giver" to="Lyx" method="_on_giver_giver"]
+[connection signal="giver" from="Lyx/LyxInfo/Giver" to="Lyx/Spells" method="_on_giver_giver"]
+[connection signal="aid_over" from="Lyx/Spells" to="Levri" method="_on_spells_aid_over"]
+[connection signal="aid_over" from="Lyx/Spells" to="Lyx" method="_on_spells_aid_over"]
+[connection signal="giver_over" from="Lyx/Spells" to="Levri" method="_on_spells_giver_over"]
+[connection signal="giver_over" from="Lyx/Spells" to="Lyx" method="_on_spells_giver_over"]
+[connection signal="guard_over" from="Lyx/Spells" to="Lyx" method="_on_spells_guard_over"]
+[connection signal="guard_over" from="Lyx/Spells" to="Turns" method="_on_spells_guard_over"]
+[connection signal="heavyguard_over" from="Lyx/Spells" to="Levri" method="_on_spells_heavyguard_over"]
+[connection signal="heavyguard_over" from="Lyx/Spells" to="Lyx" method="_on_spells_heavyguard_over"]
+[connection signal="heavyguard_over" from="Lyx/Spells" to="Turns" method="_on_spells_heavyguard_over"]
+[connection signal="LevriTurn" from="Turns" to="Levri/LevriInfo/Royal Order" method="_on_turns_levri_turn"]
+[connection signal="LevriTurn" from="Turns" to="Levri/LevriInfo/Strike" method="_on_turns_levri_turn"]
+[connection signal="LevriTurn" from="Turns" to="Levri/LevriInfo/Rip" method="_on_turns_levri_turn"]
+[connection signal="LevriTurn" from="Turns" to="Levri/LevriInfo/Rush" method="_on_turns_levri_turn"]
+[connection signal="LevriTurn" from="Turns" to="Levri/LevriInfo/Guard" method="_on_turns_levri_turn"]
+[connection signal="LevriTurn" from="Turns" to="Lyx/LyxInfo/Guard" method="_on_turns_levri_turn"]
+[connection signal="LevriTurn" from="Turns" to="Lyx/LyxInfo/HeavyGuard" method="_on_turns_levri_turn"]
+[connection signal="LevriTurn" from="Turns" to="Lyx/LyxInfo/Aid" method="_on_turns_levri_turn"]
+[connection signal="LevriTurn" from="Turns" to="Lyx/LyxInfo/Giver" method="_on_turns_levri_turn"]
+[connection signal="LyxTurn" from="Turns" to="Levri/LevriInfo/Royal Order" method="_on_turns_lyx_turn"]
+[connection signal="LyxTurn" from="Turns" to="Levri/LevriInfo/Strike" method="_on_turns_lyx_turn"]
+[connection signal="LyxTurn" from="Turns" to="Levri/LevriInfo/Rip" method="_on_turns_lyx_turn"]
+[connection signal="LyxTurn" from="Turns" to="Levri/LevriInfo/Rush" method="_on_turns_lyx_turn"]
+[connection signal="LyxTurn" from="Turns" to="Levri/LevriInfo/Guard" method="_on_turns_lyx_turn"]
+[connection signal="LyxTurn" from="Turns" to="Lyx/LyxInfo/Guard" method="_on_turns_lyx_turn"]
+[connection signal="LyxTurn" from="Turns" to="Lyx/LyxInfo/HeavyGuard" method="_on_turns_lyx_turn"]
+[connection signal="LyxTurn" from="Turns" to="Lyx/LyxInfo/Aid" method="_on_turns_lyx_turn"]
+[connection signal="LyxTurn" from="Turns" to="Lyx/LyxInfo/Giver" method="_on_turns_lyx_turn"]
+[connection signal="burnstatus" from="Turns" to="Levri/Spells" method="_on_turns_burnstatus"]
+[connection signal="guardoff" from="Turns" to="Levri" method="_on_turns_guardoff"]
+[connection signal="guardoff" from="Turns" to="Levri/Spells" method="_on_turns_guardoff"]
+[connection signal="guardofflyx" from="Turns" to="Lyx" method="_on_turns_guardofflyx"]
+[connection signal="guardofflyx" from="Turns" to="Lyx/Spells" method="_on_turns_guardofflyx"]
+[connection signal="heavyguardofflyx" from="Turns" to="Lyx/Spells" method="_on_turns_heavyguardofflyx"]
+[connection signal="levri" from="Turns" to="Turns" method="_on_levri"]
+[connection signal="lyx" from="Turns" to="Turns" method="_on_lyx"]

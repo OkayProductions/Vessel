@@ -47,11 +47,7 @@ func _on_flameclaw() -> void:
 func _on_lyx_lyxturnover() -> void:
 	$"Turn hesitate".start()
 	await $"Turn hesitate".timeout
-	if fcburnlyx >= 1 and fcburn <= 3:
-		emit_signal("fcburnstatuslyx")
-		fcburnlyx += 1
-	else:
-		emit_signal("levri")
+	emit_signal("levri")
 
 func _on_levri_levriturnover() -> void:
 	$"Turn hesitate".start()
@@ -164,15 +160,9 @@ func _on_spells_fcburnstatusover() -> void:
 	await $"Turn hesitate".timeout
 	emit_signal("flameclaw")
 
-signal fcburnstatuslyx
-var fcburnlyx = 0
-
 func _on_spells_lyxburn_over() -> void:
 	if lyxguardon:
 		pass
-	else:
-		fcburnlyx = 0
-		fcburnlyx += 1
 
 func _on_spells_fcburnstatusoverlyx() -> void:
 	$"Turn hesitate".start()

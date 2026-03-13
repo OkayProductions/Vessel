@@ -1,0 +1,119 @@
+extends Area2D
+
+var inside := false
+var myturn := true
+
+signal waityourturn
+signal youturn
+signal lyxturnover
+
+func _ready():
+	connect("mouse_entered", Callable(self, "_on_mouse_entered"))
+	connect("mouse_exited", Callable(self, "_on_mouse_exited"))
+	$LyxIdle.play()
+
+func _on_mouse_entered():
+	inside = true
+
+func _on_mouse_exited():
+	inside = false
+
+func _process(_delta):
+	if Input.is_action_just_pressed("Interact") and inside and myturn:
+		if $"LyxInfo".visible:
+			$LyxInfo.hide()
+			emit_signal("youturn")
+		else:
+			$LyxInfo.show()
+			emit_signal("waityourturn")
+	else:
+		pass
+	
+	if health >= 99:
+		$LyxHealthBar.play("100")
+	if health >= 89 and health <= 99:
+		$LyxHealthBar.play("90")
+	if health >= 79 and health <= 89:
+		$LyxHealthBar.play("80")
+	if health >= 69 and health <= 79:
+		$LyxHealthBar.play("70")
+	if health >= 59 and health <= 69:
+		$LyxHealthBar.play("60")
+	if health >= 49 and health <= 59:
+		$LyxHealthBar.play("50")
+	if health >= 39 and health <= 49:
+		$LyxHealthBar.play("40")
+	if health >= 29 and health <= 39:
+		$LyxHealthBar.play("30")
+	if health >= 19 and health <= 29:
+		$LyxHealthBar.play("20")
+	if health >= 9 and health <= 19:
+		$LyxHealthBar.play("10")
+	if health <= 9:
+		$LyxHealthBar.play("0")
+		pass
+
+func _on_levri_waityourturn() -> void: 
+	myturn = false
+func _on_levri_youturn() -> void:
+	myturn = true
+
+
+func _on_guard_guard() -> void:
+	$LyxIdle.hide()
+	$LyxIdle.stop()
+	$LyxInfo.hide()
+	myturn = false
+func _on_spells_guard_over() -> void:
+	$LyxIdle.show()
+	$LyxIdle.play()
+	myturn = true
+	emit_signal("youturn")
+	emit_signal("lyxturnover")
+	guard = true
+
+func _on_heavy_guard_heavyguard() -> void:
+	$LyxIdle.hide()
+	$LyxIdle.stop()
+	$LyxInfo.hide()
+	myturn = false
+func _on_spells_heavyguard_over() -> void:
+	$LyxIdle.show()
+	$LyxIdle.play()
+	myturn = true
+	emit_signal("youturn")
+	emit_signal("lyxturnover")
+
+func _on_aid_aid() -> void:
+	$LyxIdle.hide()
+	$LyxIdle.stop()
+	$LyxInfo.hide()
+	myturn = false
+func _on_spells_aid_over() -> void:
+	$LyxIdle.show()
+	$LyxIdle.play()
+	myturn = true
+	emit_signal("youturn")
+	emit_signal("lyxturnover")
+
+func _on_giver_giver() -> void:
+	$LyxIdle.hide()
+	$LyxIdle.stop()
+	$LyxInfo.hide()
+	myturn = false
+func _on_spells_giver_over() -> void:
+	$LyxIdle.show()
+	$LyxIdle.play()
+	myturn = true
+	emit_signal("youturn")
+	emit_signal("lyxturnover")
+	health -= 10
+
+# Damage intake starts here
+signal lyxguarddown
+
+var health := 100
+var guard := false
+
+func _on_turns_guardofflyx() -> void:
+	guard = false

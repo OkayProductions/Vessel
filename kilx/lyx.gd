@@ -133,16 +133,5 @@ func _on_spells_lyxburn_over() -> void:
 	else:
 		health -= 10
 
-func _on_spells_fcburnstatusover() -> void:
-	if guard:
-		guard = false
-		emit_signal("lyxguarddown")
-	else:
-		health -= 10
-
 func _on_turns_guardofflyx() -> void:
 	guard = false
-
-
-func _on_spells_fcburnstatusoverlyx() -> void:
-	pass # Replace with function body.

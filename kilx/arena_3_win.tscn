@@ -1,7 +1,8 @@
-[gd_scene load_steps=18 format=3 uid="uid://cgb0g6xu4ikpq"]
+[gd_scene load_steps=19 format=3 uid="uid://cgb0g6xu4ikpq"]
 
 [ext_resource type="Script" uid="uid://bmhtms2ia7qvm" path="res://arena_3_win.gd" id="1_4p7iv"]
 [ext_resource type="Texture2D" uid="uid://xabe6ch5hue7" path="res://Assets/Arena 3/Untitled801_20260311074153.jpg" id="2_3bnl2"]
+[ext_resource type="Texture2D" uid="uid://dmaujw6g2whjb" path="res://Assets/Arena 3/Untitled801_20260311074146.jpg" id="2_qovee"]
 [ext_resource type="Texture2D" uid="uid://bbydavyfc08h7" path="res://Assets/Arena 3/Untitled801_20260311074157.jpg" id="3_qovee"]
 [ext_resource type="Texture2D" uid="uid://cwhbpbcp6g3vy" path="res://Assets/Arena 3/Untitled801_20260311074202.jpg" id="4_1su3j"]
 [ext_resource type="Texture2D" uid="uid://bigkb6abwc4h2" path="res://Assets/Arena 3/Untitled801.jpg" id="5_j2mhg"]
@@ -19,6 +20,9 @@
 [sub_resource type="SpriteFrames" id="SpriteFrames_u87o6"]
 animations = [{
 "frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_qovee")
+}, {
 "duration": 1.0,
 "texture": ExtResource("2_3bnl2")
 }, {
