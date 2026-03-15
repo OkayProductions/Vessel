@@ -1,4 +1,4 @@
-[gd_scene load_steps=233 format=3 uid="uid://d4do2vt0n2k0n"]
+[gd_scene load_steps=241 format=3 uid="uid://d4do2vt0n2k0n"]
 
 [ext_resource type="Texture2D" uid="uid://c3m7k1104e2l8" path="res://Assets/Arena 1/Dungeons_20260302141620.jpg" id="1_hbic8"]
 [ext_resource type="Script" uid="uid://cnypo2tey81dv" path="res://arena_1.gd" id="1_htxqj"]
@@ -166,12 +166,19 @@
 [ext_resource type="Script" uid="uid://da10dpu0oaaxl" path="res://flameclawspells.gd" id="140_htxqj"]
 [ext_resource type="Script" uid="uid://dprkdu4kugtxi" path="res://turns.gd" id="163_6ftri"]
 [ext_resource type="Texture2D" uid="uid://dd6fi8tmsp0bl" path="res://Assets/Lyx/Lyx_s Turn_20260307120906.png" id="165_fa0h8"]
+[ext_resource type="Texture2D" uid="uid://dwvgoaicte1nq" path="res://Assets/Lyx/Lyx Death_20260314133807.png" id="165_yajp2"]
 [ext_resource type="Texture2D" uid="uid://bwv60lq53utek" path="res://Assets/Lyx/Lyx_s Turn_20260307120909.png" id="166_2lu0l"]
+[ext_resource type="Texture2D" uid="uid://d25me4wo0ja06" path="res://Assets/Lyx/Lyx Death_20260314133810.png" id="166_mergo"]
 [ext_resource type="Texture2D" uid="uid://c1n7wi0xlp8bk" path="res://Assets/Lyx/Lyx_s Turn_20260307120911.png" id="167_4b7pf"]
+[ext_resource type="Texture2D" uid="uid://bjmr6ffap6a1y" path="res://Assets/Lyx/Lyx Death_20260314133812.png" id="167_xat6b"]
 [ext_resource type="Texture2D" uid="uid://cd22mqvx2268r" path="res://Assets/Lyx/Lyx_s Turn_20260307120914.png" id="168_hfh1d"]
+[ext_resource type="Texture2D" uid="uid://brbpe6l46421n" path="res://Assets/Lyx/Lyx Death_20260314133756.png" id="168_jpghq"]
 [ext_resource type="Texture2D" uid="uid://d0yv7jcmeo6jm" path="res://Assets/Lyx/Lyx_s Turn_20260307120916.png" id="169_htxqj"]
+[ext_resource type="Texture2D" uid="uid://mi4xakkp5nne" path="res://Assets/Lyx/Lyx Death_20260314133759.png" id="169_slvyt"]
 [ext_resource type="Texture2D" uid="uid://cssu4i0h5bsc7" path="res://Assets/Levri/Levri_s Turn_20260307120929.png" id="170_q7wi1"]
+[ext_resource type="Texture2D" uid="uid://hbe2b3p54tkl" path="res://Assets/Lyx/Lyx Death_20260314133801.png" id="170_setgj"]
 [ext_resource type="Texture2D" uid="uid://e5ekvse41g0b" path="res://Assets/Levri/Levri_s Turn_20260307120932.png" id="171_6l21e"]
+[ext_resource type="Texture2D" uid="uid://bugx7fh7auyrq" path="res://Assets/Lyx/Lyx Death_20260314133804.png" id="171_lob0b"]
 [ext_resource type="Texture2D" uid="uid://b0gu3f22jwm3g" path="res://Assets/Levri/Levri_s Turn_20260307120934.png" id="172_dnb02"]
 [ext_resource type="Texture2D" uid="uid://c4crutbpb44vm" path="res://Assets/Levri/Levri_s Turn_20260307120938.png" id="173_brshn"]
 [ext_resource type="Texture2D" uid="uid://7istcco0diq8" path="res://Assets/Levri/Levri_s Turn_20260307120941.png" id="174_e722c"]
@@ -1073,6 +1080,49 @@ animations = [{
 "speed": 12.0
 }]
 
+[sub_resource type="SpriteFrames" id="SpriteFrames_ye3os"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("165_yajp2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("166_mergo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("167_xat6b")
+}],
+"loop": true,
+"name": &"LyxDead",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("168_jpghq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("169_slvyt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("170_setgj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("171_lob0b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("165_yajp2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("166_mergo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("167_xat6b")
+}],
+"loop": false,
+"name": &"default",
+"speed": 12.0
+}]
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_5jqlw"]
 animations = [{
 "frames": [{
@@ -1810,6 +1860,19 @@ scale = Vector2(0.6, 0.6)
 sprite_frames = SubResource("SpriteFrames_f1vb3")
 centered = false
 
+[node name="LyxDead" type="AnimatedSprite2D" parent="."]
+visible = false
+position = Vector2(-189, 36)
+scale = Vector2(0.55, 0.55)
+sprite_frames = SubResource("SpriteFrames_ye3os")
+centered = false
+
+[node name="LyxDeadHealthBar" type="Sprite2D" parent="."]
+visible = false
+z_index = 2
+texture = ExtResource("19_egp3m")
+centered = false
+
 [node name="Turns" type="Node2D" parent="."]
 script = ExtResource("163_6ftri")
 
@@ -1947,6 +2010,9 @@ centered = false
 [connection signal="lyxfire_over" from="FlameClaw/Spells" to="FlameClaw" method="_on_spells_lyxfire_over"]
 [connection signal="lyxfire_over" from="FlameClaw/Spells" to="Lyx" method="_on_spells_lyxfire_over"]
 [connection signal="showidle" from="FlameClaw/Spells" to="FlameClaw" method="_on_spells_showidle"]
+[connection signal="lyxdead" from="Lyx" to="." method="_on_lyx_lyxdead"]
+[connection signal="lyxdead" from="Lyx" to="FlameClaw" method="_on_lyx_lyxdead"]
+[connection signal="lyxdead" from="Lyx" to="Turns" method="_on_lyx_lyxdead"]
 [connection signal="lyxguarddown" from="Lyx" to="Lyx/Spells" method="_on_lyx_lyxguarddown"]
 [connection signal="lyxturnover" from="Lyx" to="Turns" method="_on_lyx_lyxturnover"]
 [connection signal="waityourturn" from="Lyx" to="Levri" method="_on_lyx_waityourturn"]

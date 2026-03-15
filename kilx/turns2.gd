@@ -40,7 +40,6 @@ func _on_levri() -> void:
 func _on_zap() -> void:
 	$ZapTurn.show()
 	$ZapTurn.play()
-	
 	await $ZapTurn.animation_finished
 	$ZapTurn.hide()
 	emit_signal("ZapTurn")
@@ -48,7 +47,6 @@ func _on_zap() -> void:
 func _on_vortex() -> void:
 	$VortexTurn.show()
 	$VortexTurn.play()
-	
 	await $VortexTurn.animation_finished
 	$VortexTurn.hide()
 	emit_signal("VortexTurn")
@@ -62,7 +60,10 @@ func _on_lyx_lyxturnover() -> void:
 func _on_levri_levriturnover() -> void:
 	$"Turn hesitate".start()
 	await $"Turn hesitate".timeout
-	emit_signal("zap")
+	if zapdead:
+		emit_signal("vortex")
+	else:
+		emit_signal("zap")
 
 func _on_ptsd_zapturnover() -> void:
 	$"Turn hesitate".start()
@@ -71,7 +72,15 @@ func _on_ptsd_zapturnover() -> void:
 		emit_signal("zapburnstatus")
 		zapburn += 1
 	else:
-		emit_signal("vortex")
+		if vortexdead:
+			if lyxdead:
+				emit_signal("levri")
+				_on_turn_over()
+			else:
+				emit_signal("lyx")
+				_on_turn_over()
+		else:
+			emit_signal("vortex")
 
 func _on_ptsd_vortexturnover() -> void:
 	$"Turn hesitate".start()
@@ -80,28 +89,32 @@ func _on_ptsd_vortexturnover() -> void:
 		emit_signal("vortexburnstatus")
 		vortexburn += 1
 	else:
-		emit_signal("lyx")
-	
-	if levriguardon:
-		emit_signal("guardoff")
-	if lyxguardon:
-		emit_signal("guardofflyx")
-	if lyxheavyguardon:
-		emit_signal("heavyguardofflyx")
-	
-	if zapshield >= 1:
-		zapshield += 1
-		print(zapshield)
-	if zapshield >= 3:
-		emit_signal("zapshieldoff")
-		print("zapshieldoff")
-	
-	if vortexshield >= 1:
-		vortexshield += 1
-		print(vortexshield)
-	if vortexshield >= 3:
-		emit_signal("vortexshieldoff")
-		print("vortexshieldoff")
+		if lyxdead:
+			emit_signal("levri")
+			_on_turn_over()
+		else:
+			emit_signal("lyx")
+			_on_turn_over()
+
+func _on_turn_over():
+		if levriguardon:
+			emit_signal("guardoff")
+		if lyxguardon:
+			emit_signal("guardofflyx")
+		if lyxheavyguardon:
+			emit_signal("heavyguardofflyx")
+		if zapshield >= 1:
+			zapshield += 1
+			print(zapshield)
+		if zapshield >= 3:
+			emit_signal("zapshieldoff")
+			print("zapshieldoff")
+		if vortexshield >= 1:
+			vortexshield += 1
+			print(vortexshield)
+		if vortexshield >= 3:
+			emit_signal("vortexshieldoff")
+			print("vortexshieldoff")
 
 var royalorder := false
 
@@ -134,7 +147,9 @@ func _on_spells_heavyguard_over() -> void:
 	lyxheavyguardon = true
 
 func efficient_trait():
-	if efficienttraitdone:
+	if lyxdead:
+		pass
+	elif efficienttraitdone:
 		pass
 	else:
 		var random_float = randf()
@@ -168,9 +183,17 @@ func _on_spells_burnstatusoverzap() -> void:
 	if royalorder:
 		pass
 	else:
-		$"Turn hesitate".start()
-		await $"Turn hesitate".timeout
-		emit_signal("vortex")
+		if vortexdead:
+			$"Turn hesitate".start()
+			await $"Turn hesitate".timeout
+			if lyxdead:
+				emit_signal("levri")
+			else:
+				emit_signal("lyx")
+		else:
+			$"Turn hesitate".start()
+			await $"Turn hesitate".timeout
+			emit_signal("vortex")
 
 func _on_spells_burnstatusovervortex() -> void:
 	if royalorder:
@@ -178,7 +201,10 @@ func _on_spells_burnstatusovervortex() -> void:
 	else:
 		$"Turn hesitate".start()
 		await $"Turn hesitate".timeout
-		emit_signal("lyx")
+		if lyxdead:
+			emit_signal("levri")
+		else:
+			emit_signal("lyx")
 
 func _on_spells_guard_over() -> void:
 	levriguardon = true
@@ -197,3 +223,14 @@ func _on_spells_static_over() -> void:
 func _on_spells_incorporeal_over() -> void:
 	vortexshield = 0
 	vortexshield += 1
+
+
+var zapdead := false
+var vortexdead := false
+var lyxdead := false
+func _on_ptsd_vortexisdead() -> void:
+	vortexdead = true
+func _on_ptsd_zapisdead() -> void:
+	zapdead = true
+func _on_lyx_lyxdead() -> void:
+	lyxdead = true

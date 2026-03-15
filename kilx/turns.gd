@@ -22,7 +22,7 @@ func _on_lyx() -> void:
 func _on_levri() -> void:
 	for i in range(1):
 		efficient_trait()
-		
+	
 	if efficienttrait:
 		emit_signal("lyx")
 		efficienttrait = false
@@ -31,7 +31,6 @@ func _on_levri() -> void:
 		$LevriTurn.show()
 		$LevriTurn.play()
 		emit_signal("LevriTurn")
-		
 		await $LevriTurn.animation_finished
 		$LevriTurn.hide()
 
@@ -65,7 +64,10 @@ func _on_flame_claw_flameclawturnover() -> void:
 		emit_signal("burnstatus")
 		burn += 1
 	else:
-		emit_signal("lyx")
+		if lyxdead:
+			emit_signal("levri")
+		else:
+			emit_signal("lyx")
 	
 	if levriguardon:
 		emit_signal("guardoff")
@@ -81,7 +83,10 @@ func _on_spells_royalorder_over() -> void:
 		emit_signal("burnstatus")
 		burn += 1
 	else:
-		emit_signal("lyx")
+		if lyxdead:
+			emit_signal("levri")
+		else:
+			emit_signal("lyx")
 	
 	if lyxguardon:
 		emit_signal("guardofflyx")
@@ -96,6 +101,7 @@ var lyxguardon := false
 var lyxheavyguardon := false
 var efficienttrait := false
 var efficienttraitdone := false
+var lyxdead := false
 
 func _on_spells_lyx_guard_over() -> void:
 	lyxguardon = true
@@ -104,7 +110,9 @@ func _on_spells_heavyguard_over() -> void:
 	lyxheavyguardon = true
 
 func efficient_trait():
-	if efficienttraitdone:
+	if lyxdead:
+		pass
+	elif efficienttraitdone:
 		pass
 	else:
 		var random_float = randf()
@@ -117,6 +125,9 @@ func efficient_trait():
 			pass
 		else:
 			efficienttrait = true
+
+func _on_lyx_lyxdead() -> void:
+	lyxdead = true
 
 # Levri
 signal burnstatus

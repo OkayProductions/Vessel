@@ -1,4 +1,4 @@
-[gd_scene load_steps=298 format=3 uid="uid://d34qpya7l4rqc"]
+[gd_scene load_steps=314 format=3 uid="uid://d34qpya7l4rqc"]
 
 [ext_resource type="Script" uid="uid://ck3ojufbowl5n" path="res://arena_2.gd" id="1_m0556"]
 [ext_resource type="Texture2D" uid="uid://cvgdopo5h36cd" path="res://Assets/Arena 2/Storm_20260312162331.jpg" id="2_cxjrk"]
@@ -174,20 +174,26 @@
 [ext_resource type="Texture2D" uid="uid://bfqg42bp0b4nl" path="res://Assets/Zap/Shock_20260312144539.png" id="111_mopjp"]
 [ext_resource type="Texture2D" uid="uid://dsdhcba3djdqp" path="res://Assets/Lyx/Guard 2_20260305201109.png" id="111_yxeod"]
 [ext_resource type="Texture2D" uid="uid://dhtr620dyp03u" path="res://Assets/Zap/Static_20260312145357.png" id="112_dr22v"]
+[ext_resource type="Texture2D" uid="uid://cdeqtuckl8588" path="res://Assets/Zap/Zap Death_20260314113325.png" id="112_os82p"]
 [ext_resource type="Texture2D" uid="uid://bo6fypk2i6b5j" path="res://Assets/Lyx/Guard 2_20260305201112.png" id="112_x05ds"]
 [ext_resource type="Texture2D" uid="uid://cux45y0lvf35w" path="res://Assets/Lyx/Guard 2_20260305201115.png" id="113_c0um4"]
+[ext_resource type="Texture2D" uid="uid://d015t0qkwt77u" path="res://Assets/Zap/Zap Death_20260314113328.png" id="113_tllhs"]
 [ext_resource type="Texture2D" uid="uid://clkcwii2a00y2" path="res://Assets/Zap/Static_20260312145401.png" id="113_yg3q2"]
 [ext_resource type="Texture2D" uid="uid://blrbhy38jdrwj" path="res://Assets/Lyx/Guard 2_20260305201117.png" id="114_gwkk0"]
 [ext_resource type="Texture2D" uid="uid://b6aqabfyaxd0g" path="res://Assets/Zap/Static_20260312145403.png" id="114_nbklr"]
+[ext_resource type="Texture2D" uid="uid://1a0pletouknc" path="res://Assets/Zap/Zap Death_20260314113331.png" id="114_vf5n0"]
 [ext_resource type="Texture2D" uid="uid://g326wcx0khxd" path="res://Assets/Zap/Static_20260312145352.png" id="115_36x7b"]
 [ext_resource type="Texture2D" uid="uid://dqhpyr0x6mw74" path="res://Assets/Lyx/Heavy Guard_20260305201133.png" id="115_uyygo"]
 [ext_resource type="Texture2D" uid="uid://cslrdiwb8nxf6" path="res://Assets/Zap/Static_20260312145354.png" id="116_c6lru"]
 [ext_resource type="Script" uid="uid://dac0khvmrd28f" path="res://ptsdspells.gd" id="116_dr22v"]
 [ext_resource type="Texture2D" uid="uid://cfkbay8uuxdiw" path="res://Assets/Lyx/Heavy Guard_20260305201135.png" id="116_ic4vm"]
+[ext_resource type="Texture2D" uid="uid://gpcl4qw7th53" path="res://Assets/Vortex/Vortex Death_20260314114525.png" id="117_cjvv6"]
 [ext_resource type="Texture2D" uid="uid://mo5y42pw5xf2" path="res://Assets/Lyx/Heavy Guard_20260305201138.png" id="117_h0feb"]
 [ext_resource type="Texture2D" uid="uid://mp6iud537g1a" path="res://Assets/Zap/Revive Zap_20260312150415.png" id="117_mj5x3"]
 [ext_resource type="Texture2D" uid="uid://cpx8hdhftec08" path="res://Assets/Lyx/Heavy Guard_20260305201127.png" id="118_0kebp"]
 [ext_resource type="Texture2D" uid="uid://c8r2vijfebuti" path="res://Assets/Zap/Revive Zap_20260312150418.png" id="118_os82p"]
+[ext_resource type="Texture2D" uid="uid://bpdabhi2y1rpg" path="res://Assets/Vortex/Vortex Death_20260314114528.png" id="118_t162n"]
+[ext_resource type="Texture2D" uid="uid://1qqs3csx3vr3" path="res://Assets/Vortex/Vortex Death_20260314114532.png" id="119_7mju4"]
 [ext_resource type="Texture2D" uid="uid://dg6o8j7tmh347" path="res://Assets/Lyx/Heavy Guard_20260305201130.png" id="119_cauw0"]
 [ext_resource type="Texture2D" uid="uid://bwlm1ay7jk3cx" path="res://Assets/Zap/Revive Zap_20260312150420.png" id="119_tllhs"]
 [ext_resource type="Texture2D" uid="uid://d1onbkgqojh5j" path="res://Assets/Zap/Revive Zap_20260312150424.png" id="120_vf5n0"]
@@ -237,6 +243,13 @@
 [ext_resource type="Texture2D" uid="uid://efdtmkqg5bds" path="res://Assets/Zap/Vortex_s Turn_20260312130508.png" id="209_rnbil"]
 [ext_resource type="Texture2D" uid="uid://dnrcq6wpbyqkq" path="res://Assets/Zap/Vortex_s Turn_20260312130510.png" id="210_uwso4"]
 [ext_resource type="Texture2D" uid="uid://dknb2w5s2g05f" path="res://Assets/Zap/Vortex_s Turn_20260312130513.png" id="211_gj8v1"]
+[ext_resource type="Texture2D" uid="uid://dwvgoaicte1nq" path="res://Assets/Lyx/Lyx Death_20260314133807.png" id="211_novn0"]
+[ext_resource type="Texture2D" uid="uid://d25me4wo0ja06" path="res://Assets/Lyx/Lyx Death_20260314133810.png" id="212_agbuu"]
+[ext_resource type="Texture2D" uid="uid://bjmr6ffap6a1y" path="res://Assets/Lyx/Lyx Death_20260314133812.png" id="213_prx7m"]
+[ext_resource type="Texture2D" uid="uid://brbpe6l46421n" path="res://Assets/Lyx/Lyx Death_20260314133756.png" id="214_jbqk7"]
+[ext_resource type="Texture2D" uid="uid://mi4xakkp5nne" path="res://Assets/Lyx/Lyx Death_20260314133759.png" id="215_qchip"]
+[ext_resource type="Texture2D" uid="uid://hbe2b3p54tkl" path="res://Assets/Lyx/Lyx Death_20260314133801.png" id="216_vbqt1"]
+[ext_resource type="Texture2D" uid="uid://bugx7fh7auyrq" path="res://Assets/Lyx/Lyx Death_20260314133804.png" id="217_a7pev"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_5ohdj"]
 animations = [{
@@ -871,9 +884,29 @@ animations = [{
 "speed": 8.0
 }]
 
+[sub_resource type="SpriteFrames" id="SpriteFrames_cwka4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("112_os82p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("113_tllhs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("114_vf5n0")
+}],
+"loop": false,
+"name": &"default",
+"speed": 12.0
+}]
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_hoekx"]
 animations = [{
 "frames": [{
+"duration": 1.0,
+"texture": ExtResource("96_igu7n")
+}, {
 "duration": 1.0,
 "texture": ExtResource("95_1xing")
 }, {
@@ -882,13 +915,27 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": ExtResource("97_fdt6a")
-}, {
-"duration": 1.0,
-"texture": ExtResource("96_igu7n")
 }],
 "loop": true,
 "name": &"default",
 "speed": 8.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_novn0"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("117_cjvv6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("118_t162n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("119_7mju4")
+}],
+"loop": false,
+"name": &"default",
+"speed": 12.0
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hb1v3"]
@@ -1441,6 +1488,49 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": ExtResource("117_h0feb")
+}],
+"loop": false,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yxeod"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("211_novn0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("212_agbuu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("213_prx7m")
+}],
+"loop": true,
+"name": &"LyxDead",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("214_jbqk7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("215_qchip")
+}, {
+"duration": 1.0,
+"texture": ExtResource("216_vbqt1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("217_a7pev")
+}, {
+"duration": 1.0,
+"texture": ExtResource("211_novn0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("212_agbuu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("213_prx7m")
 }],
 "loop": false,
 "name": &"default",
@@ -2051,12 +2141,25 @@ scale = Vector2(0.55, 0.55)
 sprite_frames = SubResource("SpriteFrames_mpvck")
 metadata/_edit_lock_ = true
 
+[node name="ZapDeath" type="AnimatedSprite2D" parent="PTSD"]
+visible = false
+position = Vector2(1565, 651)
+scale = Vector2(0.55, 0.55)
+sprite_frames = SubResource("SpriteFrames_cwka4")
+
 [node name="VortexIdle" type="AnimatedSprite2D" parent="PTSD"]
 z_index = 1
 position = Vector2(1784, 807)
 scale = Vector2(0.55, 0.55)
 sprite_frames = SubResource("SpriteFrames_hoekx")
 metadata/_edit_lock_ = true
+
+[node name="VortexDeath" type="AnimatedSprite2D" parent="PTSD"]
+visible = false
+z_index = 1
+position = Vector2(1784, 807)
+scale = Vector2(0.55, 0.55)
+sprite_frames = SubResource("SpriteFrames_novn0")
 
 [node name="Zap Collision" type="Area2D" parent="PTSD"]
 script = ExtResource("104_ngvgy")
@@ -2319,6 +2422,19 @@ scale = Vector2(0.6, 0.6)
 sprite_frames = SubResource("SpriteFrames_poxkh")
 centered = false
 
+[node name="LyxDead" type="AnimatedSprite2D" parent="."]
+visible = false
+position = Vector2(-189, 36)
+scale = Vector2(0.55, 0.55)
+sprite_frames = SubResource("SpriteFrames_yxeod")
+centered = false
+
+[node name="LyxDeadHealthBar" type="Sprite2D" parent="."]
+visible = false
+z_index = 2
+texture = ExtResource("64_ry6kd")
+centered = false
+
 [node name="Turns" type="Node2D" parent="."]
 script = ExtResource("122_ouch8")
 
@@ -2464,15 +2580,16 @@ centered = false
 [connection signal="shocklevri" from="PTSD" to="PTSD/Spells" method="_on_ptsd_shocklevri"]
 [connection signal="shocklyx" from="PTSD" to="PTSD/Spells" method="_on_ptsd_shocklyx"]
 [connection signal="vortexchosen" from="PTSD" to="Levri/Spells" method="_on_ptsd_vortexchosen"]
+[connection signal="vortexisdead" from="PTSD" to="Turns" method="_on_ptsd_vortexisdead"]
 [connection signal="vortexrevive" from="PTSD" to="PTSD/Spells" method="_on_ptsd_vortexrevive"]
 [connection signal="vortexshielddown" from="PTSD" to="PTSD" method="_on_vortexshielddown"]
-[connection signal="vortexshielddown" from="PTSD" to="PTSD/Spells" method="_on_ptsd_vortexshielddown"]
 [connection signal="vortexturnover" from="PTSD" to="Turns" method="_on_ptsd_vortexturnover"]
 [connection signal="waityourturn" from="PTSD" to="Levri" method="_on_ptsd_waityourturn"]
 [connection signal="waityourturn" from="PTSD" to="Lyx" method="_on_ptsd_waityourturn"]
 [connection signal="youturn" from="PTSD" to="Levri" method="_on_ptsd_youturn"]
 [connection signal="youturn" from="PTSD" to="Lyx" method="_on_ptsd_youturn"]
 [connection signal="zapchosen" from="PTSD" to="Levri/Spells" method="_on_ptsd_zapchosen"]
+[connection signal="zapisdead" from="PTSD" to="Turns" method="_on_ptsd_zapisdead"]
 [connection signal="zaprevive" from="PTSD" to="PTSD/Spells" method="_on_ptsd_zaprevive"]
 [connection signal="zapshielddown" from="PTSD" to="PTSD" method="_on_zapshielddown"]
 [connection signal="zapshielddown" from="PTSD" to="PTSD/Spells" method="_on_ptsd_zapshielddown"]
@@ -2510,6 +2627,9 @@ centered = false
 [connection signal="static_over" from="PTSD/Spells" to="Turns" method="_on_spells_static_over"]
 [connection signal="timeout" from="PTSD/Spells/Timer2" to="PTSD/Spells" method="_on_timer_2_timeout"]
 [connection signal="timeout" from="PTSD/Timer" to="PTSD" method="_on_timer_timeout"]
+[connection signal="lyxdead" from="Lyx" to="." method="_on_lyx_lyxdead"]
+[connection signal="lyxdead" from="Lyx" to="PTSD" method="_on_lyx_lyxdead"]
+[connection signal="lyxdead" from="Lyx" to="Turns" method="_on_lyx_lyxdead"]
 [connection signal="lyxguarddown" from="Lyx" to="Lyx/Spells" method="_on_lyx_lyxguarddown"]
 [connection signal="lyxturnover" from="Lyx" to="Turns" method="_on_lyx_lyxturnover"]
 [connection signal="waityourturn" from="Lyx" to="Levri" method="_on_lyx_waityourturn"]

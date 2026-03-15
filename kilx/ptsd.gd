@@ -64,37 +64,47 @@ func _process(_delta):
 			$VortexChoose.hide()
 	
 	if chooserush:
-		if zapinside:
-			$ZapChoose.show()
+		if zapdead:
+			pass
 		else:
-			$ZapChoose.hide()
-		if Input.is_action_just_pressed("Interact") and zapinside:
-			emit_signal("rushzapchosen")
-			chooserush = false
-			$ZapChoose.hide()
-		if vortexinside:
-			$VortexChoose.show()
+			if zapinside:
+				$ZapChoose.show()
+			else:
+				$ZapChoose.hide()
+			if Input.is_action_just_pressed("Interact") and zapinside:
+					emit_signal("rushzapchosen")
+					chooserush = false
+					$ZapChoose.hide()
+		if vortexdead:
+			pass
 		else:
-			$VortexChoose.hide()
-		if Input.is_action_just_pressed("Interact") and vortexinside:
-			emit_signal("rushvortexchosen")
-			chooserush = false
-			$VortexChoose.hide()
+			if vortexinside:
+				$VortexChoose.show()
+			else:
+				$VortexChoose.hide()
+			if Input.is_action_just_pressed("Interact") and vortexinside:
+				emit_signal("rushvortexchosen")
+				chooserush = false
+				$VortexChoose.hide()
 	
-	elif Input.is_action_just_pressed("Interact") and zapinside and myturn:
+	elif Input.is_action_just_pressed("Interact") and zapinside and myturn and zapturn:
 		if $ZapInfo.visible:
 			$ZapInfo.hide()
 			emit_signal("youturn")
+			vortexturn = true
 		else:
 			$ZapInfo.show()
 			emit_signal("waityourturn")
-	elif Input.is_action_just_pressed("Interact") and vortexinside and myturn:
+			vortexturn = false
+	elif Input.is_action_just_pressed("Interact") and vortexinside and myturn and vortexturn:
 		if $VortexInfo.visible:
 			$VortexInfo.hide()
 			emit_signal("youturn")
+			zapturn = true
 		else:
 			$VortexInfo.show()
 			emit_signal("waityourturn")
+			zapturn = false
 	else:
 		pass
 	
@@ -125,6 +135,11 @@ func _process(_delta):
 			$ZapHealthBar.play("0")
 			death_count()
 			zapdead = true
+			emit_signal("zapisdead")
+			$ZapIdle.hide()
+			$ZapIdle.stop()
+			$ZapDeath.show()
+			$ZapDeath.play()
 	
 	if vortexdead:
 		pass
@@ -153,10 +168,20 @@ func _process(_delta):
 			$VortexHealthBar.play("0")
 			death_count()
 			vortexdead = true
+			emit_signal("vortexisdead")
+			$VortexIdle.hide()
+			$VortexIdle.stop()
+			$VortexDeath.show()
+			$VortexDeath.play()
 	
 	if death >= 2:
 		emit_signal("ptsddeath")
 
+var zapturn := false
+var vortexturn := false
+
+signal zapisdead
+signal vortexisdead
 var zapdead := false
 var vortexdead := false
 func death_count():
@@ -182,10 +207,14 @@ func _on_levri_waityourturn() -> void:
 	myturn = false
 func _on_levri_youturn() -> void:
 	myturn = true
+	zapturn = true
+	vortexturn = true
 func _on_lyx_waityourturn() -> void:
 	myturn = false
 func _on_lyx_youturn() -> void:
 	myturn = true
+	zapturn = true
+	vortexturn = true
 
 # Zap's moves
 signal shocklyx
@@ -201,8 +230,12 @@ func roll_for_moves_zap():
 	var random_float = randf()
 	
 	if random_float < 0.25:
-		print("shocklyx")
-		emit_signal("shocklyx")
+		if lyxdead:
+			print("shocklyx")
+			emit_signal("shocklyx")
+		else:
+			print("undecided")
+			roll_for_moves_zap()
 	elif random_float < 0.50:
 		print("shocklevri")
 		emit_signal("shocklevri")
@@ -210,7 +243,10 @@ func roll_for_moves_zap():
 		print("static")
 		emit_signal("zapstatic")
 	else:
-		if vortexhealth <= 90:
+		if vortexdead:
+			print("undecided")
+			roll_for_moves_zap()
+		elif vortexhealth <= 90:
 			print("zaprevive")
 			emit_signal("zaprevive")
 		else:
@@ -268,8 +304,12 @@ func roll_for_moves_vortex():
 	var random_float = randf()
 	
 	if random_float < 0.25:
-		print("breathlesslyx")
-		emit_signal("breathlesslyx")
+		if lyxdead:
+			print("breathlesslyx")
+			emit_signal("breathlesslyx")
+		else:
+			print("undecided")
+			roll_for_moves_vortex()
 	elif random_float < 0.50:
 		print("breathlesslevri")
 		emit_signal("breathlesslevri")
@@ -277,7 +317,10 @@ func roll_for_moves_vortex():
 		print("incorporeal")
 		emit_signal("incorporeal")
 	else:
-		if zaphealth < 90:
+		if zapdead:
+			print("undecided")
+			roll_for_moves_vortex()
+		elif zaphealth < 90:
 			print("vortexrevive")
 			emit_signal("vortexrevive")
 		else:
@@ -342,6 +385,8 @@ func _on_levri_idtraitstop() -> void:
 	doubledamage = false
 
 func _on_spells_strikezap_over() -> void:
+	if lyxdead:
+		return
 	if zapshield:
 		zapshield = false
 		emit_signal("zapshielddown")
@@ -352,6 +397,8 @@ func _on_spells_strikezap_over() -> void:
 		zaphealth -= 20
 		print(zaphealth)
 func _on_spells_strikevortex_over() -> void:
+	if lyxdead:
+		return
 	if vortexshield:
 		vortexshield = false
 		emit_signal("vortexshielddown")
@@ -363,6 +410,8 @@ func _on_spells_strikevortex_over() -> void:
 		print(vortexhealth)
 
 func _on_spells_ripzap_over() -> void:
+	if lyxdead:
+		return
 	if zapshield:
 		zapshield = false
 		emit_signal("zapshielddown")
@@ -373,6 +422,8 @@ func _on_spells_ripzap_over() -> void:
 		zaphealth -= 10
 		print(zaphealth)
 func _on_spells_ripvortex_over() -> void:
+	if lyxdead:
+		return
 	if vortexshield:
 		vortexshield = false
 		emit_signal("vortexshielddown")
@@ -384,6 +435,8 @@ func _on_spells_ripvortex_over() -> void:
 		print(vortexhealth)
 
 func _on_spells_burnstatusoverzap() -> void:
+	if lyxdead:
+		return
 	if zapshield:
 		zapshield = false
 		emit_signal("zapshielddown")
@@ -392,6 +445,8 @@ func _on_spells_burnstatusoverzap() -> void:
 		zaphealth -= 10
 		print(zaphealth)
 func _on_spells_burnstatusovervortex() -> void:
+	if lyxdead:
+		return
 	if vortexshield:
 		vortexshield = false
 		emit_signal("vortexshielddown")
@@ -401,6 +456,8 @@ func _on_spells_burnstatusovervortex() -> void:
 		print(vortexhealth)
 
 func _on_spells_rushzap_over() -> void:
+	if lyxdead:
+		return
 	if zapshield:
 		zapshield = false
 		emit_signal("zapshielddown")
@@ -409,6 +466,8 @@ func _on_spells_rushzap_over() -> void:
 		for i in range(1):
 			rushzap_damage()
 func _on_spells_rushvortex_over() -> void:
+	if lyxdead:
+		return
 	if vortexshield:
 		vortexshield = false
 		emit_signal("vortexshielddown")
@@ -418,6 +477,8 @@ func _on_spells_rushvortex_over() -> void:
 			rushvortex_damage()
 
 func rushzap_damage():
+	if lyxdead:
+		return
 	if zapshield:
 		zapshield = false
 		emit_signal("zapshielddown")
@@ -450,6 +511,8 @@ func rushzap_damage():
 				print(zaphealth)
 
 func rushvortex_damage():
+	if lyxdead:
+		return
 	if vortexshield:
 		vortexshield = false
 		emit_signal("vortexshielddown")
@@ -515,3 +578,16 @@ func _on_turns_vortexshieldoff() -> void:
 
 func _on_turns_zapshieldoff() -> void:
 	zapshield = false
+
+var lyxdead := true
+var nuked := false
+func _on_lyx_lyxdead() -> void:
+	if nuked:
+		pass
+	else:
+		lyxdead = false
+		nuked = true
+		zaphealth -= 40
+		print(zaphealth)
+		vortexhealth -= 40
+		print(vortexhealth)

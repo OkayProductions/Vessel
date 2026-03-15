@@ -82,26 +82,36 @@ signal cauterize
 
 func _on_turns_flame_claw_turn() -> void:
 	for i in range(1):
-		get_item_rarity()
+		choose_spell()
 
-func get_item_rarity():
+func choose_spell():
 	var random_float = randf()
 	
 	if random_float < 0.20:
-		print("LyxFire")
-		emit_signal("lyxfire")
+		if lyxdead:
+			choose_spell()
+		else:
+			print("LyxFire")
+			emit_signal("lyxfire")
 	elif random_float < 0.40:
 		print("LevriFire")
 		emit_signal("levrifire")
 	elif random_float < 0.60:
-		print("LyxBurn")
-		emit_signal("lyxburn")
+		if lyxdead:
+			choose_spell()
+		else:
+			print("LyxBurn")
+			emit_signal("lyxburn")
 	elif random_float < 0.80:
 		print("LevriBurn")
 		emit_signal("levriburn")
 	elif random_float < 1:
-		print("Cauterize")
-		emit_signal("cauterize")
+		if health > 90:
+			print("healthpass works")
+			choose_spell()
+		else:
+			print("Cauterize")
+			emit_signal("cauterize")
 
 
 func _on_spells_lyxfire_over() -> void:
@@ -221,3 +231,7 @@ func _on_levri_infernosdesperationtrait() -> void:
 
 func _on_levri_idtraitstop() -> void:
 	doubledamage = false
+
+var lyxdead := false
+func _on_lyx_lyxdead() -> void:
+	lyxdead = true

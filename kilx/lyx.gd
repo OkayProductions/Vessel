@@ -6,6 +6,7 @@ var myturn := true
 signal waityourturn
 signal youturn
 signal lyxturnover
+signal lyxdead
 
 func _ready():
 	connect("mouse_entered", Callable(self, "_on_mouse_entered"))
@@ -51,7 +52,12 @@ func _process(_delta):
 		$LyxHealthBar.play("10")
 	if health <= 9:
 		$LyxHealthBar.play("0")
-		pass
+		$LyxHealthBar.play("0")
+		_on_lyx_dead()
+		self.hide()
+
+func _on_lyx_dead():
+	emit_signal("lyxdead")
 
 func _on_levri_waityourturn() -> void: 
 	myturn = false
