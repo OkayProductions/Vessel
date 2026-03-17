@@ -6,6 +6,7 @@ var myturn := true
 signal waityourturn
 signal youturn
 signal lyxturnover
+signal lyxisdead
 
 func _ready():
 	connect("mouse_entered", Callable(self, "_on_mouse_entered"))
@@ -51,20 +52,34 @@ func _process(_delta):
 		$LyxHealthBar.play("10")
 	if health <= 9:
 		$LyxHealthBar.play("0")
-		pass
+		emit_signal("lyxisdead")
+		self.hide()
 
 func _on_levri_waityourturn() -> void: 
 	myturn = false
 func _on_levri_youturn() -> void:
 	myturn = true
-
+func _on_spells_lyxnotyourturn() -> void:
+	myturn = false
+func _on_venom_king_waityourturn() -> void:
+	myturn = false
+func _on_venom_king_youturn() -> void:
+	myturn = true
+func _on_goopy_waityourturn() -> void:
+	myturn = false
+func _on_goopy_youturn() -> void:
+	myturn = true
+func _on_goober_waityourturn() -> void:
+	myturn = false
+func _on_goober_youturn() -> void:
+	myturn = true
 
 func _on_guard_guard() -> void:
 	$LyxIdle.hide()
 	$LyxIdle.stop()
 	$LyxInfo.hide()
 	myturn = false
-func _on_spells_guard_over() -> void:
+func _on_spells_lyx_guard_over() -> void:
 	$LyxIdle.show()
 	$LyxIdle.play()
 	myturn = true
@@ -117,3 +132,49 @@ var guard := false
 
 func _on_turns_guardofflyx() -> void:
 	guard = false
+
+func _on_spells_impulsivelyx_over() -> void:
+	if guard:
+		guard = false
+		emit_signal("lyxguarddown")
+	else:
+		roll_for_impulsive_damage()
+
+func roll_for_impulsive_damage():
+	var random_float = randf()
+	
+	if random_float < 0.16:
+		pass
+	elif random_float < 0.32:
+		health -= 10
+	elif random_float < 0.48:
+		health -= 20
+	elif random_float < 0.64:
+		health -= 30
+	elif random_float < 0.80:
+		health -= 40
+	elif random_float < 0.96:
+		health -= 50
+	else:
+		roll_for_impulsive_damage()
+
+func _on_spells_calculatedlyx_over() -> void:
+	if guard:
+		guard = false
+		emit_signal("lyxguarddown")
+	else:
+		health -= 20
+
+func _on_spells_handlyx_over() -> void:
+	if guard:
+		guard = false
+		emit_signal("lyxguarddown")
+	else:
+		health -= 10
+
+func _on_spells_mouthlyx_over() -> void:
+	if guard:
+		guard = false
+		emit_signal("lyxguarddown")
+	else:
+		health -= 10

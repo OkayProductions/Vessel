@@ -194,7 +194,6 @@ func _on_spells_showzapidle() -> void:
 func _on_spells_hidezapidle() -> void:
 	$ZapIdle.hide()
 	myturn = false
-	$ZapIdle.hide()
 func _on_spells_showvortexidle() -> void:
 	$VortexIdle.show()
 	myturn = true
@@ -223,8 +222,7 @@ signal zapstatic
 signal zaprevive
 
 func _on_turns_zap_turn() -> void:
-	for i in range(1):
-		roll_for_moves_zap()
+	roll_for_moves_zap()
 
 func roll_for_moves_zap():
 	var random_float = randf()
@@ -263,8 +261,7 @@ func _on_spells_static_over() -> void:
 	zapshield = true
 func _on_spells_revivezap_over() -> void:
 	emit_signal("zapturnover")
-	for i in range(1):
-		roll_for_vortex_health()
+	roll_for_vortex_health()
 
 func roll_for_vortex_health():
 	var random_float = randf()

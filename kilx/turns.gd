@@ -23,7 +23,14 @@ func _on_levri() -> void:
 	for i in range(1):
 		efficient_trait()
 	
-	if efficienttrait:
+	if efficientpass:
+		$LevriTurn.show()
+		$LevriTurn.play()
+		emit_signal("LevriTurn")
+		
+		await $LevriTurn.animation_finished
+		$LevriTurn.hide()
+	elif efficienttrait:
 		emit_signal("lyx")
 		efficienttrait = false
 		efficienttraitdone = true
@@ -109,9 +116,11 @@ func _on_spells_lyx_guard_over() -> void:
 func _on_spells_heavyguard_over() -> void:
 	lyxheavyguardon = true
 
+var efficientpass := false
+
 func efficient_trait():
 	if lyxdead:
-		pass
+		efficientpass = true
 	elif efficienttraitdone:
 		pass
 	else:

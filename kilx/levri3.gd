@@ -67,6 +67,18 @@ func _on_lyx_waityourturn() -> void:
 	myturn = false
 func _on_lyx_youturn() -> void:
 	myturn = true
+func _on_venom_king_waityourturn() -> void:
+	myturn = false
+func _on_venom_king_youturn() -> void:
+	myturn = true
+func _on_goopy_waityourturn() -> void:
+	myturn = false
+func _on_goopy_youturn() -> void:
+	myturn = true
+func _on_goober_waityourturn() -> void:
+	myturn = false
+func _on_goober_youturn() -> void:
+	myturn = true
 
 signal infernosdesperationtrait
 signal idtraitstop
@@ -85,7 +97,12 @@ func vampirism_trait():
 			pass
 		else:
 			health += 10
-		
+
+func _on_spells_idlehide() -> void:
+	$LevriIdle.hide()
+	$LevriIdle.stop()
+
+
 func _on_royal_order_royalorder() -> void:
 	$LevriIdle.hide()
 	$LevriIdle.stop()
@@ -98,48 +115,45 @@ func _on_spells_royalorder_over() -> void:
 	emit_signal("youturn")
 
 func _on_strike_strike() -> void:
-	$LevriIdle.hide()
-	$LevriIdle.stop()
 	$LevriInfo.hide()
 	myturn = false
-func _on_spells_strike_over() -> void:
-	$LevriIdle.show()
-	$LevriIdle.play()
-	myturn = true
-	emit_signal("youturn")
-	emit_signal("levriturnover")
-	
-	for i in range(1):
-		vampirism_trait()
+func _on_spells_strikevenomking_over() -> void:
+	attack_over()
+func _on_spells_strikegoopy_over() -> void:
+	attack_over()
+func _on_spells_strikegoober_over() -> void:
+	attack_over()
 
 func _on_rip_rip() -> void:
-	$LevriIdle.hide()
-	$LevriIdle.stop()
 	$LevriInfo.hide()
 	myturn = false
-func _on_spells_rip_over() -> void:
-	$LevriIdle.show()
-	$LevriIdle.play()
-	myturn = true
-	emit_signal("youturn")
-	emit_signal("levriturnover")
-	
-	for i in range(1):
-		vampirism_trait()
+func _on_spells_ripvenomking_over() -> void:
+	attack_over()
+func _on_spells_ripgoopy_over() -> void:
+	attack_over()
+func _on_spells_ripgoober_over() -> void:
+	attack_over()
 
 func _on_rush_rush() -> void:
-	$LevriIdle.hide()
-	$LevriIdle.stop()
 	$LevriInfo.hide()
 	myturn = false
-func _on_spells_rush_over() -> void:
-	$LevriIdle.show()
-	$LevriIdle.play()
-	myturn = true
-	emit_signal("youturn")
-	emit_signal("levriturnover")
-	
-	for i in range(1):
+func _on_spells_rushvenomking_over() -> void:
+	attack_over()
+func _on_spells_rushgoopy_over() -> void:
+	attack_over()
+func _on_spells_rushgoober_over() -> void:
+	attack_over()
+
+func attack_over():
+	if statuseffect:
+		pass
+	else:
+		$LevriIdle.show()
+		$LevriIdle.play()
+		myturn = true
+		emit_signal("youturn")
+		emit_signal("levriturnover")
+		
 		vampirism_trait()
 
 func _on_guard_guard() -> void:
@@ -154,17 +168,6 @@ func _on_spells_guard_over() -> void:
 	emit_signal("youturn")
 	emit_signal("levriturnover")
 	guard = true
-
-# Damage intake starts here
-signal gaurddown
-signal heavyguarddown
-
-var health := 100
-var guard := false
-var heavyguard := false
-
-func _on_turns_guardoff() -> void:
-	guard = false
 
 # Lyx's help
 func _on_spells_heavyguard_over() -> void:
@@ -185,3 +188,103 @@ func _on_spells_giver_over() -> void:
 		health = 100
 	else:
 		health += 10
+
+# Damage intake starts here
+signal guarddown
+signal heavyguarddown
+
+var health := 100
+var guard := false
+var heavyguard := false
+
+func _on_turns_guardoff() -> void:
+	guard = false
+
+func _on_spells_impulsivelevri_over() -> void:
+	if guard:
+		guard = false
+		emit_signal("guarddown")
+	else:
+		roll_for_impulsive_damage()
+
+func roll_for_impulsive_damage():
+	var random_float = randf()
+	
+	if random_float < 0.16:
+		pass
+	elif random_float < 0.32:
+		if heavyguard:
+			emit_signal("heavyguarddown")
+		else:
+			health -= 10
+	elif random_float < 0.48:
+		if heavyguard:
+			emit_signal("heavyguarddown")
+		else:
+			health -= 20
+	elif random_float < 0.64:
+		if heavyguard:
+			health -= 10
+			emit_signal("heavyguarddown")
+		else:
+			health -= 30
+	elif random_float < 0.80:
+		if heavyguard:
+			health -= 20
+			emit_signal("heavyguarddown")
+		else:
+			health -= 40
+	elif random_float < 0.96:
+		if heavyguard:
+			health -= 30
+			emit_signal("heavyguarddown")
+		else:
+			health -= 50
+	else:
+		roll_for_impulsive_damage()
+
+func _on_spells_calculatedlevri_over() -> void:
+	if guard:
+		guard = false
+		emit_signal("guarddown")
+	elif heavyguard:
+		heavyguard = false
+		emit_signal("heavyguarddown")
+	else:
+		health -= 20
+
+func _on_spells_levricalculatedstatus_over() -> void:
+	if guard:
+		guard = false
+		emit_signal("guarddown")
+	elif heavyguard:
+		heavyguard = false
+		emit_signal("heavyguarddown")
+	else:
+		health -= 20
+		statuseffect = false
+		attack_over()
+
+func _on_spells_handlevri_over() -> void:
+	if guard:
+		guard = false
+		emit_signal("guarddown")
+	elif heavyguard:
+		heavyguard = false
+		emit_signal("heavyguarddown")
+	else:
+		health -= 10
+
+func _on_spells_mouthlevri_over() -> void:
+	if guard:
+		guard = false
+		emit_signal("guarddown")
+	elif heavyguard:
+		heavyguard = false
+		emit_signal("heavyguarddown")
+	else:
+		health -= 10
+
+var statuseffect := false
+func _on_turns_levricalculatedstatus() -> void:
+	statuseffect = true

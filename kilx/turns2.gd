@@ -24,8 +24,15 @@ func _on_lyx() -> void:
 func _on_levri() -> void:
 	for i in range(1):
 		efficient_trait()
+	
+	if efficientpass:
+		$LevriTurn.show()
+		$LevriTurn.play()
+		emit_signal("LevriTurn")
 		
-	if efficienttrait:
+		await $LevriTurn.animation_finished
+		$LevriTurn.hide()
+	elif efficienttrait:
 		emit_signal("lyx")
 		efficienttrait = false
 		efficienttraitdone = true
@@ -128,6 +135,8 @@ func _on_spells_royalorder_over() -> void:
 	if vortexburn >= 1 and vortexburn <= 2:
 		emit_signal("vortexburnstatus")
 		vortexburn += 1
+	elif lyxdead:
+		emit_signal("levri")
 	else:
 		emit_signal("lyx")
 
@@ -146,9 +155,11 @@ func _on_spells_lyx_guard_over() -> void:
 func _on_spells_heavyguard_over() -> void:
 	lyxheavyguardon = true
 
+var efficientpass := false
+
 func efficient_trait():
 	if lyxdead:
-		pass
+		efficientpass = true
 	elif efficienttraitdone:
 		pass
 	else:

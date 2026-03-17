@@ -1,6 +1,6 @@
 extends Node2D
 
-signal guard_over
+signal lyx_guard_over
 signal heavyguard_over
 signal aid_over
 signal giver_over
@@ -16,7 +16,7 @@ func _on_guard_guard() -> void:
 	$LyxAttack.stop()
 	$LyxAttack.hide()
 	$Guard.play("guard")
-	emit_signal("guard_over")
+	emit_signal("lyx_guard_over")
 
 func _on_heavy_guard_heavyguard() -> void:
 	$LyxAttack.show()

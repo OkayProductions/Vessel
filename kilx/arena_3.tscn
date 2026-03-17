@@ -1,4 +1,4 @@
-[gd_scene load_steps=299 format=3 uid="uid://b0b0ww7wj7b4w"]
+[gd_scene load_steps=337 format=3 uid="uid://b0b0ww7wj7b4w"]
 
 [ext_resource type="Script" uid="uid://daq8hohabaapg" path="res://arena_3.gd" id="1_07wxd"]
 [ext_resource type="Texture2D" uid="uid://cewblhig652um" path="res://Assets/Arena 3/Ballroom_20260310233739.jpg" id="1_o0nvp"]
@@ -122,18 +122,25 @@
 [ext_resource type="Texture2D" uid="uid://cpx8hdhftec08" path="res://Assets/Lyx/Heavy Guard_20260305201127.png" id="119_vo54s"]
 [ext_resource type="Texture2D" uid="uid://dg6o8j7tmh347" path="res://Assets/Lyx/Heavy Guard_20260305201130.png" id="120_dd3so"]
 [ext_resource type="Texture2D" uid="uid://dd6fi8tmsp0bl" path="res://Assets/Lyx/Lyx_s Turn_20260307120906.png" id="122_5d00e"]
-[ext_resource type="Script" uid="uid://tetgkongwgvl" path="res://gooners.gd" id="122_62ys8"]
+[ext_resource type="Script" uid="uid://nug2iwo7t3c4" path="res://venom_king.gd" id="122_e1bqw"]
+[ext_resource type="Texture2D" uid="uid://dwvgoaicte1nq" path="res://Assets/Lyx/Lyx Death_20260314133807.png" id="122_wrovv"]
+[ext_resource type="Texture2D" uid="uid://d25me4wo0ja06" path="res://Assets/Lyx/Lyx Death_20260314133810.png" id="123_nxptw"]
 [ext_resource type="Texture2D" uid="uid://dythpy0dndfw7" path="res://Assets/VenomKing/Health Bar_20260310210505.png" id="123_pwdkd"]
 [ext_resource type="Texture2D" uid="uid://bwv60lq53utek" path="res://Assets/Lyx/Lyx_s Turn_20260307120909.png" id="123_qsej1"]
 [ext_resource type="Texture2D" uid="uid://coxu6cwalao3m" path="res://Assets/VenomKing/Health Bar_20260310210511.png" id="124_6x816"]
+[ext_resource type="Texture2D" uid="uid://bjmr6ffap6a1y" path="res://Assets/Lyx/Lyx Death_20260314133812.png" id="124_rht8n"]
 [ext_resource type="Texture2D" uid="uid://c1n7wi0xlp8bk" path="res://Assets/Lyx/Lyx_s Turn_20260307120911.png" id="124_sl2nv"]
+[ext_resource type="Texture2D" uid="uid://brbpe6l46421n" path="res://Assets/Lyx/Lyx Death_20260314133756.png" id="125_c0tyt"]
 [ext_resource type="Texture2D" uid="uid://cd22mqvx2268r" path="res://Assets/Lyx/Lyx_s Turn_20260307120914.png" id="125_cg4lc"]
 [ext_resource type="Texture2D" uid="uid://l0r0tks5bpxf" path="res://Assets/VenomKing/Health Bar_20260310210554.png" id="125_yvpuo"]
+[ext_resource type="Texture2D" uid="uid://mi4xakkp5nne" path="res://Assets/Lyx/Lyx Death_20260314133759.png" id="126_hu0li"]
 [ext_resource type="Texture2D" uid="uid://d0yv7jcmeo6jm" path="res://Assets/Lyx/Lyx_s Turn_20260307120916.png" id="126_m12m3"]
 [ext_resource type="Texture2D" uid="uid://bqeyyx67w70js" path="res://Assets/VenomKing/Health Bar_20260310210514.png" id="126_oge07"]
+[ext_resource type="Texture2D" uid="uid://hbe2b3p54tkl" path="res://Assets/Lyx/Lyx Death_20260314133801.png" id="127_4fl24"]
 [ext_resource type="Texture2D" uid="uid://cssu4i0h5bsc7" path="res://Assets/Levri/Levri_s Turn_20260307120929.png" id="127_o3htc"]
 [ext_resource type="Texture2D" uid="uid://6gbyiv15ghtw" path="res://Assets/VenomKing/Health Bar_20260310210517.png" id="127_sjjda"]
 [ext_resource type="Texture2D" uid="uid://b0vdhy5b3l706" path="res://Assets/VenomKing/Health Bar_20260310210520.png" id="128_bmrp8"]
+[ext_resource type="Texture2D" uid="uid://bugx7fh7auyrq" path="res://Assets/Lyx/Lyx Death_20260314133804.png" id="128_gb1td"]
 [ext_resource type="Texture2D" uid="uid://e5ekvse41g0b" path="res://Assets/Levri/Levri_s Turn_20260307120932.png" id="128_nlek0"]
 [ext_resource type="Texture2D" uid="uid://cgw15vg5g8fse" path="res://Assets/VenomKing/Health Bar_20260310210525.png" id="129_3xjdb"]
 [ext_resource type="Texture2D" uid="uid://b0gu3f22jwm3g" path="res://Assets/Levri/Levri_s Turn_20260307120934.png" id="129_ybbhn"]
@@ -154,24 +161,34 @@
 [ext_resource type="Texture2D" uid="uid://cecpw0fxw5tkb" path="res://Assets/Colours/Untitled790_20260307120239.png" id="140_gj4tj"]
 [ext_resource type="Texture2D" uid="uid://cjom1reuhiiay" path="res://Assets/Goopy/Spell Cards_20260310194306.png" id="140_oiuiy"]
 [ext_resource type="Texture2D" uid="uid://dwnyth7u2nwed" path="res://Assets/Goopy/Spell Cards_20260310194314.png" id="141_2od7u"]
+[ext_resource type="Script" uid="uid://y4w5fx3cio8l" path="res://venom_king_info.gd" id="141_gb1td"]
 [ext_resource type="Texture2D" uid="uid://dw70umg3d7jp6" path="res://Assets/Colours/Untitled790_20260307120242.png" id="141_ynni4"]
 [ext_resource type="Texture2D" uid="uid://c02na5aa054p3" path="res://Assets/Goopy/Spell Cards_20260310194321.png" id="142_4l7bf"]
 [ext_resource type="Texture2D" uid="uid://b6r1aa15l1l0f" path="res://Assets/Colours/Untitled790_20260307120245.png" id="142_nheln"]
+[ext_resource type="Script" uid="uid://cpgtgrx0qewnq" path="res://venomkingtraits.gd" id="143_rb681"]
+[ext_resource type="Texture2D" uid="uid://c35348wn8y7aa" path="res://Assets/VenomKing/VenomKing Death_20260314121112.png" id="143_rh5bf"]
 [ext_resource type="Texture2D" uid="uid://csn3mrjvdx1sk" path="res://Assets/Goober/Spell Cards_20260310195423.png" id="143_y6u0q"]
 [ext_resource type="Texture2D" uid="uid://i5fa7o216m2i" path="res://Assets/Goober/Spell Cards_20260310195434.png" id="144_8cvje"]
 [ext_resource type="Texture2D" uid="uid://c45m2mbmosxlo" path="res://Assets/Arena 3/VS Screen 2_20260311000051.jpg" id="144_buuy3"]
+[ext_resource type="Texture2D" uid="uid://tqglm8a13ljw" path="res://Assets/VenomKing/VenomKing Death_20260314121114.png" id="144_px0el"]
 [ext_resource type="Texture2D" uid="uid://0txgaighloat" path="res://Assets/Goober/Spell Cards_20260310195443.png" id="145_5uunj"]
+[ext_resource type="Script" uid="uid://byeqegc0p3de4" path="res://impulsive.gd" id="145_dieup"]
+[ext_resource type="Texture2D" uid="uid://gwxnq3f207uh" path="res://Assets/VenomKing/VenomKing Death_20260314121118.png" id="145_wnf3i"]
 [ext_resource type="Texture2D" uid="uid://bg1jvyr7x5a00" path="res://Assets/Arena 3/VS Screen 2_20260311000054.jpg" id="145_yae87"]
 [ext_resource type="Texture2D" uid="uid://3hgccmstfxlx" path="res://Assets/VenomKing/VenomKing Idle_20260310131123.png" id="146_ahcdo"]
+[ext_resource type="Texture2D" uid="uid://ccl83fukuag12" path="res://Assets/VenomKing/VenomKing Death_20260314121121.png" id="146_f4ymb"]
 [ext_resource type="Texture2D" uid="uid://bys007wxj8uri" path="res://Assets/Arena 3/VS Screen 2_20260311000056.jpg" id="146_poold"]
 [ext_resource type="Texture2D" uid="uid://s6gnpuqna31h" path="res://Assets/Arena 3/VS Screen 2_20260311000059.jpg" id="147_dpjay"]
+[ext_resource type="Script" uid="uid://c2jop07h50ul7" path="res://calculated.gd" id="147_f5rnb"]
 [ext_resource type="Texture2D" uid="uid://c0o3me0l440u5" path="res://Assets/VenomKing/VenomKing Idle_20260310131126.png" id="147_srk8c"]
 [ext_resource type="Texture2D" uid="uid://dosnkq2eg7yf1" path="res://Assets/VenomKing/VenomKing Idle_20260310131129.png" id="148_lysex"]
 [ext_resource type="Texture2D" uid="uid://pjd6il7n5dlc" path="res://Assets/Arena 3/VS Screen 2_20260311000101.jpg" id="148_u34dw"]
+[ext_resource type="Script" uid="uid://bqycue5q0rkna" path="res://silent.gd" id="149_4uewi"]
 [ext_resource type="Texture2D" uid="uid://gisuhad8bh5i" path="res://Assets/Arena 3/VS Screen 2_20260311000103.jpg" id="149_hm8i5"]
 [ext_resource type="Texture2D" uid="uid://c2nj3hqcknx4i" path="res://Assets/Goopy/Goopy Idle_20260310151354.png" id="149_oef6v"]
 [ext_resource type="Texture2D" uid="uid://dffkhg8tpq8e5" path="res://Assets/Goopy/Goopy Idle_20260310151358.png" id="150_aibh7"]
 [ext_resource type="Texture2D" uid="uid://dvgs6icsaxw83" path="res://Assets/Goopy/Goopy Idle_20260310151400.png" id="151_f7ic7"]
+[ext_resource type="Script" uid="uid://bv2js784f23md" path="res://bribery.gd" id="151_m703g"]
 [ext_resource type="Texture2D" uid="uid://inhosawsgatq" path="res://Assets/Goober/Goober Idle_20260310200035.png" id="152_6f8wl"]
 [ext_resource type="Texture2D" uid="uid://c5r1yxsbg2a4u" path="res://Assets/Goober/Goober Idle_20260310200038.png" id="153_7dgax"]
 [ext_resource type="Texture2D" uid="uid://bx8xik5hpleku" path="res://Assets/Goober/Goober Idle_20260310200041.png" id="154_5k7yd"]
@@ -180,12 +197,14 @@
 [ext_resource type="Texture2D" uid="uid://bqr0bfyy8urp1" path="res://Assets/Goopy/Goopy Attack_20260310151916.png" id="157_w7j67"]
 [ext_resource type="Texture2D" uid="uid://bgf8ahrhcvyh8" path="res://Assets/Goopy/Goopy Attack_20260310151918.png" id="158_0ktye"]
 [ext_resource type="Texture2D" uid="uid://bcubhp762f3fk" path="res://Assets/Goober/Goober Attack_20260310200456.png" id="159_skhre"]
+[ext_resource type="Script" uid="uid://c6ddx16quet6h" path="res://venomkingspells.gd" id="160_dd3so"]
 [ext_resource type="Texture2D" uid="uid://bv84ga2kvaj0s" path="res://Assets/Goober/Goober Attack_20260310200458.png" id="160_tcmki"]
 [ext_resource type="Texture2D" uid="uid://psgnl5lspp1l" path="res://Assets/VenomKing/Impulsive_20260311094006.png" id="161_c6a6u"]
 [ext_resource type="Texture2D" uid="uid://cdmlx3sr4vg2n" path="res://Assets/VenomKing/Impulsive_20260311094009.png" id="162_f50w5"]
 [ext_resource type="Texture2D" uid="uid://ckfixk4f6fucb" path="res://Assets/VenomKing/Impulsive_20260311094012.png" id="163_dwy2d"]
 [ext_resource type="Texture2D" uid="uid://d3pe8g5hf6nq1" path="res://Assets/VenomKing/Impulsive_20260311094014.png" id="164_n6464"]
 [ext_resource type="Texture2D" uid="uid://bjxp0egy77jmg" path="res://Assets/VenomKing/Impulsive_20260311094017.png" id="165_cc5td"]
+[ext_resource type="Script" uid="uid://6i0e1cjbxtj8" path="res://goopy.gd" id="165_hdpki"]
 [ext_resource type="Texture2D" uid="uid://33tgonto47ai" path="res://Assets/VenomKing/Calculated_20260311094834.png" id="166_07wxd"]
 [ext_resource type="Texture2D" uid="uid://d16fhpx87dvmw" path="res://Assets/VenomKing/Calculated_20260311094837.png" id="167_13f7t"]
 [ext_resource type="Texture2D" uid="uid://crcru3b6fqfhr" path="res://Assets/VenomKing/Calculated_20260311094839.png" id="168_e1bqw"]
@@ -204,20 +223,31 @@
 [ext_resource type="Texture2D" uid="uid://cy1d3aij4ftrl" path="res://Assets/VenomKing/Mouth_20260311102004.png" id="181_rht8n"]
 [ext_resource type="Texture2D" uid="uid://bjhw1bapudjq5" path="res://Assets/VenomKing/Mouth_20260311102007.png" id="182_c0tyt"]
 [ext_resource type="Texture2D" uid="uid://c5f1ur30kp5hr" path="res://Assets/VenomKing/Mouth_20260311102010.png" id="183_hu0li"]
+[ext_resource type="Script" uid="uid://daefa552865m2" path="res://goober.gd" id="183_me0wy"]
+[ext_resource type="Script" uid="uid://b23cdivly6dj1" path="res://goopy_info.gd" id="183_rb681"]
 [ext_resource type="Texture2D" uid="uid://cgxck1h0gl4le" path="res://Assets/VenomKing/Mouth_20260311102012.png" id="184_4fl24"]
 [ext_resource type="Texture2D" uid="uid://dmrdsf1avr1ih" path="res://Assets/VenomKing/Mouth_20260311102015.png" id="185_gb1td"]
+[ext_resource type="Script" uid="uid://bxtbe0ma04h6a" path="res://hand.gd" id="185_ghrmn"]
 [ext_resource type="Texture2D" uid="uid://br24py2f8qklc" path="res://Assets/Goopy/Hand_20260311165221.png" id="186_rb681"]
 [ext_resource type="Texture2D" uid="uid://crauptg4y6gef" path="res://Assets/Goopy/Hand_20260311165224.png" id="187_dieup"]
+[ext_resource type="Script" uid="uid://dsqwi2stgom8c" path="res://goopycoin.gd" id="187_vo54s"]
 [ext_resource type="Texture2D" uid="uid://dc2ia4mul58we" path="res://Assets/Goopy/Hand_20260311165227.png" id="188_f5rnb"]
 [ext_resource type="Texture2D" uid="uid://c6jlkpjrmavjt" path="res://Assets/Goopy/Hand_20260311165230.png" id="189_4uewi"]
 [ext_resource type="Texture2D" uid="uid://c8mau7sjcvmgh" path="res://Assets/Goopy/Hand_20260311165233.png" id="190_m703g"]
 [ext_resource type="Texture2D" uid="uid://dd8gpde46rqgg" path="res://Assets/Goober/Coin_20260311103216.png" id="191_ghrmn"]
 [ext_resource type="Texture2D" uid="uid://ct6uk5rc32ptj" path="res://Assets/Goober/Coin_20260311103219.png" id="192_vo54s"]
 [ext_resource type="Texture2D" uid="uid://bn44e7b7g763w" path="res://Assets/Goober/Coin_20260311103222.png" id="193_dd3so"]
+[ext_resource type="Texture2D" uid="uid://dqjmi6a1nhbme" path="res://Assets/Goopy/Goopy Death_20260314124053.png" id="193_o3htc"]
+[ext_resource type="Script" uid="uid://d4loer3fc7ois" path="res://goopyspells.gd" id="193_r00km"]
+[ext_resource type="Texture2D" uid="uid://sxwh6ak6rke3" path="res://Assets/Goopy/Goopy Death_20260314124056.png" id="194_nlek0"]
 [ext_resource type="Texture2D" uid="uid://b3cc3x10n1wg0" path="res://Assets/Goober/Coin_20260311103225.png" id="194_r00km"]
 [ext_resource type="Script" uid="uid://b8gdc4abxb503" path="res://turns3.gd" id="195_gb1td"]
+[ext_resource type="Texture2D" uid="uid://cmiwougs3vrtd" path="res://Assets/Goopy/Goopy Death_20260314124101.png" id="195_ybbhn"]
+[ext_resource type="Script" uid="uid://budrejfe83hmm" path="res://goober_info.gd" id="202_dieup"]
 [ext_resource type="Texture2D" uid="uid://bsien358fmmxj" path="res://Assets/Goopy/Goopy_s Turn_20260310182950.png" id="206_5d00e"]
+[ext_resource type="Script" uid="uid://c33dq28ceqtxk" path="res://mouth.gd" id="206_dd3so"]
 [ext_resource type="Texture2D" uid="uid://o20ruf5uaymc" path="res://Assets/Goopy/Goopy_s Turn_20260310182953.png" id="207_qsej1"]
+[ext_resource type="Script" uid="uid://n3r5bmvpvyax" path="res://goobercoin.gd" id="208_r00km"]
 [ext_resource type="Texture2D" uid="uid://fslv51i71uve" path="res://Assets/Goopy/Goopy_s Turn_20260310182956.png" id="208_sl2nv"]
 [ext_resource type="Texture2D" uid="uid://2pce14nrsres" path="res://Assets/Goopy/Goopy_s Turn_20260310182958.png" id="209_cg4lc"]
 [ext_resource type="Texture2D" uid="uid://b434nypabe3ov" path="res://Assets/Goopy/Goopy_s Turn_20260310183000.png" id="210_m12m3"]
@@ -229,8 +259,12 @@
 [ext_resource type="Texture2D" uid="uid://dvpq73eg2t7sf" path="res://Assets/Goober/Goober_s Turn_20260310183624.png" id="213_ybbhn"]
 [ext_resource type="Texture2D" uid="uid://cxtjaxxg40jhg" path="res://Assets/Goober/Goober_s Turn_20260310183626.png" id="214_cx82f"]
 [ext_resource type="Texture2D" uid="uid://c8u7p4fytpvmw" path="res://Assets/VenomKing/VenomKing_s Turn_20260310173526.png" id="214_hdpki"]
+[ext_resource type="Script" uid="uid://c26ctgjk4kkng" path="res://gooberspells.gd" id="215_5d00e"]
 [ext_resource type="Texture2D" uid="uid://ds6crx7vlhxd4" path="res://Assets/Goober/Goober_s Turn_20260310183629.png" id="215_36o66"]
 [ext_resource type="Texture2D" uid="uid://dmur6wp2aa40y" path="res://Assets/VenomKing/VenomKing_s Turn_20260310173530.png" id="215_me0wy"]
+[ext_resource type="Texture2D" uid="uid://dcdqym31uihay" path="res://Assets/Goober/Goober Death_20260314145401.png" id="218_cx82f"]
+[ext_resource type="Texture2D" uid="uid://v06e5nfye1r4" path="res://Assets/Goober/Goober Death_20260314145404.png" id="219_36o66"]
+[ext_resource type="Texture2D" uid="uid://ct6eyh1aua0h1" path="res://Assets/Goober/Goober Death_20260314145407.png" id="220_xnisr"]
 [ext_resource type="Script" uid="uid://dt0xhxw5v18om" path="res://blackscreen3.gd" id="222_rb681"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_5ohdj"]
@@ -831,189 +865,50 @@ animations = [{
 "speed": 12.0
 }]
 
+[sub_resource type="SpriteFrames" id="SpriteFrames_rb681"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("122_wrovv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("123_nxptw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("124_rht8n")
+}],
+"loop": true,
+"name": &"LyxDead",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("125_c0tyt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("126_hu0li")
+}, {
+"duration": 1.0,
+"texture": ExtResource("127_4fl24")
+}, {
+"duration": 1.0,
+"texture": ExtResource("128_gb1td")
+}, {
+"duration": 1.0,
+"texture": ExtResource("122_wrovv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("123_nxptw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("124_rht8n")
+}],
+"loop": false,
+"name": &"default",
+"speed": 12.0
+}]
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_c6a6u"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("123_pwdkd")
-}],
-"loop": true,
-"name": &"0",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("124_6x816")
-}],
-"loop": true,
-"name": &"10",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("125_yvpuo")
-}],
-"loop": true,
-"name": &"100",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("126_oge07")
-}],
-"loop": true,
-"name": &"20",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("127_sjjda")
-}],
-"loop": true,
-"name": &"30",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("128_bmrp8")
-}],
-"loop": true,
-"name": &"40",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("129_3xjdb")
-}],
-"loop": true,
-"name": &"50",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("130_4owp7")
-}],
-"loop": true,
-"name": &"60",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("131_m8chw")
-}],
-"loop": true,
-"name": &"70",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("132_0dj17")
-}],
-"loop": true,
-"name": &"80",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("133_hps87")
-}],
-"loop": true,
-"name": &"90",
-"speed": 5.0
-}]
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_f50w5"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("123_pwdkd")
-}],
-"loop": true,
-"name": &"0",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("124_6x816")
-}],
-"loop": true,
-"name": &"10",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("125_yvpuo")
-}],
-"loop": true,
-"name": &"100",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("126_oge07")
-}],
-"loop": true,
-"name": &"20",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("127_sjjda")
-}],
-"loop": true,
-"name": &"30",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("128_bmrp8")
-}],
-"loop": true,
-"name": &"40",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("129_3xjdb")
-}],
-"loop": true,
-"name": &"50",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("130_4owp7")
-}],
-"loop": true,
-"name": &"60",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("131_m8chw")
-}],
-"loop": true,
-"name": &"70",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("132_0dj17")
-}],
-"loop": true,
-"name": &"80",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("133_hps87")
-}],
-"loop": true,
-"name": &"90",
-"speed": 5.0
-}]
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_dwy2d"]
 animations = [{
 "frames": [{
 "duration": 1.0,
@@ -1119,18 +1014,6 @@ size = Vector2(393.333, 80)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_e1bqw"]
 size = Vector2(390.667, 73.3331)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_hdpki"]
-size = Vector2(314.615, 81.5382)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_me0wy"]
-size = Vector2(310.767, 79.9998)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_3lvtr"]
-size = Vector2(306.154, 78.461)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_rh5bf"]
-size = Vector2(304.615, 78.4607)
-
 [sub_resource type="SpriteFrames" id="SpriteFrames_px0el"]
 animations = [{
 "frames": [{
@@ -1151,44 +1034,24 @@ animations = [{
 "speed": 8.0
 }]
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_wnf3i"]
+[sub_resource type="SpriteFrames" id="SpriteFrames_uslra"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("149_oef6v")
+"texture": ExtResource("143_rh5bf")
 }, {
 "duration": 1.0,
-"texture": ExtResource("150_aibh7")
+"texture": ExtResource("144_px0el")
 }, {
 "duration": 1.0,
-"texture": ExtResource("151_f7ic7")
+"texture": ExtResource("145_wnf3i")
 }, {
 "duration": 1.0,
-"texture": ExtResource("150_aibh7")
+"texture": ExtResource("146_f4ymb")
 }],
-"loop": true,
+"loop": false,
 "name": &"default",
-"speed": 8.0
-}]
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_f4ymb"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("152_6f8wl")
-}, {
-"duration": 1.0,
-"texture": ExtResource("153_7dgax")
-}, {
-"duration": 1.0,
-"texture": ExtResource("154_5k7yd")
-}, {
-"duration": 1.0,
-"texture": ExtResource("153_7dgax")
-}],
-"loop": true,
-"name": &"default",
-"speed": 8.0
+"speed": 12.0
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_uslra"]
@@ -1196,12 +1059,6 @@ size = Vector2(232, 818)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_au032"]
 size = Vector2(675, 353)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_4rrbl"]
-size = Vector2(246, 458)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_wrovv"]
-size = Vector2(228, 381)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_nxptw"]
 animations = [{
@@ -1211,34 +1068,6 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": ExtResource("156_3wrfk")
-}],
-"loop": false,
-"name": &"default",
-"speed": 12.0
-}]
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_rht8n"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("157_w7j67")
-}, {
-"duration": 1.0,
-"texture": ExtResource("158_0ktye")
-}],
-"loop": false,
-"name": &"default",
-"speed": 12.0
-}]
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_c0tyt"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("159_skhre")
-}, {
-"duration": 1.0,
-"texture": ExtResource("160_tcmki")
 }],
 "loop": false,
 "name": &"default",
@@ -1424,71 +1253,158 @@ animations = [{
 "speed": 12.0
 }]
 
+[sub_resource type="SpriteFrames" id="SpriteFrames_f50w5"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("123_pwdkd")
+}],
+"loop": true,
+"name": &"0",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("124_6x816")
+}],
+"loop": true,
+"name": &"10",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("125_yvpuo")
+}],
+"loop": true,
+"name": &"100",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("126_oge07")
+}],
+"loop": true,
+"name": &"20",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("127_sjjda")
+}],
+"loop": true,
+"name": &"30",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("128_bmrp8")
+}],
+"loop": true,
+"name": &"40",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("129_3xjdb")
+}],
+"loop": true,
+"name": &"50",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("130_4owp7")
+}],
+"loop": true,
+"name": &"60",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("131_m8chw")
+}],
+"loop": true,
+"name": &"70",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("132_0dj17")
+}],
+"loop": true,
+"name": &"80",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("133_hps87")
+}],
+"loop": true,
+"name": &"90",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hdpki"]
+size = Vector2(314.615, 81.5382)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_me0wy"]
+size = Vector2(310.767, 79.9998)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wnf3i"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("150_aibh7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("151_f7ic7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("150_aibh7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("149_oef6v")
+}],
+"loop": true,
+"name": &"default",
+"speed": 8.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_lnkd4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("193_o3htc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("194_nlek0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("195_ybbhn")
+}],
+"loop": false,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wrovv"]
+size = Vector2(228, 381)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_rht8n"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("157_w7j67")
+}, {
+"duration": 1.0,
+"texture": ExtResource("158_0ktye")
+}],
+"loop": false,
+"name": &"default",
+"speed": 12.0
+}]
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_wrknb"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("181_rht8n")
-}, {
-"duration": 1.0,
-"texture": ExtResource("182_c0tyt")
-}, {
-"duration": 1.0,
-"texture": ExtResource("183_hu0li")
-}, {
-"duration": 1.0,
-"texture": ExtResource("184_4fl24")
-}, {
-"duration": 1.0,
-"texture": ExtResource("185_gb1td")
-}, {
-"duration": 1.0,
-"texture": ExtResource("183_hu0li")
-}, {
-"duration": 1.0,
-"texture": ExtResource("184_4fl24")
-}, {
-"duration": 1.0,
-"texture": ExtResource("185_gb1td")
-}],
-"loop": false,
-"name": &"default",
-"speed": 12.0
-}]
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_5r1tv"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("181_rht8n")
-}, {
-"duration": 1.0,
-"texture": ExtResource("182_c0tyt")
-}, {
-"duration": 1.0,
-"texture": ExtResource("183_hu0li")
-}, {
-"duration": 1.0,
-"texture": ExtResource("184_4fl24")
-}, {
-"duration": 1.0,
-"texture": ExtResource("185_gb1td")
-}, {
-"duration": 1.0,
-"texture": ExtResource("183_hu0li")
-}, {
-"duration": 1.0,
-"texture": ExtResource("184_4fl24")
-}, {
-"duration": 1.0,
-"texture": ExtResource("185_gb1td")
-}],
-"loop": false,
-"name": &"default",
-"speed": 12.0
-}]
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_gj4tj"]
 animations = [{
 "frames": [{
 "duration": 1.0,
@@ -1520,7 +1436,7 @@ animations = [{
 "speed": 12.0
 }]
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_ynni4"]
+[sub_resource type="SpriteFrames" id="SpriteFrames_5r1tv"]
 animations = [{
 "frames": [{
 "duration": 1.0,
@@ -1583,6 +1499,221 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": ExtResource("194_r00km")
+}],
+"loop": false,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_dwy2d"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("123_pwdkd")
+}],
+"loop": true,
+"name": &"0",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("124_6x816")
+}],
+"loop": true,
+"name": &"10",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("125_yvpuo")
+}],
+"loop": true,
+"name": &"100",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("126_oge07")
+}],
+"loop": true,
+"name": &"20",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("127_sjjda")
+}],
+"loop": true,
+"name": &"30",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("128_bmrp8")
+}],
+"loop": true,
+"name": &"40",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("129_3xjdb")
+}],
+"loop": true,
+"name": &"50",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("130_4owp7")
+}],
+"loop": true,
+"name": &"60",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("131_m8chw")
+}],
+"loop": true,
+"name": &"70",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("132_0dj17")
+}],
+"loop": true,
+"name": &"80",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("133_hps87")
+}],
+"loop": true,
+"name": &"90",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3lvtr"]
+size = Vector2(306.154, 78.461)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rh5bf"]
+size = Vector2(304.615, 78.4607)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_f4ymb"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("153_7dgax")
+}, {
+"duration": 1.0,
+"texture": ExtResource("154_5k7yd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("153_7dgax")
+}, {
+"duration": 1.0,
+"texture": ExtResource("152_6f8wl")
+}],
+"loop": true,
+"name": &"default",
+"speed": 8.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_kfs6n"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("218_cx82f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("219_36o66")
+}, {
+"duration": 1.0,
+"texture": ExtResource("220_xnisr")
+}],
+"loop": false,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4rrbl"]
+size = Vector2(246, 458)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_c0tyt"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("159_skhre")
+}, {
+"duration": 1.0,
+"texture": ExtResource("160_tcmki")
+}],
+"loop": false,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gj4tj"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("181_rht8n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("182_c0tyt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("183_hu0li")
+}, {
+"duration": 1.0,
+"texture": ExtResource("184_4fl24")
+}, {
+"duration": 1.0,
+"texture": ExtResource("185_gb1td")
+}, {
+"duration": 1.0,
+"texture": ExtResource("183_hu0li")
+}, {
+"duration": 1.0,
+"texture": ExtResource("184_4fl24")
+}, {
+"duration": 1.0,
+"texture": ExtResource("185_gb1td")
+}],
+"loop": false,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ynni4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("181_rht8n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("182_c0tyt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("183_hu0li")
+}, {
+"duration": 1.0,
+"texture": ExtResource("184_4fl24")
+}, {
+"duration": 1.0,
+"texture": ExtResource("185_gb1td")
+}, {
+"duration": 1.0,
+"texture": ExtResource("183_hu0li")
+}, {
+"duration": 1.0,
+"texture": ExtResource("184_4fl24")
+}, {
+"duration": 1.0,
+"texture": ExtResource("185_gb1td")
 }],
 "loop": false,
 "name": &"default",
@@ -2070,27 +2201,81 @@ scale = Vector2(0.3, 0.3)
 sprite_frames = SubResource("SpriteFrames_sc6xt")
 centered = false
 
-[node name="Strike" type="AnimatedSprite2D" parent="Levri/Spells"]
+[node name="Strike (VenomKing)" type="AnimatedSprite2D" parent="Levri/Spells"]
 visible = false
 top_level = true
-position = Vector2(1117, 262)
-scale = Vector2(0.4, 0.4)
+position = Vector2(1143, 275)
+scale = Vector2(0.3, 0.3)
 sprite_frames = SubResource("SpriteFrames_8pic1")
 centered = false
 
-[node name="Rip" type="AnimatedSprite2D" parent="Levri/Spells"]
+[node name="Strike (Goopy)" type="AnimatedSprite2D" parent="Levri/Spells"]
 visible = false
 top_level = true
-position = Vector2(1088, 265)
-scale = Vector2(0.4, 0.4)
+z_index = 1
+position = Vector2(960, 561)
+scale = Vector2(0.25, 0.25)
+sprite_frames = SubResource("SpriteFrames_8pic1")
+centered = false
+
+[node name="Strike (Goober)" type="AnimatedSprite2D" parent="Levri/Spells"]
+visible = false
+top_level = true
+z_index = 1
+position = Vector2(1412, 537)
+scale = Vector2(0.25, 0.25)
+sprite_frames = SubResource("SpriteFrames_8pic1")
+frame = 8
+frame_progress = 1.0
+centered = false
+
+[node name="Rip (VenomKing)" type="AnimatedSprite2D" parent="Levri/Spells"]
+visible = false
+top_level = true
+position = Vector2(1138, 246)
+scale = Vector2(0.3, 0.3)
 sprite_frames = SubResource("SpriteFrames_x1em5")
 centered = false
 
-[node name="Rush" type="AnimatedSprite2D" parent="Levri/Spells"]
+[node name="Rip (Goopy)" type="AnimatedSprite2D" parent="Levri/Spells"]
+visible = false
+top_level = true
+z_index = 1
+position = Vector2(914, 564)
+scale = Vector2(0.25, 0.25)
+sprite_frames = SubResource("SpriteFrames_x1em5")
+centered = false
+
+[node name="Rip (Goober)" type="AnimatedSprite2D" parent="Levri/Spells"]
+visible = false
+top_level = true
+z_index = 1
+position = Vector2(1370, 545)
+scale = Vector2(0.25, 0.25)
+sprite_frames = SubResource("SpriteFrames_x1em5")
+centered = false
+
+[node name="Rush (VenomKing)" type="AnimatedSprite2D" parent="Levri/Spells"]
 visible = false
 z_index = 1
-position = Vector2(749, 324)
+position = Vector2(796, 284)
 scale = Vector2(0.35, 0.35)
+sprite_frames = SubResource("SpriteFrames_7iie2")
+centered = false
+
+[node name="Rush (Goopy)" type="AnimatedSprite2D" parent="Levri/Spells"]
+visible = false
+z_index = 2
+position = Vector2(721, 592)
+scale = Vector2(0.25, 0.25)
+sprite_frames = SubResource("SpriteFrames_7iie2")
+centered = false
+
+[node name="Rush (Goober)" type="AnimatedSprite2D" parent="Levri/Spells"]
+visible = false
+z_index = 2
+position = Vector2(1178, 569)
+scale = Vector2(0.25, 0.25)
 sprite_frames = SubResource("SpriteFrames_7iie2")
 centered = false
 
@@ -2111,6 +2296,7 @@ z_index = 1
 sprite_frames = SubResource("SpriteFrames_2g8ln")
 animation = &"100"
 centered = false
+metadata/_edit_lock_ = true
 
 [node name="LyxInfo" type="Node2D" parent="Lyx"]
 visible = false
@@ -2264,235 +2450,146 @@ scale = Vector2(0.6, 0.6)
 sprite_frames = SubResource("SpriteFrames_poxkh")
 centered = false
 
-[node name="Gooners" type="Area2D" parent="."]
-script = ExtResource("122_62ys8")
-
-[node name="VenomKingHealthBar" type="AnimatedSprite2D" parent="Gooners"]
+[node name="LyxDead" type="AnimatedSprite2D" parent="."]
+visible = false
 z_index = 1
-sprite_frames = SubResource("SpriteFrames_c6a6u")
-animation = &"100"
+position = Vector2(-189, 36)
+scale = Vector2(0.55, 0.55)
+sprite_frames = SubResource("SpriteFrames_rb681")
 centered = false
 
-[node name="GoonyHealthBar" type="AnimatedSprite2D" parent="Gooners"]
+[node name="LyxDeadHealthBar" type="Sprite2D" parent="."]
+visible = false
+z_index = 2
+texture = ExtResource("65_nw631")
+centered = false
+
+[node name="VenomKing" type="Area2D" parent="."]
+script = ExtResource("122_e1bqw")
+
+[node name="VenomKingHealthBar" type="AnimatedSprite2D" parent="VenomKing"]
 z_index = 1
 position = Vector2(-238, 0)
-sprite_frames = SubResource("SpriteFrames_f50w5")
-animation = &"100"
-centered = false
-
-[node name="GooberHealthBar" type="AnimatedSprite2D" parent="Gooners"]
-z_index = 1
-position = Vector2(-477, 0)
-sprite_frames = SubResource("SpriteFrames_dwy2d")
+sprite_frames = SubResource("SpriteFrames_c6a6u")
 animation = &"100"
 centered = false
 metadata/_edit_lock_ = true
 
-[node name="VenomKingInfo" type="Node2D" parent="Gooners"]
+[node name="VenomKingInfo" type="Node2D" parent="VenomKing"]
 visible = false
-z_index = 1
+z_index = 2
 position = Vector2(-72, -118)
 scale = Vector2(0.75, 0.75)
+script = ExtResource("141_gb1td")
 
-[node name="Default" type="Area2D" parent="Gooners/VenomKingInfo"]
+[node name="Default" type="Area2D" parent="VenomKing/VenomKingInfo"]
 
-[node name="Sprite2D" type="Sprite2D" parent="Gooners/VenomKingInfo/Default"]
+[node name="Sprite2D" type="Sprite2D" parent="VenomKing/VenomKingInfo/Default"]
 texture = ExtResource("134_0gj7l")
 centered = false
 
-[node name="Traits" type="Area2D" parent="Gooners/VenomKingInfo"]
+[node name="Traits" type="Area2D" parent="VenomKing/VenomKingInfo"]
+script = ExtResource("143_rb681")
 
-[node name="Sprite2D" type="Sprite2D" parent="Gooners/VenomKingInfo/Traits"]
+[node name="Sprite2D" type="Sprite2D" parent="VenomKing/VenomKingInfo/Traits"]
 visible = false
 texture = ExtResource("135_8bn64")
 centered = false
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Gooners/VenomKingInfo/Traits"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="VenomKing/VenomKingInfo/Traits"]
 position = Vector2(1630.25, 694)
 shape = SubResource("RectangleShape2D_n6464")
 
-[node name="Impulsive" type="Area2D" parent="Gooners/VenomKingInfo"]
+[node name="Impulsive" type="Area2D" parent="VenomKing/VenomKingInfo"]
+script = ExtResource("145_dieup")
 
-[node name="Sprite2D" type="Sprite2D" parent="Gooners/VenomKingInfo/Impulsive"]
+[node name="Sprite2D" type="Sprite2D" parent="VenomKing/VenomKingInfo/Impulsive"]
 visible = false
 texture = ExtResource("136_5x01p")
 centered = false
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Gooners/VenomKingInfo/Impulsive"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="VenomKing/VenomKingInfo/Impulsive"]
 position = Vector2(1626, 842.667)
 shape = SubResource("RectangleShape2D_cc5td")
 metadata/_edit_lock_ = true
 
-[node name="Calculated" type="Area2D" parent="Gooners/VenomKingInfo"]
+[node name="Calculated" type="Area2D" parent="VenomKing/VenomKingInfo"]
+script = ExtResource("147_f5rnb")
 
-[node name="Sprite2D" type="Sprite2D" parent="Gooners/VenomKingInfo/Calculated"]
+[node name="Sprite2D" type="Sprite2D" parent="VenomKing/VenomKingInfo/Calculated"]
 visible = false
 texture = ExtResource("137_ldgl4")
 centered = false
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Gooners/VenomKingInfo/Calculated"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="VenomKing/VenomKingInfo/Calculated"]
 position = Vector2(1626, 920.667)
 shape = SubResource("RectangleShape2D_07wxd")
 metadata/_edit_lock_ = true
 
-[node name="Silent" type="Area2D" parent="Gooners/VenomKingInfo"]
+[node name="Silent" type="Area2D" parent="VenomKing/VenomKingInfo"]
+script = ExtResource("149_4uewi")
 
-[node name="Sprite2D" type="Sprite2D" parent="Gooners/VenomKingInfo/Silent"]
+[node name="Sprite2D" type="Sprite2D" parent="VenomKing/VenomKingInfo/Silent"]
 visible = false
 texture = ExtResource("138_nw631")
 centered = false
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Gooners/VenomKingInfo/Silent"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="VenomKing/VenomKingInfo/Silent"]
 position = Vector2(1628.67, 1070.67)
 shape = SubResource("RectangleShape2D_13f7t")
 
-[node name="Bribery" type="Area2D" parent="Gooners/VenomKingInfo"]
+[node name="Bribery" type="Area2D" parent="VenomKing/VenomKingInfo"]
+script = ExtResource("151_m703g")
 
-[node name="Sprite2D" type="Sprite2D" parent="Gooners/VenomKingInfo/Bribery"]
+[node name="Sprite2D" type="Sprite2D" parent="VenomKing/VenomKingInfo/Bribery"]
 visible = false
 texture = ExtResource("139_dqdm7")
 centered = false
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Gooners/VenomKingInfo/Bribery"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="VenomKing/VenomKingInfo/Bribery"]
 position = Vector2(1627.33, 1222)
 shape = SubResource("RectangleShape2D_e1bqw")
 
-[node name="GoopyInfo" type="Node2D" parent="Gooners"]
+[node name="VenomKingChoose" type="Sprite2D" parent="VenomKing"]
 visible = false
-z_index = 1
-position = Vector2(-109, -324)
-scale = Vector2(0.65, 0.65)
-
-[node name="Default" type="Area2D" parent="Gooners/GoopyInfo"]
+modulate = Color(0, 0, 0, 0.490196)
+position = Vector2(1520, 536)
+scale = Vector2(0.58, 0.58)
+texture = ExtResource("146_ahcdo")
 metadata/_edit_lock_ = true
 
-[node name="Sprite2D" type="Sprite2D" parent="Gooners/GoopyInfo/Default"]
-texture = ExtResource("140_oiuiy")
-centered = false
-metadata/_edit_lock_ = true
-
-[node name="Hand" type="Area2D" parent="Gooners/GoopyInfo"]
-metadata/_edit_lock_ = true
-
-[node name="Sprite2D" type="Sprite2D" parent="Gooners/GoopyInfo/Hand"]
-visible = false
-texture = ExtResource("141_2od7u")
-centered = false
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Gooners/GoopyInfo/Hand"]
-position = Vector2(1587.31, 1586.92)
-shape = SubResource("RectangleShape2D_hdpki")
-
-[node name="Coin" type="Area2D" parent="Gooners/GoopyInfo"]
-
-[node name="Sprite2D" type="Sprite2D" parent="Gooners/GoopyInfo/Coin"]
-visible = false
-texture = ExtResource("142_4l7bf")
-centered = false
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Gooners/GoopyInfo/Coin"]
-position = Vector2(1589.23, 1738.46)
-shape = SubResource("RectangleShape2D_me0wy")
-
-[node name="GooberInfo" type="Node2D" parent="Gooners"]
-visible = false
-z_index = 1
-position = Vector2(347, -310)
-scale = Vector2(0.65, 0.65)
-
-[node name="Default" type="Area2D" parent="Gooners/GooberInfo"]
-metadata/_edit_lock_ = true
-
-[node name="Sprite2D" type="Sprite2D" parent="Gooners/GooberInfo/Default"]
-texture = ExtResource("143_y6u0q")
-centered = false
-
-[node name="Mouth" type="Area2D" parent="Gooners/GooberInfo"]
-
-[node name="Sprite2D" type="Sprite2D" parent="Gooners/GooberInfo/Mouth"]
-visible = false
-texture = ExtResource("144_8cvje")
-centered = false
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Gooners/GooberInfo/Mouth"]
-position = Vector2(1583.85, 1583.85)
-shape = SubResource("RectangleShape2D_3lvtr")
-
-[node name="Coin" type="Area2D" parent="Gooners/GooberInfo"]
-
-[node name="Sprite2D" type="Sprite2D" parent="Gooners/GooberInfo/Coin"]
-visible = false
-texture = ExtResource("145_5uunj")
-centered = false
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Gooners/GooberInfo/Coin"]
-position = Vector2(1584.62, 1739.23)
-shape = SubResource("RectangleShape2D_rh5bf")
-
-[node name="VenomKingIdle" type="AnimatedSprite2D" parent="Gooners"]
+[node name="VenomKingIdle" type="AnimatedSprite2D" parent="VenomKing"]
 position = Vector2(1480, 540)
 scale = Vector2(0.5, 0.5)
 sprite_frames = SubResource("SpriteFrames_px0el")
 metadata/_edit_lock_ = true
 
-[node name="GoopyIdle" type="AnimatedSprite2D" parent="Gooners"]
-position = Vector2(1203, 806)
-scale = Vector2(0.46, 0.46)
-sprite_frames = SubResource("SpriteFrames_wnf3i")
-metadata/_edit_lock_ = true
+[node name="VenomKingDeath" type="AnimatedSprite2D" parent="VenomKing"]
+visible = false
+position = Vector2(1480, 540)
+scale = Vector2(0.5, 0.5)
+sprite_frames = SubResource("SpriteFrames_uslra")
 
-[node name="GooberIdle" type="AnimatedSprite2D" parent="Gooners"]
-position = Vector2(1661, 805)
-scale = Vector2(0.46, 0.46)
-sprite_frames = SubResource("SpriteFrames_f4ymb")
-metadata/_edit_lock_ = true
-
-[node name="VenomKingCollision" type="Area2D" parent="Gooners"]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Gooners/VenomKingCollision"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="VenomKing"]
 position = Vector2(1421, 596)
 shape = SubResource("RectangleShape2D_uslra")
 metadata/_edit_lock_ = true
 
-[node name="CollisionShape2D2" type="CollisionShape2D" parent="Gooners/VenomKingCollision"]
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="VenomKing"]
 position = Vector2(1467.5, 395.5)
 shape = SubResource("RectangleShape2D_au032")
 metadata/_edit_lock_ = true
 
-[node name="GoopyCollision" type="Area2D" parent="Gooners"]
+[node name="Spells" type="Node2D" parent="VenomKing"]
+script = ExtResource("160_dd3so")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Gooners/GoopyCollision"]
-position = Vector2(1675, 820)
-shape = SubResource("RectangleShape2D_4rrbl")
-
-[node name="GooberCollision" type="Area2D" parent="Gooners"]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Gooners/GooberCollision"]
-position = Vector2(1175, 830.5)
-shape = SubResource("RectangleShape2D_wrovv")
-metadata/_edit_lock_ = true
-
-[node name="Spells" type="Node2D" parent="Gooners"]
-
-[node name="VenomKingAttack" type="AnimatedSprite2D" parent="Gooners/Spells"]
+[node name="VenomKingAttack" type="AnimatedSprite2D" parent="VenomKing/Spells"]
 visible = false
 position = Vector2(1480, 540)
 scale = Vector2(0.5, 0.5)
 sprite_frames = SubResource("SpriteFrames_nxptw")
 
-[node name="GoopyAttack" type="AnimatedSprite2D" parent="Gooners/Spells"]
-visible = false
-position = Vector2(1203, 806)
-scale = Vector2(0.46, 0.46)
-sprite_frames = SubResource("SpriteFrames_rht8n")
-
-[node name="GooberAttack" type="AnimatedSprite2D" parent="Gooners/Spells"]
-visible = false
-position = Vector2(1661, 805)
-scale = Vector2(0.46, 0.46)
-sprite_frames = SubResource("SpriteFrames_c0tyt")
-
-[node name="Impulsive (Lyx)" type="AnimatedSprite2D" parent="Gooners/Spells"]
+[node name="Impulsive (Lyx)" type="AnimatedSprite2D" parent="VenomKing/Spells"]
 visible = false
 z_index = 1
 position = Vector2(26, 540)
@@ -2500,14 +2597,14 @@ scale = Vector2(0.3, 0.3)
 sprite_frames = SubResource("SpriteFrames_xnisr")
 centered = false
 
-[node name="Impulsive (Levri)" type="AnimatedSprite2D" parent="Gooners/Spells"]
+[node name="Impulsive (Levri)" type="AnimatedSprite2D" parent="VenomKing/Spells"]
 visible = false
 position = Vector2(359, 490)
 scale = Vector2(0.3, 0.3)
 sprite_frames = SubResource("SpriteFrames_2ar7j")
 centered = false
 
-[node name="Calculated (Lyx)" type="AnimatedSprite2D" parent="Gooners/Spells"]
+[node name="Calculated (Lyx)" type="AnimatedSprite2D" parent="VenomKing/Spells"]
 visible = false
 z_index = 1
 position = Vector2(361, 140)
@@ -2515,28 +2612,114 @@ scale = Vector2(0.25, 0.25)
 sprite_frames = SubResource("SpriteFrames_4uoid")
 centered = false
 
-[node name="Calculated (Levri)" type="AnimatedSprite2D" parent="Gooners/Spells"]
+[node name="Calculated (Levri)" type="AnimatedSprite2D" parent="VenomKing/Spells"]
 visible = false
 position = Vector2(662, 103)
 scale = Vector2(0.25, 0.25)
 sprite_frames = SubResource("SpriteFrames_vkwu6")
 centered = false
 
-[node name="Silent" type="AnimatedSprite2D" parent="Gooners/Spells"]
+[node name="Silent" type="AnimatedSprite2D" parent="VenomKing/Spells"]
 visible = false
 position = Vector2(1117, 277)
 scale = Vector2(0.3, 0.3)
 sprite_frames = SubResource("SpriteFrames_o3gdh")
 centered = false
 
-[node name="Bribery" type="AnimatedSprite2D" parent="Gooners/Spells"]
+[node name="Bribery" type="AnimatedSprite2D" parent="VenomKing/Spells"]
 visible = false
 position = Vector2(1212, 423)
 scale = Vector2(0.2, 0.2)
 sprite_frames = SubResource("SpriteFrames_p7fv1")
 centered = false
 
-[node name="Mouth (Lyx)" type="AnimatedSprite2D" parent="Gooners/Spells"]
+[node name="Goopy" type="Area2D" parent="."]
+z_index = 1
+script = ExtResource("165_hdpki")
+
+[node name="GoopyHealthBar" type="AnimatedSprite2D" parent="Goopy"]
+z_index = 1
+position = Vector2(-477, 0)
+sprite_frames = SubResource("SpriteFrames_f50w5")
+animation = &"100"
+centered = false
+
+[node name="GoopyInfo" type="Node2D" parent="Goopy"]
+visible = false
+z_index = 1
+position = Vector2(-109, -324)
+scale = Vector2(0.65, 0.65)
+script = ExtResource("183_rb681")
+
+[node name="Default" type="Area2D" parent="Goopy/GoopyInfo"]
+metadata/_edit_lock_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="Goopy/GoopyInfo/Default"]
+texture = ExtResource("140_oiuiy")
+centered = false
+metadata/_edit_lock_ = true
+
+[node name="Hand" type="Area2D" parent="Goopy/GoopyInfo"]
+script = ExtResource("185_ghrmn")
+
+[node name="Sprite2D" type="Sprite2D" parent="Goopy/GoopyInfo/Hand"]
+visible = false
+texture = ExtResource("141_2od7u")
+centered = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Goopy/GoopyInfo/Hand"]
+position = Vector2(1587.31, 1586.92)
+shape = SubResource("RectangleShape2D_hdpki")
+
+[node name="Coin" type="Area2D" parent="Goopy/GoopyInfo"]
+script = ExtResource("187_vo54s")
+
+[node name="Sprite2D" type="Sprite2D" parent="Goopy/GoopyInfo/Coin"]
+visible = false
+texture = ExtResource("142_4l7bf")
+centered = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Goopy/GoopyInfo/Coin"]
+position = Vector2(1589.23, 1738.46)
+shape = SubResource("RectangleShape2D_me0wy")
+
+[node name="GoopyChoose" type="Sprite2D" parent="Goopy"]
+visible = false
+modulate = Color(0, 0, 0, 0.490196)
+position = Vector2(1205, 784)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("149_oef6v")
+metadata/_edit_lock_ = true
+
+[node name="GoopyIdle" type="AnimatedSprite2D" parent="Goopy"]
+position = Vector2(1203, 806)
+scale = Vector2(0.46, 0.46)
+sprite_frames = SubResource("SpriteFrames_wnf3i")
+frame = 2
+frame_progress = 0.479848
+metadata/_edit_lock_ = true
+
+[node name="GoopyDeath" type="AnimatedSprite2D" parent="Goopy"]
+visible = false
+position = Vector2(1203, 806)
+scale = Vector2(0.46, 0.46)
+sprite_frames = SubResource("SpriteFrames_lnkd4")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Goopy"]
+position = Vector2(1175, 830.5)
+shape = SubResource("RectangleShape2D_wrovv")
+metadata/_edit_lock_ = true
+
+[node name="Spells" type="Node2D" parent="Goopy"]
+script = ExtResource("193_r00km")
+
+[node name="GoopyAttack" type="AnimatedSprite2D" parent="Goopy/Spells"]
+visible = false
+position = Vector2(1203, 806)
+scale = Vector2(0.46, 0.46)
+sprite_frames = SubResource("SpriteFrames_rht8n")
+
+[node name="Hand (Lyx)" type="AnimatedSprite2D" parent="Goopy/Spells"]
 visible = false
 z_index = 1
 position = Vector2(77, 288)
@@ -2544,14 +2727,103 @@ scale = Vector2(0.25, 0.25)
 sprite_frames = SubResource("SpriteFrames_wrknb")
 centered = false
 
-[node name="Mouth (Levri)" type="AnimatedSprite2D" parent="Gooners/Spells"]
+[node name="Hand (Levri)" type="AnimatedSprite2D" parent="Goopy/Spells"]
 visible = false
 position = Vector2(408, 225)
 scale = Vector2(0.25, 0.25)
 sprite_frames = SubResource("SpriteFrames_5r1tv")
 centered = false
 
-[node name="Hand (Lyx)" type="AnimatedSprite2D" parent="Gooners/Spells"]
+[node name="Coin (Goopy)" type="AnimatedSprite2D" parent="Goopy/Spells"]
+visible = false
+position = Vector2(1052, 339)
+scale = Vector2(0.15, 0.15)
+sprite_frames = SubResource("SpriteFrames_nheln")
+centered = false
+
+[node name="Goober" type="Area2D" parent="."]
+z_index = 1
+script = ExtResource("183_me0wy")
+
+[node name="GooberHealthBar" type="AnimatedSprite2D" parent="Goober"]
+z_index = 1
+sprite_frames = SubResource("SpriteFrames_dwy2d")
+animation = &"100"
+centered = false
+metadata/_edit_lock_ = true
+
+[node name="GooberInfo" type="Node2D" parent="Goober"]
+visible = false
+z_index = 1
+position = Vector2(347, -310)
+scale = Vector2(0.65, 0.65)
+script = ExtResource("202_dieup")
+
+[node name="Default" type="Area2D" parent="Goober/GooberInfo"]
+metadata/_edit_lock_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="Goober/GooberInfo/Default"]
+texture = ExtResource("143_y6u0q")
+centered = false
+
+[node name="Mouth" type="Area2D" parent="Goober/GooberInfo"]
+script = ExtResource("206_dd3so")
+
+[node name="Sprite2D" type="Sprite2D" parent="Goober/GooberInfo/Mouth"]
+visible = false
+texture = ExtResource("144_8cvje")
+centered = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Goober/GooberInfo/Mouth"]
+position = Vector2(1583.85, 1583.85)
+shape = SubResource("RectangleShape2D_3lvtr")
+
+[node name="Coin" type="Area2D" parent="Goober/GooberInfo"]
+script = ExtResource("208_r00km")
+
+[node name="Sprite2D" type="Sprite2D" parent="Goober/GooberInfo/Coin"]
+visible = false
+texture = ExtResource("145_5uunj")
+centered = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Goober/GooberInfo/Coin"]
+position = Vector2(1584.62, 1739.23)
+shape = SubResource("RectangleShape2D_rh5bf")
+
+[node name="GooberChoose" type="Sprite2D" parent="Goober"]
+visible = false
+modulate = Color(0, 0, 0, 0.490196)
+position = Vector2(1672, 784)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("152_6f8wl")
+
+[node name="GooberIdle" type="AnimatedSprite2D" parent="Goober"]
+position = Vector2(1661, 805)
+scale = Vector2(0.46, 0.46)
+sprite_frames = SubResource("SpriteFrames_f4ymb")
+metadata/_edit_lock_ = true
+
+[node name="GooberDeath" type="AnimatedSprite2D" parent="Goober"]
+visible = false
+position = Vector2(1661, 805)
+scale = Vector2(0.46, 0.46)
+sprite_frames = SubResource("SpriteFrames_kfs6n")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Goober"]
+position = Vector2(1675, 820)
+shape = SubResource("RectangleShape2D_4rrbl")
+metadata/_edit_lock_ = true
+
+[node name="Spells" type="Node2D" parent="Goober"]
+script = ExtResource("215_5d00e")
+
+[node name="GooberAttack" type="AnimatedSprite2D" parent="Goober/Spells"]
+visible = false
+position = Vector2(1661, 805)
+scale = Vector2(0.46, 0.46)
+sprite_frames = SubResource("SpriteFrames_c0tyt")
+
+[node name="Mouth (Lyx)" type="AnimatedSprite2D" parent="Goober/Spells"]
 visible = false
 z_index = 1
 position = Vector2(149, 312)
@@ -2559,21 +2831,14 @@ scale = Vector2(0.2, 0.2)
 sprite_frames = SubResource("SpriteFrames_gj4tj")
 centered = false
 
-[node name="Hand (Levri)" type="AnimatedSprite2D" parent="Gooners/Spells"]
+[node name="Mouth (Levri)" type="AnimatedSprite2D" parent="Goober/Spells"]
 visible = false
 position = Vector2(475, 266)
 scale = Vector2(0.2, 0.2)
 sprite_frames = SubResource("SpriteFrames_ynni4")
 centered = false
 
-[node name="Coin (Goopy)" type="AnimatedSprite2D" parent="Gooners/Spells"]
-visible = false
-position = Vector2(1052, 339)
-scale = Vector2(0.15, 0.15)
-sprite_frames = SubResource("SpriteFrames_nheln")
-centered = false
-
-[node name="Coin (Goober)" type="AnimatedSprite2D" parent="Gooners/Spells"]
+[node name="Coin (Goober)" type="AnimatedSprite2D" parent="Goober/Spells"]
 visible = false
 position = Vector2(1492, 297)
 scale = Vector2(0.15, 0.15)
@@ -2581,7 +2846,7 @@ sprite_frames = SubResource("SpriteFrames_o7v8h")
 centered = false
 
 [node name="Turns" type="Node2D" parent="."]
-z_index = 1
+z_index = 2
 script = ExtResource("195_gb1td")
 
 [node name="LyxTurn" type="AnimatedSprite2D" parent="Turns"]
@@ -2633,10 +2898,35 @@ script = ExtResource("222_rb681")
 [node name="Insert Enemy Attack Pose" type="Sprite2D" parent="Blackscreen"]
 clip_children = 1
 z_index = 2
-position = Vector2(1517, 676)
-scale = Vector2(0.55, 0.55)
+position = Vector2(1661, 805)
+scale = Vector2(0.46, 0.46)
+texture = ExtResource("160_tcmki")
 
 [node name="FlameClawDeathFlash" type="AnimatedSprite2D" parent="Blackscreen/Insert Enemy Attack Pose"]
+position = Vector2(-2758.18, -1229.09)
+scale = Vector2(1.81818, 1.81818)
+sprite_frames = SubResource("SpriteFrames_6xgw2")
+centered = false
+
+[node name="Sprite2D" type="Sprite2D" parent="Blackscreen"]
+clip_children = 1
+position = Vector2(1480, 540)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("156_3wrfk")
+
+[node name="FlameClawDeathFlash" type="AnimatedSprite2D" parent="Blackscreen/Sprite2D"]
+position = Vector2(-2758.18, -1229.09)
+scale = Vector2(1.81818, 1.81818)
+sprite_frames = SubResource("SpriteFrames_6xgw2")
+centered = false
+
+[node name="Sprite2D2" type="Sprite2D" parent="Blackscreen"]
+clip_children = 1
+position = Vector2(1203, 806)
+scale = Vector2(0.46, 0.46)
+texture = ExtResource("158_0ktye")
+
+[node name="FlameClawDeathFlash" type="AnimatedSprite2D" parent="Blackscreen/Sprite2D2"]
 position = Vector2(-2758.18, -1229.09)
 scale = Vector2(1.81818, 1.81818)
 sprite_frames = SubResource("SpriteFrames_6xgw2")
@@ -2649,11 +2939,23 @@ sprite_frames = SubResource("SpriteFrames_ukcua")
 centered = false
 
 [connection signal="start" from="." to="Turns" method="_on_arena_3_start"]
-[connection signal="gaurddown" from="Levri" to="Levri/Spells" method="_on_levri_gaurddown"]
+[connection signal="guarddown" from="Levri" to="Levri/Spells" method="_on_levri_guarddown"]
 [connection signal="heavyguarddown" from="Levri" to="Lyx/Spells" method="_on_levri_heavyguarddown"]
+[connection signal="idtraitstop" from="Levri" to="VenomKing" method="_on_levri_idtraitstop"]
+[connection signal="idtraitstop" from="Levri" to="Goopy" method="_on_levri_idtraitstop"]
+[connection signal="idtraitstop" from="Levri" to="Goober" method="_on_levri_idtraitstop"]
+[connection signal="infernosdesperationtrait" from="Levri" to="VenomKing" method="_on_levri_infernosdesperationtrait"]
+[connection signal="infernosdesperationtrait" from="Levri" to="Goopy" method="_on_levri_infernosdesperationtrait"]
+[connection signal="infernosdesperationtrait" from="Levri" to="Goober" method="_on_levri_infernosdesperationtrait"]
 [connection signal="levriturnover" from="Levri" to="Turns" method="_on_levri_levriturnover"]
 [connection signal="waityourturn" from="Levri" to="Lyx" method="_on_levri_waityourturn"]
+[connection signal="waityourturn" from="Levri" to="VenomKing" method="_on_levri_waityourturn"]
+[connection signal="waityourturn" from="Levri" to="Goopy" method="_on_levri_waityourturn"]
+[connection signal="waityourturn" from="Levri" to="Goober" method="_on_levri_waityourturn"]
 [connection signal="youturn" from="Levri" to="Lyx" method="_on_levri_youturn"]
+[connection signal="youturn" from="Levri" to="VenomKing" method="_on_levri_youturn"]
+[connection signal="youturn" from="Levri" to="Goopy" method="_on_levri_youturn"]
+[connection signal="youturn" from="Levri" to="Goober" method="_on_levri_youturn"]
 [connection signal="showlevricard" from="Levri/LevriInfo" to="Levri/LevriInfo/Traits" method="_on_levri_info_showlevricard"]
 [connection signal="showlevricard" from="Levri/LevriInfo" to="Levri/LevriInfo/Royal Order" method="_on_levri_info_showlevricard"]
 [connection signal="showlevricard" from="Levri/LevriInfo" to="Levri/LevriInfo/Strike" method="_on_levri_info_showlevricard"]
@@ -2670,19 +2972,60 @@ centered = false
 [connection signal="rush" from="Levri/LevriInfo/Rush" to="Levri/Spells" method="_on_rush_rush"]
 [connection signal="guard" from="Levri/LevriInfo/Guard" to="Levri" method="_on_guard_guard"]
 [connection signal="guard" from="Levri/LevriInfo/Guard" to="Levri/Spells" method="_on_guard_guard"]
-[connection signal="burnstatusover" from="Levri/Spells" to="Turns" method="_on_spells_burnstatusover"]
+[connection signal="chooserip" from="Levri/Spells" to="VenomKing" method="_on_spells_chooserip"]
+[connection signal="chooserip" from="Levri/Spells" to="Goopy" method="_on_spells_chooserip"]
+[connection signal="chooserip" from="Levri/Spells" to="Goober" method="_on_spells_chooserip"]
+[connection signal="chooserush" from="Levri/Spells" to="VenomKing" method="_on_spells_chooserush"]
+[connection signal="chooserush" from="Levri/Spells" to="Goopy" method="_on_spells_chooserush"]
+[connection signal="chooserush" from="Levri/Spells" to="Goober" method="_on_spells_chooserush"]
+[connection signal="choosestrike" from="Levri/Spells" to="VenomKing" method="_on_spells_choosestrike"]
+[connection signal="choosestrike" from="Levri/Spells" to="Goopy" method="_on_spells_choosestrike"]
+[connection signal="choosestrike" from="Levri/Spells" to="Goober" method="_on_spells_choosestrike"]
+[connection signal="gooberburnstatusover" from="Levri/Spells" to="Goober" method="_on_spells_gooberburnstatusover"]
+[connection signal="goopyburnstatusover" from="Levri/Spells" to="Goopy" method="_on_spells_goopyburnstatusover"]
 [connection signal="guard_over" from="Levri/Spells" to="Levri" method="_on_spells_guard_over"]
 [connection signal="guard_over" from="Levri/Spells" to="Turns" method="_on_spells_guard_over"]
-[connection signal="rip_over" from="Levri/Spells" to="Levri" method="_on_spells_rip_over"]
-[connection signal="rip_over" from="Levri/Spells" to="Turns" method="_on_spells_rip_over"]
+[connection signal="idlehide" from="Levri/Spells" to="Levri" method="_on_spells_idlehide"]
+[connection signal="lyxnotyourturn" from="Levri/Spells" to="Lyx" method="_on_spells_lyxnotyourturn"]
+[connection signal="ripgoober_over" from="Levri/Spells" to="Levri" method="_on_spells_ripgoober_over"]
+[connection signal="ripgoober_over" from="Levri/Spells" to="Goober" method="_on_spells_ripgoober_over"]
+[connection signal="ripgoober_over" from="Levri/Spells" to="Turns" method="_on_spells_ripgoober_over"]
+[connection signal="ripgoopy_over" from="Levri/Spells" to="Levri" method="_on_spells_ripgoopy_over"]
+[connection signal="ripgoopy_over" from="Levri/Spells" to="Goopy" method="_on_spells_ripgoopy_over"]
+[connection signal="ripgoopy_over" from="Levri/Spells" to="Turns" method="_on_spells_ripgoopy_over"]
+[connection signal="ripvenomking_over" from="Levri/Spells" to="Levri" method="_on_spells_ripvenomking_over"]
+[connection signal="ripvenomking_over" from="Levri/Spells" to="VenomKing" method="_on_spells_ripvenomking_over"]
+[connection signal="ripvenomking_over" from="Levri/Spells" to="Turns" method="_on_spells_ripvenomking_over"]
 [connection signal="royalorder_over" from="Levri/Spells" to="Levri" method="_on_spells_royalorder_over"]
 [connection signal="royalorder_over" from="Levri/Spells" to="Turns" method="_on_spells_royalorder_over"]
-[connection signal="rush_over" from="Levri/Spells" to="Levri" method="_on_spells_rush_over"]
-[connection signal="strike_over" from="Levri/Spells" to="Levri" method="_on_spells_strike_over"]
+[connection signal="rushgoober_over" from="Levri/Spells" to="Levri" method="_on_spells_rushgoober_over"]
+[connection signal="rushgoober_over" from="Levri/Spells" to="Goober" method="_on_spells_rushgoober_over"]
+[connection signal="rushgoopy_over" from="Levri/Spells" to="Levri" method="_on_spells_rushgoopy_over"]
+[connection signal="rushgoopy_over" from="Levri/Spells" to="Goopy" method="_on_spells_rushgoopy_over"]
+[connection signal="rushvenomking_over" from="Levri/Spells" to="Levri" method="_on_spells_rushvenomking_over"]
+[connection signal="rushvenomking_over" from="Levri/Spells" to="VenomKing" method="_on_spells_rushvenomking_over"]
+[connection signal="strikegoober_over" from="Levri/Spells" to="Levri" method="_on_spells_strikegoober_over"]
+[connection signal="strikegoober_over" from="Levri/Spells" to="Goober" method="_on_spells_strikegoober_over"]
+[connection signal="strikegoopy_over" from="Levri/Spells" to="Levri" method="_on_spells_strikegoopy_over"]
+[connection signal="strikegoopy_over" from="Levri/Spells" to="Goopy" method="_on_spells_strikegoopy_over"]
+[connection signal="strikevenomking_over" from="Levri/Spells" to="Levri" method="_on_spells_strikevenomking_over"]
+[connection signal="strikevenomking_over" from="Levri/Spells" to="VenomKing" method="_on_spells_strikevenomking_over"]
+[connection signal="venomkingburnstatusover" from="Levri/Spells" to="VenomKing" method="_on_spells_venomkingburnstatusover"]
 [connection signal="lyxguarddown" from="Lyx" to="Lyx/Spells" method="_on_lyx_lyxguarddown"]
+[connection signal="lyxisdead" from="Lyx" to="." method="_on_lyx_lyxisdead"]
+[connection signal="lyxisdead" from="Lyx" to="VenomKing" method="_on_lyx_lyxisdead"]
+[connection signal="lyxisdead" from="Lyx" to="Goopy" method="_on_lyx_lyxisdead"]
+[connection signal="lyxisdead" from="Lyx" to="Goober" method="_on_lyx_lyxisdead"]
+[connection signal="lyxisdead" from="Lyx" to="Turns" method="_on_lyx_lyxisdead"]
 [connection signal="lyxturnover" from="Lyx" to="Turns" method="_on_lyx_lyxturnover"]
 [connection signal="waityourturn" from="Lyx" to="Levri" method="_on_lyx_waityourturn"]
+[connection signal="waityourturn" from="Lyx" to="VenomKing" method="_on_lyx_waityourturn"]
+[connection signal="waityourturn" from="Lyx" to="Goopy" method="_on_lyx_waityourturn"]
+[connection signal="waityourturn" from="Lyx" to="Goober" method="_on_lyx_waityourturn"]
 [connection signal="youturn" from="Lyx" to="Levri" method="_on_lyx_youturn"]
+[connection signal="youturn" from="Lyx" to="VenomKing" method="_on_lyx_youturn"]
+[connection signal="youturn" from="Lyx" to="Goopy" method="_on_lyx_youturn"]
+[connection signal="youturn" from="Lyx" to="Goober" method="_on_lyx_youturn"]
 [connection signal="showlyxcard" from="Lyx/LyxInfo" to="Lyx/LyxInfo/Traits" method="_on_lyx_info_showlyxcard"]
 [connection signal="showlyxcard" from="Lyx/LyxInfo" to="Lyx/LyxInfo/SpecialMove" method="_on_lyx_info_showlyxcard"]
 [connection signal="showlyxcard" from="Lyx/LyxInfo" to="Lyx/LyxInfo/Guard" method="_on_lyx_info_showlyxcard"]
@@ -2701,11 +3044,135 @@ centered = false
 [connection signal="aid_over" from="Lyx/Spells" to="Lyx" method="_on_spells_aid_over"]
 [connection signal="giver_over" from="Lyx/Spells" to="Levri" method="_on_spells_giver_over"]
 [connection signal="giver_over" from="Lyx/Spells" to="Lyx" method="_on_spells_giver_over"]
-[connection signal="guard_over" from="Lyx/Spells" to="Lyx" method="_on_spells_guard_over"]
-[connection signal="guard_over" from="Lyx/Spells" to="Turns" method="_on_spells_guard_over"]
 [connection signal="heavyguard_over" from="Lyx/Spells" to="Levri" method="_on_spells_heavyguard_over"]
 [connection signal="heavyguard_over" from="Lyx/Spells" to="Lyx" method="_on_spells_heavyguard_over"]
 [connection signal="heavyguard_over" from="Lyx/Spells" to="Turns" method="_on_spells_heavyguard_over"]
+[connection signal="lyx_guard_over" from="Lyx/Spells" to="Lyx" method="_on_spells_lyx_guard_over"]
+[connection signal="lyx_guard_over" from="Lyx/Spells" to="Turns" method="_on_spells_lyx_guard_over"]
+[connection signal="bribery" from="VenomKing" to="VenomKing/Spells" method="_on_venom_king_bribery"]
+[connection signal="calculatedlevri" from="VenomKing" to="VenomKing/Spells" method="_on_venom_king_calculatedlevri"]
+[connection signal="calculatedlyx" from="VenomKing" to="VenomKing/Spells" method="_on_venom_king_calculatedlyx"]
+[connection signal="impulsivelevri" from="VenomKing" to="VenomKing/Spells" method="_on_venom_king_impulsivelevri"]
+[connection signal="impulsivelyx" from="VenomKing" to="VenomKing/Spells" method="_on_venom_king_impulsivelyx"]
+[connection signal="ripvenomkingchosen" from="VenomKing" to="Levri/Spells" method="_on_venom_king_ripvenomkingchosen"]
+[connection signal="ripvenomkingchosen" from="VenomKing" to="Goopy" method="_on_venom_king_ripvenomkingchosen"]
+[connection signal="ripvenomkingchosen" from="VenomKing" to="Goober" method="_on_venom_king_ripvenomkingchosen"]
+[connection signal="rushvenomkingchosen" from="VenomKing" to="Levri/Spells" method="_on_venom_king_rushvenomkingchosen"]
+[connection signal="rushvenomkingchosen" from="VenomKing" to="Goopy" method="_on_venom_king_rushvenomkingchosen"]
+[connection signal="rushvenomkingchosen" from="VenomKing" to="Goober" method="_on_venom_king_rushvenomkingchosen"]
+[connection signal="silent" from="VenomKing" to="VenomKing/Spells" method="_on_venom_king_silent"]
+[connection signal="strikevenomkingchosen" from="VenomKing" to="Levri/Spells" method="_on_venom_king_strikevenomkingchosen"]
+[connection signal="strikevenomkingchosen" from="VenomKing" to="Goopy" method="_on_venom_king_strikevenomkingchosen"]
+[connection signal="strikevenomkingchosen" from="VenomKing" to="Goober" method="_on_venom_king_strikevenomkingchosen"]
+[connection signal="venomkingisdead" from="VenomKing" to="Turns" method="_on_venom_king_venomkingisdead"]
+[connection signal="venomkingshielddown" from="VenomKing" to="VenomKing" method="_on_venomkingshielddown"]
+[connection signal="venomkingshielddown" from="VenomKing" to="VenomKing/Spells" method="_on_venom_king_venomkingshielddown"]
+[connection signal="venomkingturnover" from="VenomKing" to="Turns" method="_on_venom_king_venomkingturnover"]
+[connection signal="victory" from="VenomKing" to="Blackscreen" method="_on_venom_king_victory"]
+[connection signal="waityourturn" from="VenomKing" to="Levri" method="_on_venom_king_waityourturn"]
+[connection signal="waityourturn" from="VenomKing" to="Lyx" method="_on_venom_king_waityourturn"]
+[connection signal="waityourturn" from="VenomKing" to="Goopy" method="_on_venom_king_waityourturn"]
+[connection signal="waityourturn" from="VenomKing" to="Goober" method="_on_venom_king_waityourturn"]
+[connection signal="youturn" from="VenomKing" to="Levri" method="_on_venom_king_youturn"]
+[connection signal="youturn" from="VenomKing" to="Lyx" method="_on_venom_king_youturn"]
+[connection signal="youturn" from="VenomKing" to="Goopy" method="_on_venom_king_youturn"]
+[connection signal="youturn" from="VenomKing" to="Goober" method="_on_venom_king_youturn"]
+[connection signal="showvenomkingcard" from="VenomKing/VenomKingInfo" to="VenomKing/VenomKingInfo/Traits" method="_on_venom_king_info_showvenomkingcard"]
+[connection signal="showvenomkingcard" from="VenomKing/VenomKingInfo" to="VenomKing/VenomKingInfo/Impulsive" method="_on_venom_king_info_showvenomkingcard"]
+[connection signal="showvenomkingcard" from="VenomKing/VenomKingInfo" to="VenomKing/VenomKingInfo/Calculated" method="_on_venom_king_info_showvenomkingcard"]
+[connection signal="showvenomkingcard" from="VenomKing/VenomKingInfo" to="VenomKing/VenomKingInfo/Silent" method="_on_venom_king_info_showvenomkingcard"]
+[connection signal="showvenomkingcard" from="VenomKing/VenomKingInfo" to="VenomKing/VenomKingInfo/Bribery" method="_on_venom_king_info_showvenomkingcard"]
+[connection signal="bribery_over" from="VenomKing/Spells" to="VenomKing" method="_on_spells_bribery_over"]
+[connection signal="bribery_over" from="VenomKing/Spells" to="Goopy" method="_on_spells_bribery_over"]
+[connection signal="bribery_over" from="VenomKing/Spells" to="Goober" method="_on_spells_bribery_over"]
+[connection signal="calculatedlevri_over" from="VenomKing/Spells" to="Levri" method="_on_spells_calculatedlevri_over"]
+[connection signal="calculatedlevri_over" from="VenomKing/Spells" to="VenomKing" method="_on_spells_calculatedlevri_over"]
+[connection signal="calculatedlevri_over" from="VenomKing/Spells" to="Turns" method="_on_spells_calculatedlevri_over"]
+[connection signal="calculatedlyx_over" from="VenomKing/Spells" to="Lyx" method="_on_spells_calculatedlyx_over"]
+[connection signal="calculatedlyx_over" from="VenomKing/Spells" to="VenomKing" method="_on_spells_calculatedlyx_over"]
+[connection signal="hideidle" from="VenomKing/Spells" to="VenomKing" method="_on_spells_hideidle"]
+[connection signal="impulsivelevri_over" from="VenomKing/Spells" to="Levri" method="_on_spells_impulsivelevri_over"]
+[connection signal="impulsivelevri_over" from="VenomKing/Spells" to="VenomKing" method="_on_spells_impulsivelevri_over"]
+[connection signal="impulsivelyx_over" from="VenomKing/Spells" to="Lyx" method="_on_spells_impulsivelyx_over"]
+[connection signal="impulsivelyx_over" from="VenomKing/Spells" to="VenomKing" method="_on_spells_impulsivelyx_over"]
+[connection signal="levricalculatedstatus_over" from="VenomKing/Spells" to="Levri" method="_on_spells_levricalculatedstatus_over"]
+[connection signal="showidle" from="VenomKing/Spells" to="VenomKing" method="_on_spells_showidle"]
+[connection signal="silent_over" from="VenomKing/Spells" to="VenomKing" method="_on_spells_silent_over"]
+[connection signal="silent_over" from="VenomKing/Spells" to="Goopy" method="_on_spells_silent_over"]
+[connection signal="silent_over" from="VenomKing/Spells" to="Goober" method="_on_spells_silent_over"]
+[connection signal="silent_over" from="VenomKing/Spells" to="Turns" method="_on_spells_silent_over"]
+[connection signal="coingoopy" from="Goopy" to="Goopy/Spells" method="_on_goopy_coingoopy"]
+[connection signal="goopyisdead" from="Goopy" to="VenomKing" method="_on_goopy_goopyisdead"]
+[connection signal="goopyisdead" from="Goopy" to="Turns" method="_on_goopy_goopyisdead"]
+[connection signal="goopyshielddown" from="Goopy" to="Goopy" method="_on_goopyshielddown"]
+[connection signal="goopyshielddown" from="Goopy" to="Goopy/Spells" method="_on_goopy_goopyshielddown"]
+[connection signal="goopyturnover" from="Goopy" to="Turns" method="_on_goopy_goopyturnover"]
+[connection signal="handlevri" from="Goopy" to="Goopy/Spells" method="_on_goopy_handlevri"]
+[connection signal="handlyx" from="Goopy" to="Goopy/Spells" method="_on_goopy_handlyx"]
+[connection signal="ripgoopychosen" from="Goopy" to="Levri/Spells" method="_on_goopy_ripgoopychosen"]
+[connection signal="ripgoopychosen" from="Goopy" to="VenomKing" method="_on_goopy_ripgoopychosen"]
+[connection signal="ripgoopychosen" from="Goopy" to="Goober" method="_on_goopy_ripgoopychosen"]
+[connection signal="rushgoopychosen" from="Goopy" to="Levri/Spells" method="_on_goopy_rushgoopychosen"]
+[connection signal="rushgoopychosen" from="Goopy" to="VenomKing" method="_on_goopy_rushgoopychosen"]
+[connection signal="rushgoopychosen" from="Goopy" to="Goober" method="_on_goopy_rushgoopychosen"]
+[connection signal="strikegoopychosen" from="Goopy" to="Levri/Spells" method="_on_goopy_strikegoopychosen"]
+[connection signal="strikegoopychosen" from="Goopy" to="VenomKing" method="_on_goopy_strikegoopychosen"]
+[connection signal="strikegoopychosen" from="Goopy" to="Goober" method="_on_goopy_strikegoopychosen"]
+[connection signal="waityourturn" from="Goopy" to="Levri" method="_on_goopy_waityourturn"]
+[connection signal="waityourturn" from="Goopy" to="Lyx" method="_on_goopy_waityourturn"]
+[connection signal="waityourturn" from="Goopy" to="VenomKing" method="_on_goopy_waityourturn"]
+[connection signal="waityourturn" from="Goopy" to="Goober" method="_on_goopy_waityourturn"]
+[connection signal="youturn" from="Goopy" to="Levri" method="_on_goopy_youturn"]
+[connection signal="youturn" from="Goopy" to="Lyx" method="_on_goopy_youturn"]
+[connection signal="youturn" from="Goopy" to="VenomKing" method="_on_goopy_youturn"]
+[connection signal="youturn" from="Goopy" to="Goober" method="_on_goopy_youturn"]
+[connection signal="showgoopycard" from="Goopy/GoopyInfo" to="Goopy/GoopyInfo/Hand" method="_on_goopy_info_showgoopycard"]
+[connection signal="showgoopycard" from="Goopy/GoopyInfo" to="Goopy/GoopyInfo/Coin" method="_on_goopy_info_showgoopycard"]
+[connection signal="coingoopy_over" from="Goopy/Spells" to="Goopy" method="_on_spells_coingoopy_over"]
+[connection signal="coingoopy_over" from="Goopy/Spells" to="Turns" method="_on_spells_coingoopy_over"]
+[connection signal="handlevri_over" from="Goopy/Spells" to="Levri" method="_on_spells_handlevri_over"]
+[connection signal="handlevri_over" from="Goopy/Spells" to="Goopy" method="_on_spells_handlevri_over"]
+[connection signal="handlyx_over" from="Goopy/Spells" to="Lyx" method="_on_spells_handlyx_over"]
+[connection signal="handlyx_over" from="Goopy/Spells" to="Goopy" method="_on_spells_handlyx_over"]
+[connection signal="hideidle" from="Goopy/Spells" to="Goopy" method="_on_spells_hideidle"]
+[connection signal="showidle" from="Goopy/Spells" to="Goopy" method="_on_spells_showidle"]
+[connection signal="coingoober" from="Goober" to="Goober/Spells" method="_on_goober_coingoober"]
+[connection signal="gooberisdead" from="Goober" to="VenomKing" method="_on_goober_gooberisdead"]
+[connection signal="gooberisdead" from="Goober" to="Turns" method="_on_goober_gooberisdead"]
+[connection signal="goobershielddown" from="Goober" to="Goober" method="_on_goobershielddown"]
+[connection signal="goobershielddown" from="Goober" to="Goober/Spells" method="_on_goober_goobershielddown"]
+[connection signal="gooberturnover" from="Goober" to="Turns" method="_on_goober_gooberturnover"]
+[connection signal="mouthlevri" from="Goober" to="Goober/Spells" method="_on_goober_mouthlevri"]
+[connection signal="mouthlyx" from="Goober" to="Goober/Spells" method="_on_goober_mouthlyx"]
+[connection signal="ripgooberchosen" from="Goober" to="Levri/Spells" method="_on_goober_ripgooberchosen"]
+[connection signal="ripgooberchosen" from="Goober" to="VenomKing" method="_on_goober_ripgooberchosen"]
+[connection signal="ripgooberchosen" from="Goober" to="Goopy" method="_on_goober_ripgooberchosen"]
+[connection signal="rushgooberchosen" from="Goober" to="Levri/Spells" method="_on_goober_rushgooberchosen"]
+[connection signal="rushgooberchosen" from="Goober" to="VenomKing" method="_on_goober_rushgooberchosen"]
+[connection signal="rushgooberchosen" from="Goober" to="Goopy" method="_on_goober_rushgooberchosen"]
+[connection signal="strikegooberchosen" from="Goober" to="Levri/Spells" method="_on_goober_strikegooberchosen"]
+[connection signal="strikegooberchosen" from="Goober" to="VenomKing" method="_on_goober_strikegooberchosen"]
+[connection signal="strikegooberchosen" from="Goober" to="Goopy" method="_on_goober_strikegooberchosen"]
+[connection signal="waityourturn" from="Goober" to="Levri" method="_on_goober_waityourturn"]
+[connection signal="waityourturn" from="Goober" to="Lyx" method="_on_goober_waityourturn"]
+[connection signal="waityourturn" from="Goober" to="VenomKing" method="_on_goober_waityourturn"]
+[connection signal="waityourturn" from="Goober" to="Goopy" method="_on_goober_waityourturn"]
+[connection signal="youturn" from="Goober" to="Levri" method="_on_goober_youturn"]
+[connection signal="youturn" from="Goober" to="Lyx" method="_on_goober_youturn"]
+[connection signal="youturn" from="Goober" to="VenomKing" method="_on_goober_youturn"]
+[connection signal="youturn" from="Goober" to="Goopy" method="_on_goober_youturn"]
+[connection signal="showgoobercard" from="Goober/GooberInfo" to="Goober/GooberInfo/Mouth" method="_on_goober_info_showgoobercard"]
+[connection signal="showgoobercard" from="Goober/GooberInfo" to="Goober/GooberInfo/Coin" method="_on_goober_info_showgoobercard"]
+[connection signal="coingoober_over" from="Goober/Spells" to="Goober" method="_on_spells_coingoober_over"]
+[connection signal="coingoober_over" from="Goober/Spells" to="Turns" method="_on_spells_coingoober_over"]
+[connection signal="hideidle" from="Goober/Spells" to="Goober" method="_on_spells_hideidle"]
+[connection signal="mouthlevri_over" from="Goober/Spells" to="Levri" method="_on_spells_mouthlevri_over"]
+[connection signal="mouthlevri_over" from="Goober/Spells" to="Goober" method="_on_spells_mouthlevri_over"]
+[connection signal="mouthlyx_over" from="Goober/Spells" to="Lyx" method="_on_spells_mouthlyx_over"]
+[connection signal="mouthlyx_over" from="Goober/Spells" to="Goober" method="_on_spells_mouthlyx_over"]
+[connection signal="showidle" from="Goober/Spells" to="Goober" method="_on_spells_showidle"]
+[connection signal="GooberTurn" from="Turns" to="Goober" method="_on_turns_goober_turn"]
+[connection signal="GoopyTurn" from="Turns" to="Goopy" method="_on_turns_goopy_turn"]
 [connection signal="LevriTurn" from="Turns" to="Levri/LevriInfo/Royal Order" method="_on_turns_levri_turn"]
 [connection signal="LevriTurn" from="Turns" to="Levri/LevriInfo/Strike" method="_on_turns_levri_turn"]
 [connection signal="LevriTurn" from="Turns" to="Levri/LevriInfo/Rip" method="_on_turns_levri_turn"]
@@ -2724,11 +3191,30 @@ centered = false
 [connection signal="LyxTurn" from="Turns" to="Lyx/LyxInfo/HeavyGuard" method="_on_turns_lyx_turn"]
 [connection signal="LyxTurn" from="Turns" to="Lyx/LyxInfo/Aid" method="_on_turns_lyx_turn"]
 [connection signal="LyxTurn" from="Turns" to="Lyx/LyxInfo/Giver" method="_on_turns_lyx_turn"]
-[connection signal="burnstatus" from="Turns" to="Levri/Spells" method="_on_turns_burnstatus"]
+[connection signal="VenomKingTurn" from="Turns" to="VenomKing" method="_on_turns_venom_king_turn"]
+[connection signal="goober" from="Turns" to="Turns" method="_on_goober"]
+[connection signal="gooberburnstatus" from="Turns" to="Levri/Spells" method="_on_turns_gooberburnstatus"]
+[connection signal="gooberburnstatus" from="Turns" to="Goober" method="_on_turns_gooberburnstatus"]
+[connection signal="goobershieldoff" from="Turns" to="Goober" method="_on_turns_goobershieldoff"]
+[connection signal="goobershieldoff" from="Turns" to="Goober/Spells" method="_on_turns_goobershieldoff"]
+[connection signal="goopy" from="Turns" to="Turns" method="_on_goopy"]
+[connection signal="goopyburnstatus" from="Turns" to="Levri/Spells" method="_on_turns_goopyburnstatus"]
+[connection signal="goopyburnstatus" from="Turns" to="Goopy" method="_on_turns_goopyburnstatus"]
+[connection signal="goopyshieldoff" from="Turns" to="Goopy" method="_on_turns_goopyshieldoff"]
+[connection signal="goopyshieldoff" from="Turns" to="Goopy/Spells" method="_on_turns_goopyshieldoff"]
 [connection signal="guardoff" from="Turns" to="Levri" method="_on_turns_guardoff"]
 [connection signal="guardoff" from="Turns" to="Levri/Spells" method="_on_turns_guardoff"]
 [connection signal="guardofflyx" from="Turns" to="Lyx" method="_on_turns_guardofflyx"]
 [connection signal="guardofflyx" from="Turns" to="Lyx/Spells" method="_on_turns_guardofflyx"]
 [connection signal="heavyguardofflyx" from="Turns" to="Lyx/Spells" method="_on_turns_heavyguardofflyx"]
 [connection signal="levri" from="Turns" to="Turns" method="_on_levri"]
+[connection signal="levricalculatedstatus" from="Turns" to="Levri" method="_on_turns_levricalculatedstatus"]
+[connection signal="levricalculatedstatus" from="Turns" to="VenomKing/Spells" method="_on_turns_levricalculatedstatus"]
 [connection signal="lyx" from="Turns" to="Turns" method="_on_lyx"]
+[connection signal="venomking" from="Turns" to="Turns" method="_on_venomking"]
+[connection signal="venomkingburnstatus" from="Turns" to="Levri/Spells" method="_on_turns_venomkingburnstatus"]
+[connection signal="venomkingburnstatus" from="Turns" to="VenomKing" method="_on_turns_venomkingburnstatus"]
+[connection signal="venomkingshieldoff" from="Turns" to="VenomKing" method="_on_turns_venomkingshieldoff"]
+[connection signal="venomkingshieldoff" from="Turns" to="VenomKing/Spells" method="_on_turns_venomkingshieldoff"]
+[connection signal="venomkingshieldoff" from="Turns" to="Goopy" method="_on_turns_venomkingshieldoff"]
+[connection signal="venomkingshieldoff" from="Turns" to="Goober" method="_on_turns_venomkingshieldoff"]
