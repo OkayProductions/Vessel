@@ -1,0 +1,599 @@
+[gd_scene load_steps=69 format=3 uid="uid://c83xayx7hxmrx"]
+
+[ext_resource type="Script" uid="uid://ccsq1hvrc6po5" path="res://arena_4.gd" id="1_qudu1"]
+[ext_resource type="Texture2D" uid="uid://dx802g8l4phmj" path="res://Assets/Arena 4/Ice Cliffs_20260314213021.jpg" id="2_2leku"]
+[ext_resource type="Texture2D" uid="uid://bt82ib3hbntlv" path="res://Assets/Arena 4/VS Screen 4_20260314214027.jpg" id="2_filvw"]
+[ext_resource type="Texture2D" uid="uid://cvlck54qddiof" path="res://Assets/Arena 4/VS Screen 4_20260314214030.jpg" id="3_6vhay"]
+[ext_resource type="Texture2D" uid="uid://bhu1108nmyk51" path="res://Assets/Arena 4/Ice Cliffs_20260314213029.png" id="3_bvx0m"]
+[ext_resource type="Texture2D" uid="uid://doeh2vwdp7xm5" path="res://Assets/Lyx/Lyx Idle_20260304190841.png" id="4_47fun"]
+[ext_resource type="Texture2D" uid="uid://dkwob2lulwegk" path="res://Assets/Arena 4/VS Screen 4_20260314214032.jpg" id="4_hltkv"]
+[ext_resource type="Texture2D" uid="uid://i3vm36762g5t" path="res://Assets/Lyx/Lyx Idle_20260304190853.png" id="5_3s6ed"]
+[ext_resource type="Texture2D" uid="uid://cubea7d5ol1it" path="res://Assets/Arena 4/VS Screen 4_20260314214035.jpg" id="5_hutkr"]
+[ext_resource type="Texture2D" uid="uid://cmmwphyvh8bua" path="res://Assets/Arena 4/VS Screen 4_20260314214038.jpg" id="6_2nat8"]
+[ext_resource type="Texture2D" uid="uid://cyjvg8ykxih5p" path="res://Assets/Lyx/Lyx Idle_20260304190848.png" id="6_hsuy8"]
+[ext_resource type="Texture2D" uid="uid://cnx3awbhavcjg" path="res://Assets/Arena 4/VS Screen 4_20260314214040.jpg" id="7_ldh7a"]
+[ext_resource type="Texture2D" uid="uid://g3cmfae7jjn" path="res://Assets/Levri/Levri Idle_20260304084300.png" id="7_sumxm"]
+[ext_resource type="Texture2D" uid="uid://b2dtuyr3nw7qs" path="res://Assets/Levri/Levri Idle_20260304084303.png" id="8_lydiw"]
+[ext_resource type="Texture2D" uid="uid://pik15i4878ei" path="res://Assets/Levri/Levri Idle_20260304084307.png" id="9_mm1sh"]
+[ext_resource type="Texture2D" uid="uid://llv6rh6sg1na" path="res://Assets/Levri/Levri Idle_20260304084257.png" id="10_ticsj"]
+[ext_resource type="Texture2D" uid="uid://b4ms6srrvq2m5" path="res://Assets/REDACTED/Enemy_s Turn6_20260315115453.png" id="11_xoko2"]
+[ext_resource type="Texture2D" uid="uid://ddun5dakgt8bm" path="res://Assets/REDACTED/Enemy_s Turn6_20260315115456.png" id="12_0lxbc"]
+[ext_resource type="Texture2D" uid="uid://0bp2v4xsiihv" path="res://Assets/REDACTED/Enemy_s Turn6_20260315115458.png" id="13_skhpr"]
+[ext_resource type="Texture2D" uid="uid://dh3x2e514ei2p" path="res://Assets/REDACTED/Enemy_s Turn6_20260315115500.png" id="14_i6f1q"]
+[ext_resource type="Texture2D" uid="uid://c2vc4w8eqwqr8" path="res://Assets/REDACTED/Enemy_s Turn6_20260315115504.png" id="15_d0468"]
+[ext_resource type="Texture2D" uid="uid://csudvtio6d7hh" path="res://Assets/Lyx/Lyx Scared_20260315123149.png" id="16_d0468"]
+[ext_resource type="Texture2D" uid="uid://by5qyb3uxricc" path="res://Assets/REDACTED/Hand Animation_20260315092319.png" id="16_i1s41"]
+[ext_resource type="Texture2D" uid="uid://clgr4541qwl6s" path="res://Assets/Lyx/Lyx Scared_20260315123152.png" id="17_i1s41"]
+[ext_resource type="Texture2D" uid="uid://bu1o1cop881am" path="res://Assets/REDACTED/Hand Animation_20260315092321.png" id="17_kdlld"]
+[ext_resource type="Texture2D" uid="uid://c4ex7xo1n7s1g" path="res://Assets/REDACTED/Hand Animation_20260315092324.png" id="18_2d8a6"]
+[ext_resource type="Texture2D" uid="uid://ci2p4sqlsv22" path="res://Assets/Lyx/Lyx Scared_20260315123155.png" id="18_kdlld"]
+[ext_resource type="Texture2D" uid="uid://dy36gn50pbl2x" path="res://Assets/Lyx/Lyx Scared_20260315123159.png" id="19_2d8a6"]
+[ext_resource type="Texture2D" uid="uid://bk5wxj1dsmsg2" path="res://Assets/REDACTED/Hand Animation_20260315092326.png" id="19_7rc3q"]
+[ext_resource type="Texture2D" uid="uid://kxvrj8kxv5u2" path="res://Assets/REDACTED/Hand Animation_20260315092329.png" id="20_8pya1"]
+[ext_resource type="Texture2D" uid="uid://d1p6l3o5ghb2y" path="res://Assets/REDACTED/Hand Animation_20260315092331.png" id="21_8bcb8"]
+[ext_resource type="Texture2D" uid="uid://ckyw6ssqxc5cv" path="res://Assets/REDACTED/Hand Animation_20260315092334.png" id="22_bxer5"]
+[ext_resource type="Texture2D" uid="uid://cpeg8a2jsiidf" path="res://Assets/REDACTED/Hand Animation_20260315092337.png" id="23_7olip"]
+[ext_resource type="Texture2D" uid="uid://t73e2s1al832" path="res://Assets/REDACTED/Hand Animation_20260315092340.png" id="24_lx3c1"]
+[ext_resource type="Texture2D" uid="uid://cp1eljr5nvcyo" path="res://Assets/REDACTED/Hand Animation_20260315092342.png" id="25_waer7"]
+[ext_resource type="Texture2D" uid="uid://ct4a50105x0lq" path="res://Assets/REDACTED/Hand Animation_20260315092345.png" id="26_1rysk"]
+[ext_resource type="Texture2D" uid="uid://b4ykbuq1jqv7p" path="res://Assets/REDACTED/Hand Animation_20260315092347.png" id="27_sximj"]
+[ext_resource type="Texture2D" uid="uid://crbhfsn1ox6gh" path="res://Assets/REDACTED/Hand Animation_20260315092350.png" id="28_771x2"]
+[ext_resource type="Texture2D" uid="uid://ru6bshpysfud" path="res://Assets/REDACTED/Hand Animation_20260315092352.png" id="29_lwn55"]
+[ext_resource type="Texture2D" uid="uid://cyorpl1cuvqoc" path="res://Assets/REDACTED/Hand Animation_20260315092355.png" id="30_glkwk"]
+[ext_resource type="Texture2D" uid="uid://1ssiiklc2kky" path="res://Assets/Colours/Untitled790_20260307120229.png" id="41_1rysk"]
+[ext_resource type="Texture2D" uid="uid://byps4yxxqlfif" path="res://Assets/Arena 4/Lyx's Sacrifice_20260317221707.png" id="42_sximj"]
+[ext_resource type="Texture2D" uid="uid://pcu66ugcxjbg" path="res://Assets/Colours/Untitled790_20260307120235.png" id="43_771x2"]
+[ext_resource type="Texture2D" uid="uid://cecpw0fxw5tkb" path="res://Assets/Colours/Untitled790_20260307120239.png" id="44_lwn55"]
+[ext_resource type="Texture2D" uid="uid://dw70umg3d7jp6" path="res://Assets/Colours/Untitled790_20260307120242.png" id="45_glkwk"]
+[ext_resource type="Texture2D" uid="uid://b6r1aa15l1l0f" path="res://Assets/Colours/Untitled790_20260307120245.png" id="46_laa1k"]
+[ext_resource type="Texture2D" uid="uid://bfy5l6rwpmthp" path="res://Assets/Arena 4/Lyx's Sacrifice_20260317221705.png" id="47_f8ih2"]
+[ext_resource type="Texture2D" uid="uid://cynkx80k8q3o5" path="res://Assets/Colours/Untitled790_20260307120252.png" id="48_tx6rj"]
+[ext_resource type="Texture2D" uid="uid://dwnfcd6mn64hj" path="res://Assets/Colours/Untitled790_20260307120256.png" id="49_x75mp"]
+[ext_resource type="Texture2D" uid="uid://bcp7psat0ghyk" path="res://Assets/Colours/Untitled790_20260307120259.png" id="50_ke7k4"]
+[ext_resource type="Texture2D" uid="uid://bvl7fdcojuep8" path="res://Assets/Colours/Untitled790_20260307120302.png" id="51_ppjcj"]
+[ext_resource type="Texture2D" uid="uid://bg42epe1bv5v" path="res://Assets/Arena 4/Special Move Unlocked_20260317143209.png" id="52_x75mp"]
+[ext_resource type="Texture2D" uid="uid://b7m15o2ugblpk" path="res://Assets/Arena 4/Special Move Unlocked_20260317143212.png" id="53_ke7k4"]
+[ext_resource type="Texture2D" uid="uid://cqtkbci5q4ygy" path="res://Assets/Arena 4/Special Move Unlocked_20260317143214.png" id="54_ppjcj"]
+[ext_resource type="Texture2D" uid="uid://bjaxndfgl6say" path="res://Assets/Arena 4/Special Move Unlocked_20260317143216.png" id="55_uwgel"]
+[ext_resource type="Texture2D" uid="uid://ca373xn7t6p8" path="res://Assets/Arena 4/Special Move Unlocked_20260317143222.png" id="56_soy0t"]
+[ext_resource type="Texture2D" uid="uid://cg055eqxax4vi" path="res://Assets/Arena 4/Special Move Unlocked_20260317143224.png" id="57_vc1tv"]
+[ext_resource type="Texture2D" uid="uid://cns5h3arjcg0d" path="res://Assets/Arena 4/Special Move Unlocked_20260317143227.png" id="58_bjcx0"]
+[ext_resource type="Texture2D" uid="uid://w65igyhftbfc" path="res://Assets/Arena 4/Special Move Unlocked_20260317143229.png" id="59_5t68w"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4v1hy"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_sumxm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_lydiw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_mm1sh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_ticsj")
+}],
+"loop": true,
+"name": &"default",
+"speed": 8.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ghtcv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_47fun")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_3s6ed")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_hsuy8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_3s6ed")
+}],
+"loop": true,
+"name": &"default",
+"speed": 8.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_laa1k"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_xoko2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_0lxbc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_skhpr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_i6f1q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_d0468")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_skhpr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_i6f1q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_d0468")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_skhpr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_i6f1q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_d0468")
+}],
+"loop": false,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_7rc3q"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("16_d0468")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_i1s41")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_kdlld")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_2d8a6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_kdlld")
+}],
+"loop": false,
+"name": &"default",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("17_i1s41")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_kdlld")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_2d8a6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_kdlld")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 8.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_f8ih2"]
+animations = [{
+"frames": [{
+"duration": 2.0,
+"texture": ExtResource("16_i1s41")
+}, {
+"duration": 2.0,
+"texture": ExtResource("17_kdlld")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_2d8a6")
+}, {
+"duration": 2.0,
+"texture": ExtResource("19_7rc3q")
+}, {
+"duration": 8.0,
+"texture": ExtResource("20_8pya1")
+}, {
+"duration": 2.0,
+"texture": ExtResource("21_8bcb8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_bxer5")
+}, {
+"duration": 8.0,
+"texture": ExtResource("23_7olip")
+}, {
+"duration": 2.0,
+"texture": ExtResource("24_lx3c1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_waer7")
+}, {
+"duration": 2.0,
+"texture": ExtResource("26_1rysk")
+}, {
+"duration": 2.0,
+"texture": ExtResource("27_sximj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_771x2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_lwn55")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_glkwk")
+}],
+"loop": false,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_dwjyl"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_filvw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_6vhay")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_hltkv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_hutkr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_2nat8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ldh7a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_hutkr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_2nat8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ldh7a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_hutkr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_2nat8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ldh7a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_hutkr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_2nat8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ldh7a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_hutkr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_2nat8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ldh7a")
+}],
+"loop": false,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_uwgel"]
+animations = [{
+"frames": [{
+"duration": 3.0,
+"texture": ExtResource("41_1rysk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_771x2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_lwn55")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_glkwk")
+}, {
+"duration": 18.0,
+"texture": ExtResource("46_laa1k")
+}],
+"loop": false,
+"name": &"default",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("45_glkwk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_lwn55")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_771x2")
+}, {
+"duration": 12.0,
+"texture": ExtResource("41_1rysk")
+}],
+"loop": false,
+"name": &"fadeout",
+"speed": 12.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_soy0t"]
+animations = [{
+"frames": [{
+"duration": 3.0,
+"texture": ExtResource("41_1rysk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_tx6rj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_x75mp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_ke7k4")
+}, {
+"duration": 24.0,
+"texture": ExtResource("51_ppjcj")
+}],
+"loop": false,
+"name": &"default",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("50_ke7k4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_x75mp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_tx6rj")
+}, {
+"duration": 12.0,
+"texture": ExtResource("41_1rysk")
+}],
+"loop": false,
+"name": &"fadeout",
+"speed": 12.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yf1mo"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("41_1rysk")
+}, {
+"duration": 24.0,
+"texture": ExtResource("41_1rysk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_x75mp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53_ke7k4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_ppjcj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_uwgel")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_soy0t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_ppjcj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_uwgel")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_soy0t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_ppjcj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_uwgel")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_soy0t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_ppjcj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_uwgel")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_soy0t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_ppjcj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_uwgel")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_soy0t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_vc1tv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_bjcx0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_vc1tv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_5t68w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_bjcx0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_5t68w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_vc1tv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_bjcx0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_5t68w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_vc1tv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_bjcx0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_5t68w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_vc1tv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_bjcx0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_5t68w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_vc1tv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_bjcx0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_5t68w")
+}],
+"loop": false,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="Arena 4" type="Node2D"]
+script = ExtResource("1_qudu1")
+
+[node name="Background" type="Sprite2D" parent="."]
+texture = ExtResource("2_2leku")
+centered = false
+metadata/_edit_lock_ = true
+
+[node name="Shadows" type="Sprite2D" parent="."]
+texture = ExtResource("3_bvx0m")
+centered = false
+metadata/_edit_lock_ = true
+
+[node name="LevriIdle" type="AnimatedSprite2D" parent="."]
+position = Vector2(785, 505)
+scale = Vector2(0.29, 0.29)
+sprite_frames = SubResource("SpriteFrames_4v1hy")
+metadata/_edit_lock_ = true
+
+[node name="LyxIdle" type="AnimatedSprite2D" parent="."]
+position = Vector2(294, 222)
+scale = Vector2(0.3, 0.3)
+sprite_frames = SubResource("SpriteFrames_ghtcv")
+centered = false
+metadata/_edit_lock_ = true
+
+[node name="Timer" type="Timer" parent="."]
+wait_time = 4.0
+one_shot = true
+
+[node name="REDACTEDTurn" type="AnimatedSprite2D" parent="."]
+visible = false
+position = Vector2(531, -117)
+scale = Vector2(0.5, 0.5)
+sprite_frames = SubResource("SpriteFrames_laa1k")
+centered = false
+
+[node name="LyxScaredIdle" type="AnimatedSprite2D" parent="."]
+visible = false
+position = Vector2(294, 222)
+scale = Vector2(0.3, 0.3)
+sprite_frames = SubResource("SpriteFrames_7rc3q")
+centered = false
+
+[node name="Timer2" type="Timer" parent="."]
+one_shot = true
+
+[node name="The Claw o0o" type="AnimatedSprite2D" parent="."]
+visible = false
+position = Vector2(200, 0)
+scale = Vector2(0.9, 0.9)
+sprite_frames = SubResource("SpriteFrames_f8ih2")
+centered = false
+
+[node name="Timer3" type="Timer" parent="."]
+one_shot = true
+
+[node name="Versus" type="AnimatedSprite2D" parent="."]
+visible = false
+z_index = 10
+sprite_frames = SubResource("SpriteFrames_dwjyl")
+centered = false
+
+[node name="Blackscreen" type="Sprite2D" parent="."]
+visible = false
+z_index = 10
+texture = ExtResource("41_1rysk")
+centered = false
+
+[node name="Levri" type="Sprite2D" parent="Blackscreen"]
+clip_children = 1
+z_index = 2
+position = Vector2(720, 528)
+scale = Vector2(0.51, 0.51)
+texture = ExtResource("42_sximj")
+
+[node name="LevriFlash" type="AnimatedSprite2D" parent="Blackscreen/Levri"]
+sprite_frames = SubResource("SpriteFrames_uwgel")
+
+[node name="Lyx" type="Sprite2D" parent="Blackscreen"]
+clip_children = 1
+position = Vector2(684, 526)
+scale = Vector2(0.51, 0.51)
+texture = ExtResource("47_f8ih2")
+
+[node name="LyxFlash" type="AnimatedSprite2D" parent="Blackscreen/Lyx"]
+position = Vector2(-3036, -1229.09)
+scale = Vector2(2.124, 2.27143)
+sprite_frames = SubResource("SpriteFrames_soy0t")
+centered = false
+
+[node name="SpecialMoveUnlocked" type="AnimatedSprite2D" parent="."]
+visible = false
+z_index = 13
+position = Vector2(283, 158)
+scale = Vector2(0.7, 0.7)
+sprite_frames = SubResource("SpriteFrames_yf1mo")
+centered = false
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="timeout" from="Timer2" to="." method="_on_timer_2_timeout"]
+[connection signal="timeout" from="Timer3" to="." method="_on_timer_3_timeout"]
