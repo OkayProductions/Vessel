@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://pkogrkd866wc"
+path="res://.godot/imported/Goober Mouth.mp3-22738ad9b5fa21030a953840b75efb3f.mp3str"
+
+[deps]
+
+source_file="res://Assets/Goober/Goober Mouth.mp3"
+dest_files=["res://.godot/imported/Goober Mouth.mp3-22738ad9b5fa21030a953840b75efb3f.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

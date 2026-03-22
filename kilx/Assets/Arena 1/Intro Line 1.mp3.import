@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cmapi2dwwwcej"
+path="res://.godot/imported/Intro Line 1.mp3-138b65858a79a3063569aa27e674b18c.mp3str"
+
+[deps]
+
+source_file="res://Assets/Arena 1/Intro Line 1.mp3"
+dest_files=["res://.godot/imported/Intro Line 1.mp3-138b65858a79a3063569aa27e674b18c.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

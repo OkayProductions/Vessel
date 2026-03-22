@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bpw5buym1mrmc"
+path="res://.godot/imported/FlameClaw Smoke.mp3-8d3fea7fd5af2f910091e69ff119ea7b.mp3str"
+
+[deps]
+
+source_file="res://Assets/Flame/FlameClaw Smoke.mp3"
+dest_files=["res://.godot/imported/FlameClaw Smoke.mp3-8d3fea7fd5af2f910091e69ff119ea7b.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://d2sxwwsay82v8"
+path="res://.godot/imported/Goopy Intro Line.mp3-bcb717c56e64597a8fe5e67e8d7fdc71.mp3str"
+
+[deps]
+
+source_file="res://Assets/Goopy/Goopy Intro Line.mp3"
+dest_files=["res://.godot/imported/Goopy Intro Line.mp3-bcb717c56e64597a8fe5e67e8d7fdc71.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

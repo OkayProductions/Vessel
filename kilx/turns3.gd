@@ -100,13 +100,22 @@ func _on_goopy_goopyturnover() -> void:
 		goopynotdone = false
 	else:
 		if venomkingdead:
-			emit_signal("goober")
-			print("goober's turn because goopy's ended")
-			goopynotdone = true
+			if gooberdead:
+				pass
+				goopynotdone = true
+			else:
+				emit_signal("goober")
+				print("goober's turn because goopy's ended")
+				goopynotdone = true
 		elif gooberdead:
-			emit_signal("lyx")
-			turn_over()
-			goopynotdone = true
+			if lyxdead:
+				emit_signal("levri")
+				turn_over()
+				goopynotdone = true
+			else:
+				emit_signal("lyx")
+				turn_over()
+				goopynotdone = true
 		elif lyxdead:
 			emit_signal("levri")
 			turn_over()

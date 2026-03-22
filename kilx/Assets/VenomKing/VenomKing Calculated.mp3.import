@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://8o30heiq36dj"
+path="res://.godot/imported/VenomKing Calculated.mp3-49a69c38a1b4961e9257db85bd7527dc.mp3str"
+
+[deps]
+
+source_file="res://Assets/VenomKing/VenomKing Calculated.mp3"
+dest_files=["res://.godot/imported/VenomKing Calculated.mp3-49a69c38a1b4961e9257db85bd7527dc.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cjagyf6mut7p0"
+path="res://.godot/imported/Zap Static.mp3-11316aa0c337ba1cf75fa992846477ff.mp3str"
+
+[deps]
+
+source_file="res://Assets/Zap/Zap Static.mp3"
+dest_files=["res://.godot/imported/Zap Static.mp3-11316aa0c337ba1cf75fa992846477ff.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

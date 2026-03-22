@@ -242,7 +242,7 @@ func _on_spells_gooberburnstatusover() -> void:
 	if goobershield:
 		goobershield = false
 		emit_signal("goobershielddown")
-		emit_signal("goopyturnover")
+		emit_signal("gooberturnover")
 	else:
 		health -= 10
 		if_venomkingshield()

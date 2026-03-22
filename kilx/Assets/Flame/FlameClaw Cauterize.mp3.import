@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://sg87rfrv8f7k"
+path="res://.godot/imported/FlameClaw Cauterize.mp3-2e9f2fd35e5743fbb513c07b803c2469.mp3str"
+
+[deps]
+
+source_file="res://Assets/Flame/FlameClaw Cauterize.mp3"
+dest_files=["res://.godot/imported/FlameClaw Cauterize.mp3-2e9f2fd35e5743fbb513c07b803c2469.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bw72dwdtkg03k"
+path="res://.godot/imported/Vortex Incorporeal.mp3-d175f6b0b85bb81e86ef738e7d9c4d31.mp3str"
+
+[deps]
+
+source_file="res://Assets/Vortex/Vortex Incorporeal.mp3"
+dest_files=["res://.godot/imported/Vortex Incorporeal.mp3-d175f6b0b85bb81e86ef738e7d9c4d31.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

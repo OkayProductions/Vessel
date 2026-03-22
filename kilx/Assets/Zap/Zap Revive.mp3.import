@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b3aodlmywob2s"
+path="res://.godot/imported/Zap Revive.mp3-5e468ee08cc43d584c2bf97cf5081dff.mp3str"
+
+[deps]
+
+source_file="res://Assets/Zap/Zap Revive.mp3"
+dest_files=["res://.godot/imported/Zap Revive.mp3-5e468ee08cc43d584c2bf97cf5081dff.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

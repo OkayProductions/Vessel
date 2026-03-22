@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c1p1pbcv1jtvh"
+path="res://.godot/imported/Victory Line 1.mp3-db874ead62c34f3b874aa1d4953c262c.mp3str"
+
+[deps]
+
+source_file="res://Assets/Arena 1/Victory Line 1.mp3"
+dest_files=["res://.godot/imported/Victory Line 1.mp3-db874ead62c34f3b874aa1d4953c262c.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://vp4481sxy8oa"
+path="res://.godot/imported/Intro Line 2.mp3-2f24a757f6857c19d5d20a9f3cb24581.mp3str"
+
+[deps]
+
+source_file="res://Assets/Arena 2/Intro Line 2.mp3"
+dest_files=["res://.godot/imported/Intro Line 2.mp3-2f24a757f6857c19d5d20a9f3cb24581.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
