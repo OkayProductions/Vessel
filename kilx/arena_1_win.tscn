@@ -14,7 +14,7 @@
 [ext_resource type="Texture2D" uid="uid://cyqjsnyeo62it" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122417.png" id="12_m42yp"]
 [ext_resource type="Texture2D" uid="uid://dcoxl6gy5jhp8" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122413.png" id="13_cak63"]
 [ext_resource type="Texture2D" uid="uid://dfofm3w8dw1wa" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122408.png" id="14_iwjka"]
-[ext_resource type="Texture2D" uid="uid://1ssiiklc2kky" path="res://Assets/Colours/Untitled790_20260307120229.png" id="15_pove0"]
+[ext_resource type="Texture2D" uid="uid://1ssiiklc2kky" path="res://Assets/Colours/Untitled790_20260307120229.png" id="15_h2kyu"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_8ecbs"]
 animations = [{
@@ -67,7 +67,7 @@ animations = [{
 "texture": ExtResource("14_iwjka")
 }, {
 "duration": 1.0,
-"texture": ExtResource("15_pove0")
+"texture": ExtResource("15_h2kyu")
 }],
 "loop": false,
 "name": &"default",

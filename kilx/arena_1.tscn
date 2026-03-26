@@ -1,4 +1,4 @@
-[gd_scene load_steps=241 format=3 uid="uid://d4do2vt0n2k0n"]
+[gd_scene load_steps=246 format=3 uid="uid://d4do2vt0n2k0n"]
 
 [ext_resource type="Texture2D" uid="uid://c3m7k1104e2l8" path="res://Assets/Arena 1/Dungeons_20260302141620.jpg" id="1_hbic8"]
 [ext_resource type="Script" uid="uid://cnypo2tey81dv" path="res://arena_1.gd" id="1_htxqj"]
@@ -114,8 +114,10 @@
 [ext_resource type="Texture2D" uid="uid://c0pmhjgty5bhf" path="res://Assets/Lyx/Giver_20260305201221.png" id="62_p88ko"]
 [ext_resource type="Texture2D" uid="uid://cvuwkc1n25jvc" path="res://Assets/Lyx/Giver_20260305201224.png" id="63_t55fe"]
 [ext_resource type="Texture2D" uid="uid://6eam7oeoigqo" path="res://Assets/Lyx/Giver_20260305201226.png" id="64_1nms0"]
+[ext_resource type="AudioStream" uid="uid://bk3di13vqsav4" path="res://Assets/Levri/Levri Sword SFX.MP3" id="65_jpghq"]
 [ext_resource type="Texture2D" uid="uid://b4hnwocav63yj" path="res://Assets/Lyx/Giver_20260305201229.png" id="65_na531"]
 [ext_resource type="Texture2D" uid="uid://dsl3u4ba8pixx" path="res://Assets/Lyx/Giver_20260305201231.png" id="66_nj1jx"]
+[ext_resource type="AudioStream" uid="uid://bow8aeamrmc8p" path="res://Assets/Lyx/Shield Sound SFX.MP3" id="66_slvyt"]
 [ext_resource type="Script" uid="uid://i7mfxlpemapc" path="res://lyx_info.gd" id="69_kw7ah"]
 [ext_resource type="Script" uid="uid://diyfcy4vtq0i3" path="res://traits.gd" id="71_mf4xc"]
 [ext_resource type="Script" uid="uid://c2ropet2oxv0h" path="res://special_move.gd" id="73_d4atm"]
@@ -170,6 +172,7 @@
 [ext_resource type="Texture2D" uid="uid://bwv60lq53utek" path="res://Assets/Lyx/Lyx_s Turn_20260307120909.png" id="166_2lu0l"]
 [ext_resource type="Texture2D" uid="uid://d25me4wo0ja06" path="res://Assets/Lyx/Lyx Death_20260314133810.png" id="166_mergo"]
 [ext_resource type="Texture2D" uid="uid://c1n7wi0xlp8bk" path="res://Assets/Lyx/Lyx_s Turn_20260307120911.png" id="167_4b7pf"]
+[ext_resource type="AudioStream" uid="uid://ccphadfjm7tab" path="res://Assets/Lyx/Heal Sound.MP3" id="167_setgj"]
 [ext_resource type="Texture2D" uid="uid://bjmr6ffap6a1y" path="res://Assets/Lyx/Lyx Death_20260314133812.png" id="167_xat6b"]
 [ext_resource type="Texture2D" uid="uid://cd22mqvx2268r" path="res://Assets/Lyx/Lyx_s Turn_20260307120914.png" id="168_hfh1d"]
 [ext_resource type="Texture2D" uid="uid://brbpe6l46421n" path="res://Assets/Lyx/Lyx Death_20260314133756.png" id="168_jpghq"]
@@ -199,6 +202,8 @@
 [ext_resource type="Texture2D" uid="uid://wqq70krgsvq0" path="res://Assets/Arena 1/VS Screen 1_20260310011827.jpg" id="190_wci22"]
 [ext_resource type="Texture2D" uid="uid://bydd0vredihku" path="res://Assets/Arena 1/VS Screen 1_20260310011829.jpg" id="191_j6pls"]
 [ext_resource type="Texture2D" uid="uid://dwrxaw1h11jai" path="res://Assets/Arena 1/VS Screen 1_20260310011833.jpg" id="192_rrc60"]
+[ext_resource type="Script" uid="uid://dcafqj0hcx07r" path="res://blackscreen_levri.gd" id="194_mergo"]
+[ext_resource type="AudioStream" uid="uid://damc7xm8fol04" path="res://Assets/Arena 1/Fire.mp3" id="201_xat6b"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_rbn3w"]
 animations = [{
@@ -1518,6 +1523,28 @@ scale = Vector2(0.5, 0.5)
 sprite_frames = SubResource("SpriteFrames_igq0f")
 centered = false
 
+[node name="LevriSwordSfx" type="AudioStreamPlayer" parent="Levri/Spells"]
+stream = ExtResource("65_jpghq")
+volume_db = -10.0
+
+[node name="LevriSwordSfx2" type="AudioStreamPlayer" parent="Levri/Spells"]
+stream = ExtResource("65_jpghq")
+volume_db = -10.0
+pitch_scale = 0.95
+
+[node name="LevriSwordSfx3" type="AudioStreamPlayer" parent="Levri/Spells"]
+stream = ExtResource("65_jpghq")
+volume_db = -10.0
+pitch_scale = 1.1
+
+[node name="ShieldSoundSfx" type="AudioStreamPlayer" parent="Levri/Spells"]
+stream = ExtResource("66_slvyt")
+volume_db = -5.0
+
+[node name="Strike Timer" type="Timer" parent="Levri/Spells"]
+wait_time = 0.2
+one_shot = true
+
 [node name="FlameClaw" type="Area2D" parent="."]
 script = ExtResource("119_vjnfk")
 
@@ -1860,6 +1887,20 @@ scale = Vector2(0.6, 0.6)
 sprite_frames = SubResource("SpriteFrames_f1vb3")
 centered = false
 
+[node name="HealSound" type="AudioStreamPlayer" parent="Lyx/Spells"]
+stream = ExtResource("167_setgj")
+volume_db = -10.0
+
+[node name="HealSound2" type="AudioStreamPlayer" parent="Lyx/Spells"]
+stream = ExtResource("167_setgj")
+volume_db = -10.0
+pitch_scale = 0.8
+
+[node name="ShieldSoundSfx" type="AudioStreamPlayer" parent="Lyx/Spells"]
+stream = ExtResource("66_slvyt")
+volume_db = -5.0
+pitch_scale = 1.1
+
 [node name="LyxDead" type="AnimatedSprite2D" parent="."]
 visible = false
 position = Vector2(-189, 36)
@@ -1932,17 +1973,43 @@ frame = 8
 frame_progress = 1.0
 centered = false
 
+[node name="BlackscreenLevri" type="Sprite2D" parent="."]
+visible = false
+z_index = 10
+texture = ExtResource("181_4iku2")
+centered = false
+script = ExtResource("194_mergo")
+
+[node name="FlameClawDead" type="Sprite2D" parent="BlackscreenLevri"]
+clip_children = 1
+z_index = 2
+position = Vector2(683, 554)
+scale = Vector2(0.53, 0.53)
+texture = ExtResource("28_3d0xc")
+
+[node name="FlameClawDeathFlash" type="AnimatedSprite2D" parent="BlackscreenLevri/FlameClawDead"]
+position = Vector2(-2758.18, -1229.09)
+scale = Vector2(1.81818, 1.81818)
+sprite_frames = SubResource("SpriteFrames_rrc60")
+centered = false
+
 [node name="Versus" type="AnimatedSprite2D" parent="."]
 visible = false
 z_index = 10
 sprite_frames = SubResource("SpriteFrames_xr1vt")
 centered = false
 
+[node name="Fire" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("201_xat6b")
+autoplay = true
+parameters/looping = true
+
 [connection signal="start" from="." to="Turns" method="_on_arena_1_start"]
 [connection signal="gaurddown" from="Levri" to="Levri/Spells" method="_on_levri_gaurddown"]
 [connection signal="heavyguarddown" from="Levri" to="Lyx/Spells" method="_on_levri_heavyguarddown"]
 [connection signal="idtraitstop" from="Levri" to="FlameClaw" method="_on_levri_idtraitstop"]
 [connection signal="infernosdesperationtrait" from="Levri" to="FlameClaw" method="_on_levri_infernosdesperationtrait"]
+[connection signal="levrideath" from="Levri" to="BlackscreenLevri" method="_on_levri_levrideath"]
 [connection signal="levriturnover" from="Levri" to="Turns" method="_on_levri_levriturnover"]
 [connection signal="waityourturn" from="Levri" to="FlameClaw" method="_on_levri_waityourturn"]
 [connection signal="waityourturn" from="Levri" to="Lyx" method="_on_levri_waityourturn"]
@@ -1967,6 +2034,7 @@ centered = false
 [connection signal="burnstatusover" from="Levri/Spells" to="FlameClaw" method="_on_spells_burnstatusover"]
 [connection signal="burnstatusover" from="Levri/Spells" to="Turns" method="_on_spells_burnstatusover"]
 [connection signal="guard_over" from="Levri/Spells" to="Levri" method="_on_spells_guard_over"]
+[connection signal="guard_over" from="Levri/Spells" to="FlameClaw" method="_on_spells_levri_guard_over"]
 [connection signal="guard_over" from="Levri/Spells" to="Turns" method="_on_spells_guard_over"]
 [connection signal="rip_over" from="Levri/Spells" to="Levri" method="_on_spells_rip_over"]
 [connection signal="rip_over" from="Levri/Spells" to="FlameClaw" method="_on_spells_rip_over"]
@@ -1977,6 +2045,7 @@ centered = false
 [connection signal="rush_over" from="Levri/Spells" to="FlameClaw" method="_on_spells_rush_over"]
 [connection signal="strike_over" from="Levri/Spells" to="Levri" method="_on_spells_strike_over"]
 [connection signal="strike_over" from="Levri/Spells" to="FlameClaw" method="_on_spells_strike_over"]
+[connection signal="timeout" from="Levri/Spells/Strike Timer" to="Levri/Spells" method="_on_strike_timer_timeout"]
 [connection signal="cauterize" from="FlameClaw" to="FlameClaw/Spells" method="_on_flame_claw_cauterize"]
 [connection signal="flameclawdeath" from="FlameClaw" to="Blackscreen" method="_on_flame_claw_flameclawdeath"]
 [connection signal="flameclawturnover" from="FlameClaw" to="Turns" method="_on_flame_claw_flameclawturnover"]
@@ -2037,6 +2106,7 @@ centered = false
 [connection signal="aid_over" from="Lyx/Spells" to="Lyx" method="_on_spells_aid_over"]
 [connection signal="giver_over" from="Lyx/Spells" to="Levri" method="_on_spells_giver_over"]
 [connection signal="giver_over" from="Lyx/Spells" to="Lyx" method="_on_spells_giver_over"]
+[connection signal="guard_over" from="Lyx/Spells" to="FlameClaw" method="_on_spells_guard_over"]
 [connection signal="guard_over" from="Lyx/Spells" to="Lyx" method="_on_spells_guard_over"]
 [connection signal="guard_over" from="Lyx/Spells" to="Turns" method="_on_spells_lyx_guard_over"]
 [connection signal="heavyguard_over" from="Lyx/Spells" to="Levri" method="_on_spells_heavyguard_over"]
@@ -2075,6 +2145,8 @@ centered = false
 [connection signal="flameclaw" from="Turns" to="Turns" method="_on_flameclaw"]
 [connection signal="guardoff" from="Turns" to="Levri" method="_on_turns_guardoff"]
 [connection signal="guardoff" from="Turns" to="Levri/Spells" method="_on_turns_guardoff"]
+[connection signal="guardoff" from="Turns" to="FlameClaw" method="_on_turns_guardoff"]
+[connection signal="guardofflyx" from="Turns" to="FlameClaw" method="_on_turns_guardofflyx"]
 [connection signal="guardofflyx" from="Turns" to="Lyx" method="_on_turns_guardofflyx"]
 [connection signal="guardofflyx" from="Turns" to="Lyx/Spells" method="_on_turns_guardofflyx"]
 [connection signal="heavyguardofflyx" from="Turns" to="Lyx/Spells" method="_on_turns_heavyguardofflyx"]

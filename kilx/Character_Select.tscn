@@ -1,4 +1,4 @@
-[gd_scene load_steps=46 format=3 uid="uid://wfnuoe54gfie"]
+[gd_scene load_steps=47 format=3 uid="uid://wfnuoe54gfie"]
 
 [ext_resource type="Script" uid="uid://fqn8fwdchygx" path="res://character_select.gd" id="1_lb8x7"]
 [ext_resource type="Texture2D" uid="uid://cdvncspkted6e" path="res://Assets/Character Select/Character Select_20260302194320.jpg" id="2_03uj1"]
@@ -35,6 +35,7 @@
 [ext_resource type="Texture2D" uid="uid://dcoxl6gy5jhp8" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122413.png" id="24_qku3p"]
 [ext_resource type="Texture2D" uid="uid://dfofm3w8dw1wa" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122408.png" id="25_wrvxb"]
 [ext_resource type="Texture2D" uid="uid://1ssiiklc2kky" path="res://Assets/Colours/Untitled790_20260307120229.png" id="26_1bf1u"]
+[ext_resource type="AudioStream" uid="uid://clx8mfw2wio8k" path="res://Assets/Character Select/Choose.mp3" id="36_w2p1e"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hkdro"]
 size = Vector2(206, 219)
@@ -285,6 +286,11 @@ wait_time = 0.1
 visible = false
 sprite_frames = SubResource("SpriteFrames_w2p1e")
 centered = false
+
+[node name="Choose" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("36_w2p1e")
+autoplay = true
+parameters/looping = true
 
 [connection signal="permissiongranted" from="." to="Battle Button" method="_on_character_select_permissiongranted"]
 [connection signal="next" from="Left Arrow" to="." method="_on_left_arrow_next"]

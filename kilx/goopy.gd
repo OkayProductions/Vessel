@@ -265,10 +265,17 @@ func _on_spells_ripgoopy_over() -> void:
 
 func _on_spells_goopyburnstatusover() -> void:
 	if goopyshield:
-		goopyshield = false
-		emit_signal("goopyshielddown")
-		emit_signal("goopyturnover")
-	if venomkingshield:
+		if venomkingshield:
+			venomkingshield = false
+			
+			goopyshield = false
+			emit_signal("goopyshielddown")
+			emit_signal("goopyturnover")
+		else:
+			goopyshield = false
+			emit_signal("goopyshielddown")
+			emit_signal("goopyturnover")
+	elif venomkingshield:
 		venomkingshield = false
 	else:
 		health -= 10

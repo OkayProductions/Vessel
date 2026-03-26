@@ -348,3 +348,11 @@ func _on_spells_silent_over() -> void:
 	venomkingguardon = true
 	venomkingshieldduration = 0
 	venomkingshieldduration += 1
+
+
+func _process(_delta):
+	if Input.is_action_just_pressed("Reset"):
+		if lyxdead:
+			emit_signal("levri")
+		else:
+			emit_signal("lyx")

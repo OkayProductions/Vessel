@@ -1,0 +1,44 @@
+Arena 1:
+- Lyx's Aid heals 10
+- Lyx takes plus 10 damage
+- Levri's Rush does 10-30 damage
+
+Arena 2
+- Lyx's Giver takes 40
+
+Aid + Rush
+
+1:
+Lyx: 
+Levri: 
+2:
+Lyx: 
+Levri: 
+3:
+Lyx: 
+Levri: 
+4:
+Lyx: 
+Levri: 
+5:
+Lyx: 
+Levri: 
+
+
+Guard + Strike
+
+1:
+Lyx: 
+Levri: 
+2:
+Lyx: 
+Levri: 
+3:
+Lyx: 
+Levri: 
+4:
+Lyx: 
+Levri: 
+5:
+Lyx: 
+Levri: 

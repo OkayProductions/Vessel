@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://db8wavqdhwd8"
+path="res://.godot/imported/Dread SFX.mp3-da0f580aef0c7b498b5d5e8c41278af7.mp3str"
+
+[deps]
+
+source_file="res://Assets/Misc/Dread SFX.mp3"
+dest_files=["res://.godot/imported/Dread SFX.mp3-da0f580aef0c7b498b5d5e8c41278af7.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

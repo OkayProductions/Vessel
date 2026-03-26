@@ -177,8 +177,8 @@ func _process(_delta):
 	if death >= 2:
 		emit_signal("ptsddeath")
 
-var zapturn := false
-var vortexturn := false
+var zapturn := true
+var vortexturn := true
 
 signal zapisdead
 signal vortexisdead
@@ -238,8 +238,12 @@ func roll_for_moves_zap():
 		print("shocklevri")
 		emit_signal("shocklevri")
 	elif random_float < 0.75:
-		print("static")
-		emit_signal("zapstatic")
+		if vortexdead:
+			print("undecided")
+			roll_for_moves_zap()
+		else:
+			print("static")
+			emit_signal("zapstatic")
 	else:
 		if vortexdead:
 			print("undecided")
@@ -267,16 +271,23 @@ func roll_for_vortex_health():
 	var random_float = randf()
 	
 	if random_float < 0.33:
-		vortexhealth += 10
-		print(vortexhealth)
-	elif random_float < 0.66:
-		if vortexhealth > 80:
-			vortexhealth += 20
-			print(vortexhealth)
+		if vortexhealth > 100:
+			pass
 		else:
 			vortexhealth += 10
 			print(vortexhealth)
+	elif random_float < 0.66:
+		if vortexhealth > 100:
+			pass
+		elif vortexhealth > 90:
+			vortexhealth += 10
+			print(vortexhealth)
+		else:
+			vortexhealth += 20
+			print(vortexhealth)
 	else:
+		if vortexhealth > 100:
+			pass
 		if vortexhealth > 90:
 			vortexhealth += 10
 			print(vortexhealth)
@@ -311,8 +322,12 @@ func roll_for_moves_vortex():
 		print("breathlesslevri")
 		emit_signal("breathlesslevri")
 	elif random_float < 0.75:
-		print("incorporeal")
-		emit_signal("incorporeal")
+		if zapdead:
+			print("undecided")
+			roll_for_moves_vortex()
+		else:
+			print("incorporeal")
+			emit_signal("incorporeal")
 	else:
 		if zapdead:
 			print("undecided")
@@ -345,16 +360,23 @@ func roll_for_zap_health():
 	var random_float = randf()
 	
 	if random_float < 0.33:
-		zaphealth += 10
-		print(zaphealth)
-	elif random_float < 0.66:
-		if zaphealth > 80:
-			zaphealth += 20
-			print(zaphealth)
+		if zaphealth > 100:
+			pass
 		else:
 			zaphealth += 10
 			print(zaphealth)
+	elif random_float < 0.66:
+		if zaphealth > 100:
+			pass
+		elif zaphealth > 90:
+			zaphealth += 10
+			print(zaphealth)
+		else:
+			zaphealth += 20
+			print(zaphealth)
 	else:
+		if zaphealth > 100:
+			pass
 		if zaphealth > 90:
 			zaphealth += 10
 			print(zaphealth)

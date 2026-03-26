@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cltttk0dhomqx"
+path="res://.godot/imported/Us Quietly.mp3-2d31849ec6823e392d864e6909c9f260.mp3str"
+
+[deps]
+
+source_file="res://Assets/End/Us Quietly.mp3"
+dest_files=["res://.godot/imported/Us Quietly.mp3-2d31849ec6823e392d864e6909c9f260.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

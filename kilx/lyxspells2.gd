@@ -11,6 +11,7 @@ func _on_guard_guard() -> void:
 	await $LyxAttack.animation_finished
 	$Guard.show()
 	$Guard.play("default")
+	$ShieldSoundSfx.play()
 	
 	await $Guard.animation_finished
 	$LyxAttack.stop()
@@ -24,6 +25,7 @@ func _on_heavy_guard_heavyguard() -> void:
 	await $LyxAttack.animation_finished
 	$"Heavy Guard".show()
 	$"Heavy Guard".play("default")
+	$ShieldSoundSfx.play()
 	
 	await $"Heavy Guard".animation_finished
 	$LyxAttack.stop()
@@ -37,6 +39,7 @@ func _on_aid_aid() -> void:
 	await $LyxAttack.animation_finished
 	$Aid.show()
 	$Aid.play("default")
+	$HealSound.play()
 	
 	await $Aid.animation_finished
 	$LyxAttack.stop()
@@ -50,6 +53,7 @@ func _on_giver_giver() -> void:
 	await $LyxAttack.animation_finished
 	$Giver.show()
 	$Giver.play("default")
+	$HealSound2.play()
 	
 	await $Giver.animation_finished
 	$LyxAttack.stop()

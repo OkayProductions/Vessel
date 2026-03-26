@@ -81,8 +81,7 @@ signal levriburn
 signal cauterize
 
 func _on_turns_flame_claw_turn() -> void:
-	for i in range(1):
-		choose_spell()
+	choose_spell()
 
 func choose_spell():
 	var random_float = randf()
@@ -90,21 +89,47 @@ func choose_spell():
 	if random_float < 0.20:
 		if lyxdead:
 			choose_spell()
+		elif lyxshield:
+			if random_float < 0.5:
+				choose_spell()
+			else:
+				print("LyxFire")
+				emit_signal("lyxfire")
 		else:
 			print("LyxFire")
 			emit_signal("lyxfire")
 	elif random_float < 0.40:
-		print("LevriFire")
-		emit_signal("levrifire")
+		if levrishield:
+			if random_float < 0.5:
+				choose_spell()
+			else:
+				print("LevriFire")
+				emit_signal("levrifire")
+		else:
+			print("LevriFire")
+			emit_signal("levrifire")
 	elif random_float < 0.60:
 		if lyxdead:
 			choose_spell()
+		elif lyxshield:
+			if random_float < 0.5:
+				choose_spell()
+			else:
+				print("LyxFire")
+				emit_signal("lyxfire")
 		else:
 			print("LyxBurn")
 			emit_signal("lyxburn")
 	elif random_float < 0.80:
-		print("LevriBurn")
-		emit_signal("levriburn")
+		if levrishield:
+			if random_float < 0.5:
+				choose_spell()
+			else:
+				print("LevriBurn")
+				emit_signal("levriburn")
+		else:
+			print("LevriBurn")
+			emit_signal("levriburn")
 	elif random_float < 1:
 		if health > 90:
 			print("healthpass works")
@@ -212,17 +237,23 @@ func rush_damage():
 				print(health)
 				damagedone = true
 		elif random_float < 0.50:
-			health -= 20
-			print(health)
-			damagedone = true
+			if doubledamage:
+				health -= 40
+				damagedone = true
+			else:
+				health -= 20
+				print(health)
+				damagedone = true
 		elif random_float < 0.75:
-			health -= 30
-			print(health)
-			damagedone = true
+			if doubledamage:
+				health -= 60
+				damagedone = true
+			else:
+				health -= 30
+				print(health)
+				damagedone = true
 		elif random_float < 1:
-			health -= 40
-			print(health)
-			damagedone = true
+			rush_damage()
 
 var doubledamage := false
 
@@ -235,3 +266,15 @@ func _on_levri_idtraitstop() -> void:
 var lyxdead := false
 func _on_lyx_lyxdead() -> void:
 	lyxdead = true
+
+var lyxshield := false
+func _on_spells_guard_over() -> void:
+	lyxshield = true
+func _on_turns_guardofflyx() -> void:
+	lyxshield = false
+	
+var levrishield := false
+func _on_spells_levri_guard_over() -> void:
+	levrishield = true
+func _on_turns_guardoff() -> void:
+	levrishield = false

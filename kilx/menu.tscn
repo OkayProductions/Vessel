@@ -1,0 +1,416 @@
+[gd_scene load_steps=57 format=3 uid="uid://ct5t73x0egec6"]
+
+[ext_resource type="Script" uid="uid://bfyigqseoyr7m" path="res://menu.gd" id="1_h1wq0"]
+[ext_resource type="Texture2D" uid="uid://bt5vd81umt03s" path="res://Assets/Menu/Logo_20260322130928.jpg" id="2_dwrpx"]
+[ext_resource type="Texture2D" uid="uid://twtv77soov28" path="res://Assets/Delete Later/Menu.jpg" id="2_g7jxm"]
+[ext_resource type="Texture2D" uid="uid://bja64fr4586gx" path="res://Assets/Menu/Logo_20260322130930.jpg" id="3_g7jxm"]
+[ext_resource type="Script" uid="uid://cfkjr1dqsumn8" path="res://start.gd" id="3_gd0jp"]
+[ext_resource type="Script" uid="uid://dvq0pjr1n0k6i" path="res://level_select_button.gd" id="4_4ndjb"]
+[ext_resource type="Texture2D" uid="uid://dm058nj67ldsl" path="res://Assets/Menu/Logo_20260322130933.jpg" id="4_jspdm"]
+[ext_resource type="Texture2D" uid="uid://dagvkj3e7hlmw" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122455.png" id="4_w0s3i"]
+[ext_resource type="Texture2D" uid="uid://bimwewd5jmxq7" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122451.png" id="5_3kqnc"]
+[ext_resource type="Script" uid="uid://b5uhat0d2r14" path="res://extras.gd" id="5_3ls4m"]
+[ext_resource type="Texture2D" uid="uid://xkf34tenfbvm" path="res://Assets/Menu/Logo_20260322130936.jpg" id="5_oxnod"]
+[ext_resource type="Texture2D" uid="uid://gea0t25gxjb0" path="res://Assets/Colours/Untitled790_20260307120219.png" id="5_rlonj"]
+[ext_resource type="Script" uid="uid://dx3hlon1d3mx4" path="res://credits.gd" id="6_5h80m"]
+[ext_resource type="Texture2D" uid="uid://ddjbdmskniblx" path="res://Assets/Menu/Logo_20260322130938.jpg" id="6_gd0jp"]
+[ext_resource type="Texture2D" uid="uid://cd4hbtoyy714n" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122446.png" id="6_lo2je"]
+[ext_resource type="Texture2D" uid="uid://dbkp5xh3iqoax" path="res://Assets/Menu/Level Select_20260321135030.png" id="6_t5jqm"]
+[ext_resource type="Texture2D" uid="uid://jwg1gdw7eb7t" path="res://Assets/Menu/Logo_20260322130940.jpg" id="7_4ndjb"]
+[ext_resource type="Script" uid="uid://dgm64qr75pivu" path="res://level_1.gd" id="7_8lmdq"]
+[ext_resource type="Texture2D" uid="uid://dxfqpf11t4b8g" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122442.png" id="7_28d1b"]
+[ext_resource type="Texture2D" uid="uid://dmhnobn2ah07u" path="res://Assets/Menu/Logo_20260322130943.jpg" id="8_3ls4m"]
+[ext_resource type="Texture2D" uid="uid://duu6s013fqwrc" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122439.png" id="8_bhlom"]
+[ext_resource type="Texture2D" uid="uid://ck6ehic4p72i0" path="res://Assets/Menu/Level Select_20260321135036.png" id="8_m2id3"]
+[ext_resource type="Texture2D" uid="uid://lqxcr35lau4b" path="res://Assets/Menu/Logo_20260322130945.jpg" id="9_5h80m"]
+[ext_resource type="Texture2D" uid="uid://bfnrd1ua0b0nq" path="res://Assets/Menu/Level Select_20260321135040.png" id="9_k1fdc"]
+[ext_resource type="Texture2D" uid="uid://bhqe80bkomq82" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122436.png" id="9_x5sqb"]
+[ext_resource type="Texture2D" uid="uid://cyqjsnyeo62it" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122417.png" id="10_ciy7n"]
+[ext_resource type="Script" uid="uid://1blj7o5umlgy" path="res://level_2.gd" id="10_su4y3"]
+[ext_resource type="AudioStream" uid="uid://wfcxjt40uekv" path="res://Assets/Menu/Logo Sound.mp3" id="10_w25hu"]
+[ext_resource type="Texture2D" uid="uid://bt4gu4dhomvbp" path="res://Assets/Menu/Level Select_20260321135043.png" id="11_c8pol"]
+[ext_resource type="AudioStream" uid="uid://ctsv7ybce3fi4" path="res://Assets/Menu/Weighed.mp3" id="11_td6mg"]
+[ext_resource type="Texture2D" uid="uid://dcoxl6gy5jhp8" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122413.png" id="11_tnkdk"]
+[ext_resource type="Texture2D" uid="uid://dfofm3w8dw1wa" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122408.png" id="12_8o4uf"]
+[ext_resource type="Texture2D" uid="uid://dt37tiaph8rm7" path="res://Assets/Menu/Level Select_20260321135046.png" id="12_xisss"]
+[ext_resource type="Script" uid="uid://cu3mgnb3kruwb" path="res://level_3.gd" id="13_5e35a"]
+[ext_resource type="Texture2D" uid="uid://1ssiiklc2kky" path="res://Assets/Colours/Untitled790_20260307120229.png" id="13_j1y2i"]
+[ext_resource type="Texture2D" uid="uid://56gh3td3xp4f" path="res://Assets/Menu/Level Select_20260321135050.png" id="14_snj3a"]
+[ext_resource type="Texture2D" uid="uid://cl8fgyw04jcjl" path="res://Assets/Menu/Level Select_20260321135053.png" id="15_c770m"]
+[ext_resource type="Script" uid="uid://486mjpsjawd8" path="res://level_4.gd" id="16_w0s3i"]
+[ext_resource type="Texture2D" uid="uid://b7v8o8ons08em" path="res://Assets/Menu/Level Select_20260321135057.png" id="17_3kqnc"]
+[ext_resource type="Texture2D" uid="uid://cgg67pf3hlo5j" path="res://Assets/Menu/Level Select_20260321135101.png" id="18_lo2je"]
+[ext_resource type="Script" uid="uid://c5ssxo7sg42pn" path="res://back.gd" id="29_qb2su"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gd0jp"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_g7jxm")
+}],
+"loop": false,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_w25hu"]
+size = Vector2(294, 94)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0wi06"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_w0s3i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_3kqnc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_lo2je")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_28d1b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_bhlom")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_x5sqb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_ciy7n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_tnkdk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_8o4uf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_j1y2i")
+}],
+"loop": false,
+"name": &"default",
+"speed": 20.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4ndjb"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_g7jxm")
+}],
+"loop": false,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_td6mg"]
+size = Vector2(627, 113)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_28d1b"]
+size = Vector2(465, 408)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bhlom"]
+size = Vector2(459, 403)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_x5sqb"]
+size = Vector2(463, 407)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ciy7n"]
+size = Vector2(453, 399)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3i641"]
+size = Vector2(212, 202)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_3ls4m"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_g7jxm")
+}],
+"loop": false,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_guify"]
+size = Vector2(370, 91)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_5h80m"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_g7jxm")
+}],
+"loop": false,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_oil5j"]
+size = Vector2(387, 105)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_guify"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_dwrpx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_g7jxm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_jspdm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_oxnod")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_gd0jp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_4ndjb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_3ls4m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_5h80m")
+}],
+"loop": false,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="Menu" type="Node2D"]
+script = ExtResource("1_h1wq0")
+
+[node name="Menu" type="Sprite2D" parent="."]
+texture = ExtResource("2_g7jxm")
+centered = false
+metadata/_edit_lock_ = true
+
+[node name="Start" type="Area2D" parent="."]
+script = ExtResource("3_gd0jp")
+
+[node name="Sprite2D" type="Sprite2D" parent="Start"]
+visible = false
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Start"]
+visible = false
+sprite_frames = SubResource("SpriteFrames_gd0jp")
+centered = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Start"]
+position = Vector2(199, 402)
+shape = SubResource("RectangleShape2D_w25hu")
+
+[node name="FadeToBlack" type="AnimatedSprite2D" parent="Start"]
+visible = false
+sprite_frames = SubResource("SpriteFrames_0wi06")
+centered = false
+
+[node name="Level Select" type="Node2D" parent="."]
+
+[node name="Button" type="Area2D" parent="Level Select"]
+script = ExtResource("4_4ndjb")
+
+[node name="Sprite2D" type="Sprite2D" parent="Level Select/Button"]
+visible = false
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Level Select/Button"]
+visible = false
+sprite_frames = SubResource("SpriteFrames_4ndjb")
+centered = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Level Select/Button"]
+position = Vector2(363.5, 546.5)
+shape = SubResource("RectangleShape2D_td6mg")
+
+[node name="BG Seperation" type="Sprite2D" parent="Level Select/Button"]
+visible = false
+texture = ExtResource("5_rlonj")
+centered = false
+
+[node name="Level Select Main" type="Sprite2D" parent="Level Select/Button"]
+visible = false
+texture = ExtResource("6_t5jqm")
+centered = false
+
+[node name="Level 1" type="Area2D" parent="Level Select"]
+visible = false
+script = ExtResource("7_8lmdq")
+
+[node name="Sprite2D" type="Sprite2D" parent="Level Select/Level 1"]
+visible = false
+texture = ExtResource("8_m2id3")
+centered = false
+
+[node name="Sprite2D2" type="Sprite2D" parent="Level Select/Level 1"]
+visible = false
+texture = ExtResource("9_k1fdc")
+centered = false
+
+[node name="FadeToBlack" type="AnimatedSprite2D" parent="Level Select/Level 1"]
+visible = false
+sprite_frames = SubResource("SpriteFrames_0wi06")
+centered = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Level Select/Level 1"]
+position = Vector2(733.5, 334)
+shape = SubResource("RectangleShape2D_28d1b")
+
+[node name="Level 2" type="Area2D" parent="Level Select"]
+visible = false
+script = ExtResource("10_su4y3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Level Select/Level 2"]
+position = Vector2(1259.5, 328.5)
+shape = SubResource("RectangleShape2D_bhlom")
+
+[node name="Sprite2D" type="Sprite2D" parent="Level Select/Level 2"]
+visible = false
+texture = ExtResource("11_c8pol")
+centered = false
+
+[node name="Sprite2D2" type="Sprite2D" parent="Level Select/Level 2"]
+visible = false
+texture = ExtResource("12_xisss")
+centered = false
+
+[node name="FadeToBlack" type="AnimatedSprite2D" parent="Level Select/Level 2"]
+visible = false
+sprite_frames = SubResource("SpriteFrames_0wi06")
+centered = false
+
+[node name="Level 3" type="Area2D" parent="Level Select"]
+visible = false
+script = ExtResource("13_5e35a")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Level Select/Level 3"]
+position = Vector2(733.5, 801.5)
+shape = SubResource("RectangleShape2D_x5sqb")
+
+[node name="Sprite2D" type="Sprite2D" parent="Level Select/Level 3"]
+visible = false
+texture = ExtResource("14_snj3a")
+centered = false
+
+[node name="Sprite2D2" type="Sprite2D" parent="Level Select/Level 3"]
+visible = false
+texture = ExtResource("15_c770m")
+centered = false
+
+[node name="FadeToBlack" type="AnimatedSprite2D" parent="Level Select/Level 3"]
+visible = false
+sprite_frames = SubResource("SpriteFrames_0wi06")
+centered = false
+
+[node name="Level 4" type="Area2D" parent="Level Select"]
+visible = false
+script = ExtResource("16_w0s3i")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Level Select/Level 4"]
+position = Vector2(1260.5, 800.5)
+shape = SubResource("RectangleShape2D_ciy7n")
+
+[node name="Sprite2D" type="Sprite2D" parent="Level Select/Level 4"]
+visible = false
+texture = ExtResource("17_3kqnc")
+centered = false
+
+[node name="Sprite2D2" type="Sprite2D" parent="Level Select/Level 4"]
+visible = false
+texture = ExtResource("18_lo2je")
+centered = false
+
+[node name="FadeToBlack" type="AnimatedSprite2D" parent="Level Select/Level 4"]
+visible = false
+sprite_frames = SubResource("SpriteFrames_0wi06")
+centered = false
+
+[node name="Back" type="Area2D" parent="Level Select"]
+visible = false
+script = ExtResource("29_qb2su")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Level Select/Back"]
+position = Vector2(139, 125)
+shape = SubResource("RectangleShape2D_3i641")
+
+[node name="Extras" type="Area2D" parent="."]
+script = ExtResource("5_3ls4m")
+
+[node name="Sprite2D" type="Sprite2D" parent="Extras"]
+visible = false
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Extras"]
+visible = false
+sprite_frames = SubResource("SpriteFrames_3ls4m")
+centered = false
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Extras"]
+position = Vector2(235, 694.5)
+shape = SubResource("RectangleShape2D_guify")
+
+[node name="Credits" type="Area2D" parent="."]
+script = ExtResource("6_5h80m")
+
+[node name="Sprite2D" type="Sprite2D" parent="Credits"]
+visible = false
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Credits"]
+visible = false
+sprite_frames = SubResource("SpriteFrames_5h80m")
+centered = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Credits"]
+position = Vector2(245.5, 841.5)
+shape = SubResource("RectangleShape2D_oil5j")
+
+[node name="Logo" type="AnimatedSprite2D" parent="."]
+visible = false
+sprite_frames = SubResource("SpriteFrames_guify")
+centered = false
+
+[node name="LogoSound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("10_w25hu")
+
+[node name="Weighed" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("11_td6mg")
+parameters/looping = true
+
+[connection signal="mouse_entered" from="Start" to="Start" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="Start" to="Start" method="_on_mouse_exited"]
+[connection signal="levelselect" from="Level Select/Button" to="Start" method="_on_button_levelselect"]
+[connection signal="levelselect" from="Level Select/Button" to="Level Select/Level 1" method="_on_button_levelselect"]
+[connection signal="levelselect" from="Level Select/Button" to="Level Select/Level 2" method="_on_button_levelselect"]
+[connection signal="levelselect" from="Level Select/Button" to="Level Select/Level 3" method="_on_button_levelselect"]
+[connection signal="levelselect" from="Level Select/Button" to="Level Select/Level 4" method="_on_button_levelselect"]
+[connection signal="levelselect" from="Level Select/Button" to="Level Select/Back" method="_on_button_levelselect"]
+[connection signal="levelselect" from="Level Select/Button" to="Extras" method="_on_button_levelselect"]
+[connection signal="levelselect" from="Level Select/Button" to="Credits" method="_on_button_levelselect"]
+[connection signal="mouse_entered" from="Level Select/Button" to="Level Select/Button" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="Level Select/Button" to="Level Select/Button" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="Level Select/Level 1" to="Level Select/Level 1" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="Level Select/Level 1" to="Level Select/Level 1" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="Level Select/Level 2" to="Level Select/Level 2" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="Level Select/Level 2" to="Level Select/Level 2" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="Level Select/Level 3" to="Level Select/Level 3" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="Level Select/Level 3" to="Level Select/Level 3" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="Level Select/Level 4" to="Level Select/Level 4" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="Level Select/Level 4" to="Level Select/Level 4" method="_on_mouse_exited"]
+[connection signal="levelselectoff" from="Level Select/Back" to="Start" method="_on_back_levelselectoff"]
+[connection signal="levelselectoff" from="Level Select/Back" to="Level Select/Button" method="_on_back_levelselectoff"]
+[connection signal="levelselectoff" from="Level Select/Back" to="Level Select/Level 1" method="_on_back_levelselectoff"]
+[connection signal="levelselectoff" from="Level Select/Back" to="Level Select/Level 2" method="_on_back_levelselectoff"]
+[connection signal="levelselectoff" from="Level Select/Back" to="Level Select/Level 3" method="_on_back_levelselectoff"]
+[connection signal="levelselectoff" from="Level Select/Back" to="Level Select/Level 4" method="_on_back_levelselectoff"]
+[connection signal="levelselectoff" from="Level Select/Back" to="Extras" method="_on_back_levelselectoff"]
+[connection signal="levelselectoff" from="Level Select/Back" to="Credits" method="_on_back_levelselectoff"]
+[connection signal="mouse_entered" from="Level Select/Back" to="Level Select/Back" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="Level Select/Back" to="Level Select/Back" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="Extras" to="Extras" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="Extras" to="Extras" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="Credits" to="Credits" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="Credits" to="Credits" method="_on_mouse_exited"]

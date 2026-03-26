@@ -130,14 +130,14 @@ func _on_spells_lyxfire_over() -> void:
 		guard = false
 		emit_signal("lyxguarddown")
 	else:
-		health -= 30
+		health -= 40
 
 func _on_spells_lyxburn_over() -> void:
 	if guard:
 		guard = false
 		emit_signal("lyxguarddown")
 	else:
-		health -= 10
+		health -= 20
 
 func _on_turns_guardofflyx() -> void:
 	guard = false

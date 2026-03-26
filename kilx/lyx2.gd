@@ -117,7 +117,7 @@ func _on_spells_giver_over() -> void:
 	myturn = true
 	emit_signal("youturn")
 	emit_signal("lyxturnover")
-	health -= 10
+	health -= 40
 
 # Damage intake starts here
 signal lyxguarddown

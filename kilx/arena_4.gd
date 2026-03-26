@@ -29,11 +29,18 @@ func _on_timer_timeout() -> void:
 
 func _on_timer_2_timeout() -> void:
 	$"The Claw o0o".show()
-	$"The Claw o0o".play()
+	$"The Claw o0o".play("default")
+	
+	await $"The Claw o0o".animation_finished
+	$"The Claw o0o".play("part 2")
+	$VwoopBrmm.play()
+	
 	
 	await $"The Claw o0o".animation_finished
 	$Blackscreen.show()
-	
+	$Timer4.start()
+
+func _on_timer_4_timeout() -> void:
 	$SpecialMoveUnlocked.show()
 	$SpecialMoveUnlocked.play()
 	
@@ -52,3 +59,7 @@ func _on_timer_3_timeout() -> void:
 	
 	await $Blackscreen/Levri/LevriFlash.animation_finished
 	$Blackscreen/Lyx/LyxFlash.play("fadeout")
+	
+	await $Blackscreen/Lyx/LyxFlash.animation_finished
+	if is_inside_tree():
+		get_tree().change_scene_to_file("res://arena_5.tscn")

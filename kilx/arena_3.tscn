@@ -1,4 +1,4 @@
-[gd_scene load_steps=337 format=3 uid="uid://b0b0ww7wj7b4w"]
+[gd_scene load_steps=343 format=3 uid="uid://b0b0ww7wj7b4w"]
 
 [ext_resource type="Script" uid="uid://daq8hohabaapg" path="res://arena_3.gd" id="1_07wxd"]
 [ext_resource type="Texture2D" uid="uid://cewblhig652um" path="res://Assets/Arena 3/Ballroom_20260310233739.jpg" id="1_o0nvp"]
@@ -64,9 +64,11 @@
 [ext_resource type="Texture2D" uid="uid://crundo3duynxj" path="res://Assets/Levri/Guard_20260305201057.png" id="61_0gj7l"]
 [ext_resource type="Texture2D" uid="uid://d4gta3r8n04ht" path="res://Assets/Levri/Guard_20260305201045.png" id="62_8bn64"]
 [ext_resource type="Texture2D" uid="uid://7y643704syx4" path="res://Assets/Levri/Guard_20260305201048.png" id="63_5x01p"]
+[ext_resource type="AudioStream" uid="uid://bk3di13vqsav4" path="res://Assets/Levri/Levri Sword SFX.MP3" id="65_36o66"]
 [ext_resource type="Texture2D" uid="uid://df33b2q8sghjx" path="res://Assets/Lyx/Health Bar_20260303155342.png" id="65_nw631"]
 [ext_resource type="Script" uid="uid://cxax4ekeunn82" path="res://lyx3.gd" id="65_uslra"]
 [ext_resource type="Texture2D" uid="uid://bgqfhpoh3lles" path="res://Assets/Lyx/Health Bar_20260303155338.png" id="66_dqdm7"]
+[ext_resource type="AudioStream" uid="uid://bow8aeamrmc8p" path="res://Assets/Lyx/Shield Sound SFX.MP3" id="66_xnisr"]
 [ext_resource type="Texture2D" uid="uid://bmoqnjasvr6p8" path="res://Assets/Lyx/Health Bar_20260303155306.png" id="67_oiuiy"]
 [ext_resource type="Texture2D" uid="uid://b5xxc12if27x2" path="res://Assets/Lyx/Health Bar_20260303155335.png" id="68_2od7u"]
 [ext_resource type="Texture2D" uid="uid://dxbnhvrd0r6f" path="res://Assets/Lyx/Health Bar_20260303155331.png" id="69_4l7bf"]
@@ -130,6 +132,7 @@
 [ext_resource type="Texture2D" uid="uid://coxu6cwalao3m" path="res://Assets/VenomKing/Health Bar_20260310210511.png" id="124_6x816"]
 [ext_resource type="Texture2D" uid="uid://bjmr6ffap6a1y" path="res://Assets/Lyx/Lyx Death_20260314133812.png" id="124_rht8n"]
 [ext_resource type="Texture2D" uid="uid://c1n7wi0xlp8bk" path="res://Assets/Lyx/Lyx_s Turn_20260307120911.png" id="124_sl2nv"]
+[ext_resource type="AudioStream" uid="uid://ccphadfjm7tab" path="res://Assets/Lyx/Heal Sound.MP3" id="124_xnisr"]
 [ext_resource type="Texture2D" uid="uid://brbpe6l46421n" path="res://Assets/Lyx/Lyx Death_20260314133756.png" id="125_c0tyt"]
 [ext_resource type="Texture2D" uid="uid://cd22mqvx2268r" path="res://Assets/Lyx/Lyx_s Turn_20260307120914.png" id="125_cg4lc"]
 [ext_resource type="Texture2D" uid="uid://l0r0tks5bpxf" path="res://Assets/VenomKing/Health Bar_20260310210554.png" id="125_yvpuo"]
@@ -266,6 +269,8 @@
 [ext_resource type="Texture2D" uid="uid://v06e5nfye1r4" path="res://Assets/Goober/Goober Death_20260314145404.png" id="219_36o66"]
 [ext_resource type="Texture2D" uid="uid://ct6eyh1aua0h1" path="res://Assets/Goober/Goober Death_20260314145407.png" id="220_xnisr"]
 [ext_resource type="Script" uid="uid://dt0xhxw5v18om" path="res://blackscreen3.gd" id="222_rb681"]
+[ext_resource type="Script" uid="uid://bavxxsj80lc01" path="res://blackscreen_levri_3.gd" id="261_nlek0"]
+[ext_resource type="AudioStream" uid="uid://7dlka0qg724e" path="res://Assets/Arena 3/Poison.mp3" id="268_ybbhn"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_5ohdj"]
 animations = [{
@@ -1997,6 +2002,41 @@ animations = [{
 "speed": 12.0
 }]
 
+[sub_resource type="SpriteFrames" id="SpriteFrames_ybbhn"]
+animations = [{
+"frames": [{
+"duration": 3.0,
+"texture": ExtResource("137_p7fv1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("139_5r1tv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("140_gj4tj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("141_ynni4")
+}, {
+"duration": 3.0,
+"texture": ExtResource("142_nheln")
+}, {
+"duration": 1.0,
+"texture": ExtResource("141_ynni4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("140_gj4tj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("139_5r1tv")
+}, {
+"duration": 12.0,
+"texture": ExtResource("137_p7fv1")
+}],
+"loop": false,
+"name": &"default",
+"speed": 12.0
+}]
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_ukcua"]
 animations = [{
 "frames": [{
@@ -2286,6 +2326,28 @@ scale = Vector2(0.5, 0.5)
 sprite_frames = SubResource("SpriteFrames_q1kop")
 centered = false
 
+[node name="LevriSwordSfx" type="AudioStreamPlayer" parent="Levri/Spells"]
+stream = ExtResource("65_36o66")
+volume_db = -10.0
+
+[node name="LevriSwordSfx2" type="AudioStreamPlayer" parent="Levri/Spells"]
+stream = ExtResource("65_36o66")
+volume_db = -10.0
+pitch_scale = 0.95
+
+[node name="LevriSwordSfx3" type="AudioStreamPlayer" parent="Levri/Spells"]
+stream = ExtResource("65_36o66")
+volume_db = -10.0
+pitch_scale = 1.1
+
+[node name="ShieldSoundSfx" type="AudioStreamPlayer" parent="Levri/Spells"]
+stream = ExtResource("66_xnisr")
+volume_db = -5.0
+
+[node name="Strike Timer" type="Timer" parent="Levri/Spells"]
+wait_time = 0.2
+one_shot = true
+
 [node name="Lyx" type="Area2D" parent="."]
 z_index = 1
 script = ExtResource("65_uslra")
@@ -2449,6 +2511,20 @@ position = Vector2(52, -61)
 scale = Vector2(0.6, 0.6)
 sprite_frames = SubResource("SpriteFrames_poxkh")
 centered = false
+
+[node name="HealSound" type="AudioStreamPlayer" parent="Lyx/Spells"]
+stream = ExtResource("124_xnisr")
+volume_db = -10.0
+
+[node name="HealSound2" type="AudioStreamPlayer" parent="Lyx/Spells"]
+stream = ExtResource("124_xnisr")
+volume_db = -10.0
+pitch_scale = 0.8
+
+[node name="ShieldSoundSfx" type="AudioStreamPlayer" parent="Lyx/Spells"]
+stream = ExtResource("66_xnisr")
+volume_db = -5.0
+pitch_scale = 1.1
 
 [node name="LyxDead" type="AnimatedSprite2D" parent="."]
 visible = false
@@ -2932,11 +3008,35 @@ scale = Vector2(1.81818, 1.81818)
 sprite_frames = SubResource("SpriteFrames_6xgw2")
 centered = false
 
+[node name="BlackscreenLevri3" type="Sprite2D" parent="."]
+visible = false
+z_index = 10
+texture = ExtResource("137_p7fv1")
+centered = false
+script = ExtResource("261_nlek0")
+
+[node name="FlameClawDead" type="Sprite2D" parent="BlackscreenLevri3"]
+clip_children = 1
+z_index = 2
+position = Vector2(683, 554)
+scale = Vector2(0.53, 0.53)
+texture = ExtResource("36_syopw")
+
+[node name="FlameClawDeathFlash" type="AnimatedSprite2D" parent="BlackscreenLevri3/FlameClawDead"]
+position = Vector2(-2758.18, -1229.09)
+scale = Vector2(1.81818, 1.81818)
+sprite_frames = SubResource("SpriteFrames_ybbhn")
+centered = false
+
 [node name="Versus" type="AnimatedSprite2D" parent="."]
 visible = false
 z_index = 10
 sprite_frames = SubResource("SpriteFrames_ukcua")
 centered = false
+
+[node name="Poison" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("268_ybbhn")
+parameters/looping = true
 
 [connection signal="start" from="." to="Turns" method="_on_arena_3_start"]
 [connection signal="guarddown" from="Levri" to="Levri/Spells" method="_on_levri_guarddown"]
@@ -2947,6 +3047,7 @@ centered = false
 [connection signal="infernosdesperationtrait" from="Levri" to="VenomKing" method="_on_levri_infernosdesperationtrait"]
 [connection signal="infernosdesperationtrait" from="Levri" to="Goopy" method="_on_levri_infernosdesperationtrait"]
 [connection signal="infernosdesperationtrait" from="Levri" to="Goober" method="_on_levri_infernosdesperationtrait"]
+[connection signal="levrideath" from="Levri" to="BlackscreenLevri3" method="_on_levri_levrideath"]
 [connection signal="levriturnover" from="Levri" to="Turns" method="_on_levri_levriturnover"]
 [connection signal="waityourturn" from="Levri" to="Lyx" method="_on_levri_waityourturn"]
 [connection signal="waityourturn" from="Levri" to="VenomKing" method="_on_levri_waityourturn"]
@@ -3011,6 +3112,7 @@ centered = false
 [connection signal="strikevenomking_over" from="Levri/Spells" to="Levri" method="_on_spells_strikevenomking_over"]
 [connection signal="strikevenomking_over" from="Levri/Spells" to="VenomKing" method="_on_spells_strikevenomking_over"]
 [connection signal="venomkingburnstatusover" from="Levri/Spells" to="VenomKing" method="_on_spells_venomkingburnstatusover"]
+[connection signal="timeout" from="Levri/Spells/Strike Timer" to="Levri/Spells" method="_on_strike_timer_timeout"]
 [connection signal="lyxguarddown" from="Lyx" to="Lyx/Spells" method="_on_lyx_lyxguarddown"]
 [connection signal="lyxisdead" from="Lyx" to="." method="_on_lyx_lyxisdead"]
 [connection signal="lyxisdead" from="Lyx" to="VenomKing" method="_on_lyx_lyxisdead"]

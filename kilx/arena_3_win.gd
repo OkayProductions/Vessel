@@ -5,3 +5,7 @@ func _ready():
 	await $"Victory 3".animation_finished
 	$Fadetoblack.show()
 	$Fadetoblack.play()
+	
+	await $Fadetoblack.animation_finished
+	if is_inside_tree():
+		get_tree().change_scene_to_file("res://arena_3.tscn")

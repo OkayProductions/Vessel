@@ -33,6 +33,8 @@ func _process(_delta):
 		await $LevriAttack.animation_finished
 		$"Strike (VenomKing)".show()
 		$"Strike (VenomKing)".play("default")
+		$LevriSwordSfx.play()
+		$"Strike Timer".start()
 		
 		await $"Strike (VenomKing)".animation_finished
 		$LevriAttack.stop()
@@ -48,6 +50,8 @@ func _process(_delta):
 		await $LevriAttack.animation_finished
 		$"Strike (Goopy)".show()
 		$"Strike (Goopy)".play("default")
+		$LevriSwordSfx.play()
+		$"Strike Timer".start()
 		
 		await $"Strike (Goopy)".animation_finished
 		$LevriAttack.stop()
@@ -63,6 +67,8 @@ func _process(_delta):
 		await $LevriAttack.animation_finished
 		$"Strike (Goober)".show()
 		$"Strike (Goober)".play("default")
+		$LevriSwordSfx.play()
+		$"Strike Timer".start()
 		
 		await $"Strike (Goober)".animation_finished
 		$LevriAttack.stop()
@@ -78,6 +84,7 @@ func _process(_delta):
 		await $LevriAttack.animation_finished
 		$"Rip (VenomKing)".show()
 		$"Rip (VenomKing)".play("default")
+		$LevriSwordSfx3.play()
 		
 		await $"Rip (VenomKing)".animation_finished
 		$LevriAttack.stop()
@@ -93,6 +100,7 @@ func _process(_delta):
 		await $LevriAttack.animation_finished
 		$"Rip (Goopy)".show()
 		$"Rip (Goopy)".play("default")
+		$LevriSwordSfx3.play()
 		
 		await $"Rip (Goopy)".animation_finished
 		$LevriAttack.stop()
@@ -108,6 +116,7 @@ func _process(_delta):
 		await $LevriAttack.animation_finished
 		$"Rip (Goober)".show()
 		$"Rip (Goober)".play("default")
+		$LevriSwordSfx3.play()
 		
 		await $"Rip (Goober)".animation_finished
 		$LevriAttack.stop()
@@ -197,6 +206,7 @@ func _on_guard_guard() -> void:
 	await $LevriAttack.animation_finished
 	$Guard.show()
 	$Guard.play("default")
+	$ShieldSoundSfx.play()
 	
 	await $Guard.animation_finished
 	$LevriAttack.stop()
@@ -211,6 +221,7 @@ signal gooberburnstatusover
 func _on_turns_venomkingburnstatus() -> void:
 	$"Rip (VenomKing)".show()
 	$"Rip (VenomKing)".play("default")
+	$LevriSwordSfx3.play()
 	await $"Rip (VenomKing)".animation_finished
 	$"Rip (VenomKing)".hide()
 	emit_signal("venomkingburnstatusover")
@@ -218,6 +229,7 @@ func _on_turns_venomkingburnstatus() -> void:
 func _on_turns_goopyburnstatus() -> void:
 	$"Rip (Goopy)".show()
 	$"Rip (Goopy)".play("default")
+	$LevriSwordSfx3.play()
 	await $"Rip (Goopy)".animation_finished
 	$"Rip (Goopy)".hide()
 	emit_signal("goopyburnstatusover")
@@ -225,6 +237,7 @@ func _on_turns_goopyburnstatus() -> void:
 func _on_turns_gooberburnstatus() -> void:
 	$"Rip (Goober)".show()
 	$"Rip (Goober)".play("default")
+	$LevriSwordSfx3.play()
 	await $"Rip (Goober)".animation_finished
 	$"Rip (Goober)".hide()
 	emit_signal("gooberburnstatusover")
@@ -256,3 +269,6 @@ func _on_goober_ripgooberchosen() -> void:
 	ripgoober = true
 func _on_goober_rushgooberchosen() -> void:
 	rushgoober = true
+
+func _on_strike_timer_timeout() -> void:
+	$LevriSwordSfx2.play()

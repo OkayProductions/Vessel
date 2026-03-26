@@ -1,0 +1,114 @@
+[gd_scene load_steps=16 format=3 uid="uid://dftbq2if3a68m"]
+
+[ext_resource type="Script" uid="uid://cc3l1k5bgwvar" path="res://arena_3_loss.gd" id="1_466cx"]
+[ext_resource type="Texture2D" uid="uid://b5j46xkghhfud" path="res://Assets/Arena 3/Death Screen 3.jpg" id="2_466cx"]
+[ext_resource type="Texture2D" uid="uid://dfofm3w8dw1wa" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122408.png" id="3_ouu8d"]
+[ext_resource type="Texture2D" uid="uid://dcoxl6gy5jhp8" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122413.png" id="4_pkmqn"]
+[ext_resource type="Texture2D" uid="uid://cyqjsnyeo62it" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122417.png" id="5_cniww"]
+[ext_resource type="Texture2D" uid="uid://bhqe80bkomq82" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122436.png" id="6_la56e"]
+[ext_resource type="Texture2D" uid="uid://duu6s013fqwrc" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122439.png" id="7_ymqv3"]
+[ext_resource type="Texture2D" uid="uid://dxfqpf11t4b8g" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122442.png" id="8_48scf"]
+[ext_resource type="Texture2D" uid="uid://cd4hbtoyy714n" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122446.png" id="9_lcroa"]
+[ext_resource type="Texture2D" uid="uid://bimwewd5jmxq7" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122451.png" id="10_4xnsu"]
+[ext_resource type="Texture2D" uid="uid://dagvkj3e7hlmw" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122455.png" id="11_b6k7a"]
+[ext_resource type="Texture2D" uid="uid://1ssiiklc2kky" path="res://Assets/Colours/Untitled790_20260307120229.png" id="12_3r20w"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_c1ao7"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_466cx")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0ddrk"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_ouu8d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_pkmqn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_cniww")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_la56e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ymqv3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_48scf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_lcroa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_4xnsu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_b6k7a")
+}],
+"loop": false,
+"name": &"default",
+"speed": 20.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_6w5ra"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_b6k7a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_4xnsu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_lcroa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_48scf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ymqv3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_la56e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_cniww")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_pkmqn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_ouu8d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_3r20w")
+}],
+"loop": false,
+"name": &"default",
+"speed": 20.0
+}]
+
+[node name="Arena 3 LOSS" type="Node2D"]
+script = ExtResource("1_466cx")
+
+[node name="Victory 1" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_c1ao7")
+centered = false
+
+[node name="Fadefromblack" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_0ddrk")
+centered = false
+
+[node name="Fadetoblack" type="AnimatedSprite2D" parent="."]
+visible = false
+sprite_frames = SubResource("SpriteFrames_6w5ra")
+centered = false

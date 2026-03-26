@@ -1,4 +1,4 @@
-[gd_scene load_steps=69 format=3 uid="uid://c83xayx7hxmrx"]
+[gd_scene load_steps=70 format=3 uid="uid://c83xayx7hxmrx"]
 
 [ext_resource type="Script" uid="uid://ccsq1hvrc6po5" path="res://arena_4.gd" id="1_qudu1"]
 [ext_resource type="Texture2D" uid="uid://dx802g8l4phmj" path="res://Assets/Arena 4/Ice Cliffs_20260314213021.jpg" id="2_2leku"]
@@ -40,6 +40,7 @@
 [ext_resource type="Texture2D" uid="uid://crbhfsn1ox6gh" path="res://Assets/REDACTED/Hand Animation_20260315092350.png" id="28_771x2"]
 [ext_resource type="Texture2D" uid="uid://ru6bshpysfud" path="res://Assets/REDACTED/Hand Animation_20260315092352.png" id="29_lwn55"]
 [ext_resource type="Texture2D" uid="uid://cyorpl1cuvqoc" path="res://Assets/REDACTED/Hand Animation_20260315092355.png" id="30_glkwk"]
+[ext_resource type="AudioStream" uid="uid://61dcohiadj0b" path="res://Assets/Arena 4/Vwoop BRMM.mp3" id="35_ke7k4"]
 [ext_resource type="Texture2D" uid="uid://1ssiiklc2kky" path="res://Assets/Colours/Untitled790_20260307120229.png" id="41_1rysk"]
 [ext_resource type="Texture2D" uid="uid://byps4yxxqlfif" path="res://Assets/Arena 4/Lyx's Sacrifice_20260317221707.png" id="42_sximj"]
 [ext_resource type="Texture2D" uid="uid://pcu66ugcxjbg" path="res://Assets/Colours/Untitled790_20260307120235.png" id="43_771x2"]
@@ -219,6 +220,20 @@ animations = [{
 }, {
 "duration": 2.0,
 "texture": ExtResource("27_sximj")
+}],
+"loop": false,
+"name": &"default",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("28_771x2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_lwn55")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_glkwk")
 }, {
 "duration": 1.0,
 "texture": ExtResource("28_771x2")
@@ -230,70 +245,8 @@ animations = [{
 "texture": ExtResource("30_glkwk")
 }],
 "loop": false,
-"name": &"default",
+"name": &"part 2",
 "speed": 12.0
-}]
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_dwjyl"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("2_filvw")
-}, {
-"duration": 1.0,
-"texture": ExtResource("3_6vhay")
-}, {
-"duration": 1.0,
-"texture": ExtResource("4_hltkv")
-}, {
-"duration": 1.0,
-"texture": ExtResource("5_hutkr")
-}, {
-"duration": 1.0,
-"texture": ExtResource("6_2nat8")
-}, {
-"duration": 1.0,
-"texture": ExtResource("7_ldh7a")
-}, {
-"duration": 1.0,
-"texture": ExtResource("5_hutkr")
-}, {
-"duration": 1.0,
-"texture": ExtResource("6_2nat8")
-}, {
-"duration": 1.0,
-"texture": ExtResource("7_ldh7a")
-}, {
-"duration": 1.0,
-"texture": ExtResource("5_hutkr")
-}, {
-"duration": 1.0,
-"texture": ExtResource("6_2nat8")
-}, {
-"duration": 1.0,
-"texture": ExtResource("7_ldh7a")
-}, {
-"duration": 1.0,
-"texture": ExtResource("5_hutkr")
-}, {
-"duration": 1.0,
-"texture": ExtResource("6_2nat8")
-}, {
-"duration": 1.0,
-"texture": ExtResource("7_ldh7a")
-}, {
-"duration": 1.0,
-"texture": ExtResource("5_hutkr")
-}, {
-"duration": 1.0,
-"texture": ExtResource("6_2nat8")
-}, {
-"duration": 1.0,
-"texture": ExtResource("7_ldh7a")
-}],
-"loop": false,
-"name": &"default",
-"speed": 10.0
 }]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_uwgel"]
@@ -495,6 +448,68 @@ animations = [{
 "speed": 12.0
 }]
 
+[sub_resource type="SpriteFrames" id="SpriteFrames_dwjyl"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_filvw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_6vhay")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_hltkv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_hutkr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_2nat8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ldh7a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_hutkr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_2nat8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ldh7a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_hutkr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_2nat8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ldh7a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_hutkr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_2nat8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ldh7a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_hutkr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_2nat8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ldh7a")
+}],
+"loop": false,
+"name": &"default",
+"speed": 10.0
+}]
+
 [node name="Arena 4" type="Node2D"]
 script = ExtResource("1_qudu1")
 
@@ -549,14 +564,9 @@ scale = Vector2(0.9, 0.9)
 sprite_frames = SubResource("SpriteFrames_f8ih2")
 centered = false
 
-[node name="Timer3" type="Timer" parent="."]
-one_shot = true
-
-[node name="Versus" type="AnimatedSprite2D" parent="."]
-visible = false
-z_index = 10
-sprite_frames = SubResource("SpriteFrames_dwjyl")
-centered = false
+[node name="VwoopBrmm" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("35_ke7k4")
+volume_db = -3.0
 
 [node name="Blackscreen" type="Sprite2D" parent="."]
 visible = false
@@ -586,6 +596,12 @@ scale = Vector2(2.124, 2.27143)
 sprite_frames = SubResource("SpriteFrames_soy0t")
 centered = false
 
+[node name="Timer4" type="Timer" parent="."]
+one_shot = true
+
+[node name="Timer3" type="Timer" parent="."]
+one_shot = true
+
 [node name="SpecialMoveUnlocked" type="AnimatedSprite2D" parent="."]
 visible = false
 z_index = 13
@@ -594,6 +610,13 @@ scale = Vector2(0.7, 0.7)
 sprite_frames = SubResource("SpriteFrames_yf1mo")
 centered = false
 
+[node name="Versus" type="AnimatedSprite2D" parent="."]
+visible = false
+z_index = 10
+sprite_frames = SubResource("SpriteFrames_dwjyl")
+centered = false
+
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
 [connection signal="timeout" from="Timer2" to="." method="_on_timer_2_timeout"]
+[connection signal="timeout" from="Timer4" to="." method="_on_timer_4_timeout"]
 [connection signal="timeout" from="Timer3" to="." method="_on_timer_3_timeout"]

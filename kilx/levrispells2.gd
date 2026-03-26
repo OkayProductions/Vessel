@@ -21,6 +21,8 @@ func _process(_delta):
 		await $LevriAttack.animation_finished
 		$StrikeZap.show()
 		$StrikeZap.play("default")
+		$LevriSwordSfx.play()
+		$"Strike Timer".start()
 		
 		await $StrikeZap.animation_finished
 		$LevriAttack.stop()
@@ -35,6 +37,8 @@ func _process(_delta):
 		await $LevriAttack.animation_finished
 		$StrikeVortex.show()
 		$StrikeVortex.play("default")
+		$LevriSwordSfx.play()
+		$"Strike Timer".start()
 		
 		await $StrikeVortex.animation_finished
 		$LevriAttack.stop()
@@ -50,6 +54,7 @@ func _process(_delta):
 		await $LevriAttack.animation_finished
 		$RipZap.show()
 		$RipZap.play("default")
+		$LevriSwordSfx3.play()
 		
 		await $RipZap.animation_finished
 		$LevriAttack.stop()
@@ -64,6 +69,7 @@ func _process(_delta):
 		await $LevriAttack.animation_finished
 		$RipVortex.show()
 		$RipVortex.play("default")
+		$LevriSwordSfx3.play()
 		
 		await $RipVortex.animation_finished
 		$LevriAttack.stop()
@@ -152,6 +158,7 @@ func _on_guard_guard() -> void:
 	await $LevriAttack.animation_finished
 	$Guard.show()
 	$Guard.play("default")
+	$ShieldSoundSfx.play()
 	
 	await $Guard.animation_finished
 	$LevriAttack.stop()
@@ -173,6 +180,7 @@ signal burnstatusovervortex
 func _on_turns_zapburnstatus() -> void:
 	$RipZap.show()
 	$RipZap.play("default")
+	$LevriSwordSfx3.play()
 	await $RipZap.animation_finished
 	$RipZap.hide()
 	emit_signal("burnstatusoverzap")
@@ -180,6 +188,10 @@ func _on_turns_zapburnstatus() -> void:
 func _on_turns_vortexburnstatus() -> void:
 	$RipVortex.show()
 	$RipVortex.play("default")
+	$LevriSwordSfx3.play()
 	await $RipVortex.animation_finished
 	$RipVortex.hide()
 	emit_signal("burnstatusovervortex")
+
+func _on_strike_timer_timeout() -> void:
+	$LevriSwordSfx2.play()

@@ -25,6 +25,8 @@ func _on_strike_strike() -> void:
 	await $LevriAttack.animation_finished
 	$Strike.show()
 	$Strike.play("default")
+	$LevriSwordSfx.play()
+	$"Strike Timer".start()
 	
 	await $Strike.animation_finished
 	$LevriAttack.stop()
@@ -32,12 +34,16 @@ func _on_strike_strike() -> void:
 	$Strike.hide()
 	emit_signal("strike_over")
 
+func _on_strike_timer_timeout() -> void:
+	$LevriSwordSfx2.play()
+
 func _on_rip_rip() -> void:
 	$LevriAttack.show()
 	$LevriAttack.play()
 	await $LevriAttack.animation_finished
 	$Rip.show()
 	$Rip.play("default")
+	$LevriSwordSfx3.play()
 	
 	await $Rip.animation_finished
 	$LevriAttack.stop()
@@ -65,6 +71,7 @@ func _on_guard_guard() -> void:
 	await $LevriAttack.animation_finished
 	$Guard.show()
 	$Guard.play("default")
+	$ShieldSoundSfx.play()
 	
 	await $Guard.animation_finished
 	$LevriAttack.stop()
@@ -77,6 +84,7 @@ signal burnstatusover
 func _on_turns_burnstatus() -> void:
 	$Rip.show()
 	$Rip.play("default")
+	$LevriSwordSfx3.play()
 	await $Rip.animation_finished
 	$Rip.hide()
 	emit_signal("burnstatusover")

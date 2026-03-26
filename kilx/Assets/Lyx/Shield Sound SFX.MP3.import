@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bow8aeamrmc8p"
+path="res://.godot/imported/Shield Sound SFX.MP3-c6bcd4a8d74e75c1a337b7f28fd4a3b4.mp3str"
+
+[deps]
+
+source_file="res://Assets/Lyx/Shield Sound SFX.MP3"
+dest_files=["res://.godot/imported/Shield Sound SFX.MP3-c6bcd4a8d74e75c1a337b7f28fd4a3b4.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -61,7 +61,10 @@ func _process(_delta):
 		emit_signal("infernosdesperationtrait")
 	if health <= 9:
 		$LevriHealthBar.play("0")
-		pass
+		emit_signal("levrideath")
+		queue_free()
+
+signal levrideath
 
 func _on_lyx_waityourturn() -> void:
 	myturn = false
@@ -209,10 +212,10 @@ func _on_spells_heavyguard_over() -> void:
 func _on_spells_aid_over() -> void:
 	if health >100:
 		pass
-	elif health >70:
+	elif health >90:
 		health = 100
 	else:
-		health += 30
+		health += 10
 
 func _on_spells_giver_over() -> void:
 	if health >100:

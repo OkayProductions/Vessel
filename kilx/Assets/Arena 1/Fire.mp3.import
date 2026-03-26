@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://damc7xm8fol04"
+path="res://.godot/imported/Fire.mp3-3894314a7a0e6c892d12645ad3e4e0fb.mp3str"
+
+[deps]
+
+source_file="res://Assets/Arena 1/Fire.mp3"
+dest_files=["res://.godot/imported/Fire.mp3-3894314a7a0e6c892d12645ad3e4e0fb.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

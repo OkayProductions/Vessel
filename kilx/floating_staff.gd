@@ -1,0 +1,33 @@
+extends Area2D
+
+signal lyxdone
+
+func _ready():
+	$AnimatedSprite2D.play()
+
+func _on_body_entered(_body: Node2D) -> void:
+	emit_signal("lyxdone")
+	$"Staff Pick Up".show()
+	$"Staff Pick Up".play("default")
+	await $"Staff Pick Up".animation_finished
+	$Timer.start()
+
+func _on_timer_timeout() -> void:
+	$Label.show()
+	clickone = true
+
+var clickone := false
+var clicktwo := false
+
+func _process(_delta):
+	if clickone:
+		if Input.is_action_pressed("Interact"):
+			clickone = false
+			$"Staff Pick Up".play("new_animation")
+			await $"Staff Pick Up".animation_finished
+			clicktwo = true
+	if clicktwo:
+		if Input.is_action_pressed("Interact"):
+			clicktwo = false
+			$Label.hide()
+			$"Staff Pick Up".play("new_animation_1")

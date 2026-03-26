@@ -61,7 +61,10 @@ func _process(_delta):
 		emit_signal("infernosdesperationtrait")
 	if health <= 9:
 		$LevriHealthBar.play("0")
-		pass
+		emit_signal("levrideath")
+		queue_free()
+
+signal levrideath
 
 func _on_lyx_waityourturn() -> void:
 	myturn = false
