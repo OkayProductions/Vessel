@@ -1,7 +1,7 @@
-[gd_scene load_steps=16 format=3 uid="uid://b5yuxjrl1phi3"]
+[gd_scene load_steps=17 format=3 uid="uid://b5yuxjrl1phi3"]
 
 [ext_resource type="Script" uid="uid://crmf558scqnvy" path="res://arena_2_loss.gd" id="1_nkhex"]
-[ext_resource type="Texture2D" uid="uid://b5j46xkghhfud" path="res://Assets/Arena 3/Death Screen 3.jpg" id="2_nkhex"]
+[ext_resource type="Texture2D" uid="uid://c44ps4qqbcfua" path="res://Assets/Arena 2/Death Screen 2_20260321201140.jpg" id="2_nkhex"]
 [ext_resource type="Texture2D" uid="uid://dfofm3w8dw1wa" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122408.png" id="3_tbeur"]
 [ext_resource type="Texture2D" uid="uid://dcoxl6gy5jhp8" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122413.png" id="4_mgipo"]
 [ext_resource type="Texture2D" uid="uid://cyqjsnyeo62it" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122417.png" id="5_04wjs"]
@@ -12,8 +12,9 @@
 [ext_resource type="Texture2D" uid="uid://bimwewd5jmxq7" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122451.png" id="10_rgwwj"]
 [ext_resource type="Texture2D" uid="uid://dagvkj3e7hlmw" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122455.png" id="11_bgtds"]
 [ext_resource type="Texture2D" uid="uid://1ssiiklc2kky" path="res://Assets/Colours/Untitled790_20260307120229.png" id="12_cljwg"]
+[ext_resource type="AudioStream" uid="uid://b8uexb5yph6i0" path="res://Assets/Misc/Lose.mp3" id="13_nkhex"]
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_c1ao7"]
+[sub_resource type="SpriteFrames" id="SpriteFrames_ki5qa"]
 animations = [{
 "frames": [{
 "duration": 1.0,
@@ -101,7 +102,7 @@ animations = [{
 script = ExtResource("1_nkhex")
 
 [node name="Victory 1" type="AnimatedSprite2D" parent="."]
-sprite_frames = SubResource("SpriteFrames_c1ao7")
+sprite_frames = SubResource("SpriteFrames_ki5qa")
 centered = false
 
 [node name="Fadefromblack" type="AnimatedSprite2D" parent="."]
@@ -112,3 +113,8 @@ centered = false
 visible = false
 sprite_frames = SubResource("SpriteFrames_6w5ra")
 centered = false
+
+[node name="Lose" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("13_nkhex")
+volume_db = -10.0
+autoplay = true

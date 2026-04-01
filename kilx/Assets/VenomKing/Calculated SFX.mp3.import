@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://d3oms4b6spgsu"
+path="res://.godot/imported/Calculated SFX.mp3-688f5af8425b1d7e6e5bbe485270ac9e.mp3str"
+
+[deps]
+
+source_file="res://Assets/VenomKing/Calculated SFX.mp3"
+dest_files=["res://.godot/imported/Calculated SFX.mp3-688f5af8425b1d7e6e5bbe485270ac9e.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

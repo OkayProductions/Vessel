@@ -7,6 +7,9 @@ func _ready():
 	$Versus.play()
 	await $Versus.animation_finished
 	$Versus.hide()
+	$AnimatedSprite2D.play()
+	await $AnimatedSprite2D.animation_finished
+	$AnimatedSprite2D.hide()
 	emit_signal("start")
 
 func _on_lyx_lyxdead() -> void:

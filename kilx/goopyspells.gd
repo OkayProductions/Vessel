@@ -14,6 +14,7 @@ func _on_goopy_handlyx() -> void:
 	await $GoopyAttack.animation_finished
 	$"Hand (Lyx)".show()
 	$"Hand (Lyx)".play("default")
+	$HandSfx.play()
 	
 	await $"Hand (Lyx)".animation_finished
 	$GoopyAttack.stop()
@@ -29,6 +30,7 @@ func _on_goopy_handlevri() -> void:
 	await $GoopyAttack.animation_finished
 	$"Hand (Levri)".show()
 	$"Hand (Levri)".play("default")
+	$HandSfx.play()
 	
 	await $"Hand (Levri)".animation_finished
 	$GoopyAttack.stop()
@@ -44,6 +46,7 @@ func _on_goopy_coingoopy() -> void:
 	await $GoopyAttack.animation_finished
 	$"Coin (Goopy)".show()
 	$"Coin (Goopy)".play("default")
+	$CoinSfx.play()
 	
 	await $"Coin (Goopy)".animation_finished
 	$GoopyAttack.stop()

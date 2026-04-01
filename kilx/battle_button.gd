@@ -38,4 +38,4 @@ func _on_warning_timer_timeout() -> void:
 	
 	await $BlackFade.animation_finished
 	if is_inside_tree():
-		get_tree().change_scene_to_file("res://arena_1.tscn")
+		get_tree().change_scene_to_file("res://tutorial.tscn")

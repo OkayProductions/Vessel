@@ -133,6 +133,7 @@ func _process(_delta):
 		await $LevriAttack.animation_finished
 		$"Rush (VenomKing)".show()
 		$"Rush (VenomKing)".play("default")
+		$RushSfx.play()
 		
 		await $"Rush (VenomKing)".animation_finished
 		$LevriAttack.stop()
@@ -148,6 +149,7 @@ func _process(_delta):
 		await $LevriAttack.animation_finished
 		$"Rush (Goopy)".show()
 		$"Rush (Goopy)".play("default")
+		$RushSfx.play()
 		
 		await $"Rush (Goopy)".animation_finished
 		$LevriAttack.stop()
@@ -163,6 +165,7 @@ func _process(_delta):
 		await $LevriAttack.animation_finished
 		$"Rush (Goober)".show()
 		$"Rush (Goober)".play("default")
+		$RushSfx.play()
 		
 		await $"Rush (Goober)".animation_finished
 		$LevriAttack.stop()
@@ -193,6 +196,7 @@ func _on_royal_order_royalorder() -> void:
 	await $LevriAttack.animation_finished
 	$"Royal Order".show()
 	$"Royal Order".play("default")
+	$RoyalOrderSfx.play()
 	
 	await $"Royal Order".animation_finished
 	$LevriAttack.stop()

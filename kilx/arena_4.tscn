@@ -442,6 +442,15 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": ExtResource("59_5t68w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_vc1tv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_bjcx0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_5t68w")
 }],
 "loop": false,
 "name": &"default",

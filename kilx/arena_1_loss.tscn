@@ -1,4 +1,4 @@
-[gd_scene load_steps=16 format=3 uid="uid://doprteos34hx4"]
+[gd_scene load_steps=17 format=3 uid="uid://doprteos34hx4"]
 
 [ext_resource type="Script" uid="uid://clch6j4iw7qyl" path="res://arena_1_loss.gd" id="1_ojnl2"]
 [ext_resource type="Texture2D" uid="uid://bb67bb7gwq6t1" path="res://Assets/Arena 1/Death Screen 1.jpg" id="2_pvii0"]
@@ -12,6 +12,7 @@
 [ext_resource type="Texture2D" uid="uid://dcoxl6gy5jhp8" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122413.png" id="10_hhl6k"]
 [ext_resource type="Texture2D" uid="uid://dfofm3w8dw1wa" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122408.png" id="11_ie3og"]
 [ext_resource type="Texture2D" uid="uid://1ssiiklc2kky" path="res://Assets/Colours/Untitled790_20260307120229.png" id="12_16fn0"]
+[ext_resource type="AudioStream" uid="uid://b8uexb5yph6i0" path="res://Assets/Misc/Lose.mp3" id="13_ojnl2"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_pvtnd"]
 animations = [{
@@ -112,3 +113,8 @@ centered = false
 visible = false
 sprite_frames = SubResource("SpriteFrames_6w5ra")
 centered = false
+
+[node name="Lose" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("13_ojnl2")
+volume_db = -10.0
+autoplay = true

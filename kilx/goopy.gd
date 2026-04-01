@@ -1,7 +1,7 @@
 extends Area2D
 
 var inside := false
-var myturn := true
+var myturn := false
 var health := 100
 var goopydead := false
 
@@ -141,6 +141,8 @@ func _on_goopyshielddown() -> void:
 func _on_turns_goopyshieldoff() -> void:
 	goopyshield = false
 
+var alreadyusedshield := false
+
 func _on_turns_goopy_turn() -> void:
 	roll_for_moves()
 
@@ -155,7 +157,12 @@ func roll_for_moves():
 	elif random_float < 0.66:
 		emit_signal("handlevri")
 	elif random_float < 0.99:
-		emit_signal("coingoopy")
+		if alreadyusedshield:
+			alreadyusedshield = false
+			roll_for_moves()
+		else:
+			emit_signal("coingoopy")
+			alreadyusedshield = true
 	else:
 		roll_for_moves()
 
@@ -267,16 +274,19 @@ func _on_spells_goopyburnstatusover() -> void:
 	if goopyshield:
 		if venomkingshield:
 			venomkingshield = false
-			
 			goopyshield = false
+			statuseffect = false
 			emit_signal("goopyshielddown")
 			emit_signal("goopyturnover")
 		else:
 			goopyshield = false
+			statuseffect = false
 			emit_signal("goopyshielddown")
 			emit_signal("goopyturnover")
 	elif venomkingshield:
 		venomkingshield = false
+		statuseffect = false
+		emit_signal("goopyturnover")
 	else:
 		health -= 10
 		print(health)
@@ -298,7 +308,7 @@ func rush_damage():
 				if_venomkingshield()
 			else:
 				pass
-		if doubledamage:
+		elif doubledamage:
 			health -= 20
 			if_venomkingshield()
 		else:
@@ -314,7 +324,7 @@ func rush_damage():
 			else:
 				health -= 10
 				if_venomkingshield()
-		if doubledamage:
+		elif doubledamage:
 			health -= 40
 			if_venomkingshield()
 		else:
@@ -330,7 +340,7 @@ func rush_damage():
 			else:
 				health -= 20
 				if_venomkingshield()
-		if doubledamage:
+		elif doubledamage:
 			health -= 60
 			if_venomkingshield()
 		else:
@@ -346,7 +356,7 @@ func rush_damage():
 			else:
 				health -= 30
 				if_venomkingshield()
-		if doubledamage:
+		elif doubledamage:
 			health -= 80
 			if_venomkingshield()
 		else:
@@ -402,3 +412,13 @@ func _on_spells_bribery_over() -> void:
 var statuseffect := false
 func _on_turns_goopyburnstatus() -> void:
 	statuseffect = true
+
+
+func _on_arena_3_start() -> void:
+	myturn = true
+
+func _on_menu_cease() -> void:
+	myturn = false
+
+func _on_menu_uncease() -> void:
+	myturn = true

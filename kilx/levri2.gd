@@ -1,7 +1,8 @@
 extends Area2D
 
 var inside := false
-var myturn := true
+var myturn := false
+var notenemyturn := true
 
 signal waityourturn
 signal youturn
@@ -19,7 +20,7 @@ func _on_mouse_exited():
 	inside = false
 
 func _process(_delta):
-	if Input.is_action_just_pressed("Interact") and inside and myturn:
+	if Input.is_action_just_pressed("Interact") and inside and myturn and notenemyturn:
 		if $"LevriInfo".visible:
 			$LevriInfo.hide()
 			emit_signal("youturn")
@@ -117,6 +118,7 @@ func _on_spells_strikezap_over() -> void:
 	myturn = true
 	emit_signal("youturn")
 	emit_signal("levriturnover")
+	notenemyturn = false
 	
 	for i in range(1):
 		vampirism_trait()
@@ -126,6 +128,7 @@ func _on_spells_strikevortex_over() -> void:
 	myturn = true
 	emit_signal("youturn")
 	emit_signal("levriturnover")
+	notenemyturn = false
 	
 	for i in range(1):
 		vampirism_trait()
@@ -139,6 +142,7 @@ func _on_spells_ripzap_over() -> void:
 	myturn = true
 	emit_signal("youturn")
 	emit_signal("levriturnover")
+	notenemyturn = false
 	
 	for i in range(1):
 		vampirism_trait()
@@ -148,6 +152,7 @@ func _on_spells_ripvortex_over() -> void:
 	myturn = true
 	emit_signal("youturn")
 	emit_signal("levriturnover")
+	notenemyturn = false
 	
 	for i in range(1):
 		vampirism_trait()
@@ -161,6 +166,7 @@ func _on_spells_rushzap_over() -> void:
 	myturn = true
 	emit_signal("youturn")
 	emit_signal("levriturnover")
+	notenemyturn = false
 	
 	for i in range(1):
 		vampirism_trait()
@@ -170,6 +176,7 @@ func _on_spells_rushvortex_over() -> void:
 	myturn = true
 	emit_signal("youturn")
 	emit_signal("levriturnover")
+	notenemyturn = false
 	
 	for i in range(1):
 		vampirism_trait()
@@ -185,6 +192,7 @@ func _on_spells_guard_over() -> void:
 	myturn = true
 	emit_signal("youturn")
 	emit_signal("levriturnover")
+	notenemyturn = false
 	guard = true
 
 # Damage intake starts here
@@ -202,21 +210,24 @@ func _on_turns_guardoff() -> void:
 func _on_spells_heavyguard_over() -> void:
 	heavyguard = true
 
+func _on_turns_heavyguardofflyx() -> void:
+	heavyguard = false
+
 func _on_spells_aid_over() -> void:
-	if health >100:
+	if health > 100:
 		pass
-	elif health >70:
+	elif health >= 80:
 		health = 100
 	else:
-		health += 30
+		health += 20
 
 func _on_spells_giver_over() -> void:
-	if health >100:
+	if health == 100:
 		pass
-	elif health >90:
+	elif health >= 50:
 		health = 100
 	else:
-		health += 10
+		health += 50
 
 # Damage yay
 func _on_spells_shocklevri_over() -> void:
@@ -238,3 +249,22 @@ func _on_spells_breathlesslevri_over() -> void:
 		emit_signal("heavyguarddown")
 	else:
 		health -= 20
+
+
+func _on_arena_2_start() -> void:
+	myturn = true
+
+
+
+func _on_turns_levri_turn() -> void:
+	notenemyturn = true
+
+func _on_turns_lyx_turn() -> void:
+	notenemyturn = true
+
+
+func _on_menu_cease() -> void:
+	myturn = false
+
+func _on_menu_uncease() -> void:
+	myturn = true

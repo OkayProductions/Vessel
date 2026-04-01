@@ -20,8 +20,7 @@ func _on_lyx() -> void:
 	$LyxTurn.hide()
 
 func _on_levri() -> void:
-	for i in range(1):
-		efficient_trait()
+	efficient_trait()
 	
 	if efficientpass:
 		$LevriTurn.show()
@@ -156,7 +155,10 @@ func _on_spells_rip_over() -> void:
 func _on_spells_burnstatusover() -> void:
 	$"Turn hesitate".start()
 	await $"Turn hesitate".timeout
-	emit_signal("lyx")
+	if lyxdead:
+		emit_signal("levri")
+	else:
+		emit_signal("lyx")
 
 func _on_spells_guard_over() -> void:
 	levriguardon = true

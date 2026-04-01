@@ -22,8 +22,7 @@ func _on_lyx() -> void:
 	$LyxTurn.hide()
 
 func _on_levri() -> void:
-	for i in range(1):
-		efficient_trait()
+	efficient_trait()
 	
 	if efficientpass:
 		$LevriTurn.show()
@@ -110,16 +109,16 @@ func _on_turn_over():
 			emit_signal("guardofflyx")
 		if lyxheavyguardon:
 			emit_signal("heavyguardofflyx")
-		if zapshield >= 1:
+		if zapshield == 1:
 			zapshield += 1
 			print(zapshield)
-		if zapshield >= 3:
+		elif zapshield == 2:
 			emit_signal("zapshieldoff")
 			print("zapshieldoff")
-		if vortexshield >= 1:
+		if vortexshield == 1:
 			vortexshield += 1
 			print(vortexshield)
-		if vortexshield >= 3:
+		elif vortexshield == 2:
 			emit_signal("vortexshieldoff")
 			print("vortexshieldoff")
 
@@ -137,8 +136,10 @@ func _on_spells_royalorder_over() -> void:
 		vortexburn += 1
 	elif lyxdead:
 		emit_signal("levri")
+		royalorder = false
 	else:
 		emit_signal("lyx")
+		royalorder = false
 
 # Lyx
 signal guardofflyx
@@ -191,10 +192,14 @@ func _on_spells_ripvortex_over() -> void:
 	vortexburn += 1
 
 func _on_spells_burnstatusoverzap() -> void:
+	print("it knows the status is over")
 	if royalorder:
 		pass
+		print("it thinks royal order is true")
 	else:
+		print("it knows that royal order is not true")
 		if vortexdead:
+			print("it thinks vortex is dead")
 			$"Turn hesitate".start()
 			await $"Turn hesitate".timeout
 			if lyxdead:
@@ -202,6 +207,7 @@ func _on_spells_burnstatusoverzap() -> void:
 			else:
 				emit_signal("lyx")
 		else:
+			print("it knows that vrotex is meant to go")
 			$"Turn hesitate".start()
 			await $"Turn hesitate".timeout
 			emit_signal("vortex")

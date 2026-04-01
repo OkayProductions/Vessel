@@ -1,6 +1,9 @@
 extends Sprite2D
 
+signal firestop
+
 func _on_levri_levrideath() -> void:
+	emit_signal("firestop")
 	self.show()
 	$FlameClawDead/FlameClawDeathFlash.play()
 	

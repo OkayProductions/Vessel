@@ -8,5 +8,20 @@ func _ready():
 	$Fadetoblack.play()
 	
 	await $Fadetoblack.animation_finished
+	
+	$AnimatedSprite2D.show()
+	$AnimatedSprite2D.play()
+	await $AnimatedSprite2D.animation_finished
+	$AnimatedSprite2D.hide()
+	
+	$Upgrade.show()
+	$Timer.start()
+
+
+func _on_timer_timeout() -> void:
+	$Fadetoblack2.show()
+	$Fadetoblack2.play()
+	await $Fadetoblack2.animation_finished
+	
 	if is_inside_tree():
-		get_tree().change_scene_to_file("res://arena_2.tscn")
+		get_tree().change_scene_to_file("res://tutorial_2.tscn")

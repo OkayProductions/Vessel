@@ -1,4 +1,4 @@
-[gd_scene load_steps=246 format=3 uid="uid://d4do2vt0n2k0n"]
+[gd_scene load_steps=271 format=3 uid="uid://d4do2vt0n2k0n"]
 
 [ext_resource type="Texture2D" uid="uid://c3m7k1104e2l8" path="res://Assets/Arena 1/Dungeons_20260302141620.jpg" id="1_hbic8"]
 [ext_resource type="Script" uid="uid://cnypo2tey81dv" path="res://arena_1.gd" id="1_htxqj"]
@@ -17,18 +17,17 @@
 [ext_resource type="Texture2D" uid="uid://3e0pd2jjiu2f" path="res://Assets/Levri/Health Bar_20260303155437.png" id="14_kxam3"]
 [ext_resource type="Texture2D" uid="uid://uiddswgsuaac" path="res://Assets/Levri/Health Bar_20260303155433.png" id="15_gu68g"]
 [ext_resource type="Texture2D" uid="uid://dry8th5jdhucl" path="res://Assets/Levri/Spell Cards_20260303132315.png" id="15_yi2jg"]
-[ext_resource type="Texture2D" uid="uid://brw2nfky25h81" path="res://Assets/Levri/Spell Cards_20260303132345.png" id="16_h6ac2"]
 [ext_resource type="Texture2D" uid="uid://lmjfxf38hmlr" path="res://Assets/Levri/Health Bar_20260303155430.png" id="16_ov3bc"]
 [ext_resource type="Script" uid="uid://dss7ls0o43met" path="res://levri_info.gd" id="17_5gufy"]
 [ext_resource type="Texture2D" uid="uid://bqb7wa3i4m6eg" path="res://Assets/Levri/Spell Cards_20260303132353.png" id="17_7xvpa"]
 [ext_resource type="Texture2D" uid="uid://cmvsrndfmjd76" path="res://Assets/Levri/Health Bar_20260303155425.png" id="17_qegyp"]
 [ext_resource type="Texture2D" uid="uid://53qtfmpk2gf" path="res://Assets/Levri/Health Bar_20260303155422.png" id="18_a2w05"]
 [ext_resource type="Texture2D" uid="uid://d1af02r63mh38" path="res://Assets/Levri/Spell Cards_20260303132401.png" id="18_dudpo"]
+[ext_resource type="Texture2D" uid="uid://bm8mvv1qg3qqv" path="res://Assets/Levri/Spell Cards_20260331105626.png" id="19_2xhfc"]
 [ext_resource type="Texture2D" uid="uid://df33b2q8sghjx" path="res://Assets/Lyx/Health Bar_20260303155342.png" id="19_egp3m"]
 [ext_resource type="Script" uid="uid://c85xnluxj1rle" path="res://levritraits.gd" id="19_gbfjg"]
 [ext_resource type="Texture2D" uid="uid://dfyjxmx3nkecr" path="res://Assets/Levri/Spell Cards_20260303132513.png" id="19_ij4d6"]
 [ext_resource type="Texture2D" uid="uid://bgqfhpoh3lles" path="res://Assets/Lyx/Health Bar_20260303155338.png" id="20_rg8j4"]
-[ext_resource type="Texture2D" uid="uid://ca8t1unf2feks" path="res://Assets/Levri/Spell Cards_20260303132521.png" id="20_x0oq3"]
 [ext_resource type="Texture2D" uid="uid://bmoqnjasvr6p8" path="res://Assets/Lyx/Health Bar_20260303155306.png" id="21_2toc7"]
 [ext_resource type="Script" uid="uid://cdkuwgoysu6ss" path="res://royal_order.gd" id="21_ejpu6"]
 [ext_resource type="Texture2D" uid="uid://bpnsta06luqsm" path="res://Assets/Levri/Spell Cards_20260303132527.png" id="21_pfkpy"]
@@ -41,6 +40,7 @@
 [ext_resource type="Texture2D" uid="uid://gxn1gg6t1spd" path="res://Assets/Levri/Levri Attack_20260304185548.png" id="26_14uu3"]
 [ext_resource type="Texture2D" uid="uid://ds1r14gox3lfl" path="res://Assets/Lyx/Health Bar_20260303155319.png" id="26_ifxcx"]
 [ext_resource type="Texture2D" uid="uid://besvbjejp1ix" path="res://Assets/Levri/Levri Attack_20260304185551.png" id="27_6l0c4"]
+[ext_resource type="Texture2D" uid="uid://banylf052xft4" path="res://Assets/Levri/Spell Cards_20260330235016.png" id="27_8ogsf"]
 [ext_resource type="Script" uid="uid://bcmg2pgw8mrfi" path="res://rush.gd" id="27_d7o0a"]
 [ext_resource type="Texture2D" uid="uid://clfqigb3uappa" path="res://Assets/Lyx/Health Bar_20260303155316.png" id="27_rq4qd"]
 [ext_resource type="Texture2D" uid="uid://cek6sg4gg1o07" path="res://Assets/Levri/Levri Attack_20260304185554.png" id="28_3d0xc"]
@@ -65,9 +65,7 @@
 [ext_resource type="Texture2D" uid="uid://lh6dfem3ijfi" path="res://Assets/Lyx/Untitled780_20260303123006.png" id="34_ifxcx"]
 [ext_resource type="Texture2D" uid="uid://dis7oamx4pm8q" path="res://Assets/Levri/Strike_20260305200936.png" id="35_kw7ah"]
 [ext_resource type="Texture2D" uid="uid://clr85i1g141k" path="res://Assets/Flame/Flame Monster Idle_20260304084522.png" id="35_qu1fl"]
-[ext_resource type="Texture2D" uid="uid://dwqjn66gkgqet" path="res://Assets/Lyx/Untitled780_20260303123016.png" id="35_rq4qd"]
 [ext_resource type="Script" uid="uid://dtf6dhencwc26" path="res://levrispells.gd" id="36_d7o0a"]
-[ext_resource type="Texture2D" uid="uid://dd3vpx05tfuy2" path="res://Assets/Lyx/Untitled780_20260303123022.png" id="36_h5eoc"]
 [ext_resource type="Texture2D" uid="uid://4qdn0iss56po" path="res://Assets/Levri/Strike_20260305200939.png" id="36_mf4xc"]
 [ext_resource type="Texture2D" uid="uid://gtkcd4sfdri" path="res://Assets/Levri/Strike_20260305200942.png" id="37_d4atm"]
 [ext_resource type="Texture2D" uid="uid://gnpkiwpf1thv" path="res://Assets/Levri/Strike_20260305200944.png" id="38_segwh"]
@@ -114,13 +112,16 @@
 [ext_resource type="Texture2D" uid="uid://c0pmhjgty5bhf" path="res://Assets/Lyx/Giver_20260305201221.png" id="62_p88ko"]
 [ext_resource type="Texture2D" uid="uid://cvuwkc1n25jvc" path="res://Assets/Lyx/Giver_20260305201224.png" id="63_t55fe"]
 [ext_resource type="Texture2D" uid="uid://6eam7oeoigqo" path="res://Assets/Lyx/Giver_20260305201226.png" id="64_1nms0"]
+[ext_resource type="AudioStream" uid="uid://73epcwqrrtfp" path="res://Assets/Levri/Royal Order SFX.mp3" id="65_15rkw"]
 [ext_resource type="AudioStream" uid="uid://bk3di13vqsav4" path="res://Assets/Levri/Levri Sword SFX.MP3" id="65_jpghq"]
 [ext_resource type="Texture2D" uid="uid://b4hnwocav63yj" path="res://Assets/Lyx/Giver_20260305201229.png" id="65_na531"]
 [ext_resource type="Texture2D" uid="uid://dsl3u4ba8pixx" path="res://Assets/Lyx/Giver_20260305201231.png" id="66_nj1jx"]
 [ext_resource type="AudioStream" uid="uid://bow8aeamrmc8p" path="res://Assets/Lyx/Shield Sound SFX.MP3" id="66_slvyt"]
+[ext_resource type="AudioStream" uid="uid://b8c54g4816gst" path="res://Assets/Levri/Rush SFX.mp3" id="68_1lynw"]
 [ext_resource type="Script" uid="uid://i7mfxlpemapc" path="res://lyx_info.gd" id="69_kw7ah"]
 [ext_resource type="Script" uid="uid://diyfcy4vtq0i3" path="res://traits.gd" id="71_mf4xc"]
 [ext_resource type="Script" uid="uid://c2ropet2oxv0h" path="res://special_move.gd" id="73_d4atm"]
+[ext_resource type="Texture2D" uid="uid://dqcg6n1anxhxl" path="res://Assets/Flame/Spell Cards_20260330234849.png" id="74_co4y6"]
 [ext_resource type="Script" uid="uid://c8hc15qr7pcv" path="res://guard.gd" id="75_oe1qt"]
 [ext_resource type="Script" uid="uid://782n0y55g7xd" path="res://heavy_guard.gd" id="77_giaqx"]
 [ext_resource type="Script" uid="uid://b6ou5d4jm4wx1" path="res://aid.gd" id="79_pc5mr"]
@@ -128,13 +129,16 @@
 [ext_resource type="Script" uid="uid://dkwjmuc6r2ipq" path="res://lyxspells.gd" id="92_nd14r"]
 [ext_resource type="Texture2D" uid="uid://cp7d5a3qrvykt" path="res://Assets/Flame/Spell Cards_20260303134809.png" id="104_hvcfm"]
 [ext_resource type="Texture2D" uid="uid://ooiv5iuspccg" path="res://Assets/Flame/Spell Cards_20260303134813.png" id="105_nim6u"]
-[ext_resource type="Texture2D" uid="uid://sbfsjsfuuh5l" path="res://Assets/Flame/Spell Cards_20260303134843.png" id="106_tdyka"]
 [ext_resource type="Texture2D" uid="uid://burnr1a4bbryy" path="res://Assets/Flame/Spell Cards_20260303134817.png" id="107_clkv6"]
 [ext_resource type="Texture2D" uid="uid://cvha4ednmfbwd" path="res://Assets/Flame/Spell Cards_20260303134847.png" id="108_avu3u"]
 [ext_resource type="Texture2D" uid="uid://mglmr8oh1dov" path="res://Assets/Flame/Spell Cards_20260303134822.png" id="109_sd0c3"]
 [ext_resource type="Texture2D" uid="uid://c3lh7ggfibloc" path="res://Assets/Flame/Spell Cards_20260303134851.png" id="110_16ktq"]
 [ext_resource type="Texture2D" uid="uid://dmilmxrdgvct" path="res://Assets/Flame/Spell Cards_20260303134827.png" id="111_7qkdl"]
 [ext_resource type="Texture2D" uid="uid://byhfgij2nc2gl" path="res://Assets/Flame/Spell Cards_20260303134855.png" id="112_ayskd"]
+[ext_resource type="AudioStream" uid="uid://7ulw7vj54vne" path="res://Assets/Flame/Fire SFX.mp3" id="112_mu8oj"]
+[ext_resource type="AudioStream" uid="uid://deswcen6lc8ey" path="res://Assets/Flame/Smoke SFX.mp3" id="112_t3ibf"]
+[ext_resource type="AudioStream" uid="uid://bbalhg11jdypq" path="res://Assets/Flame/Burn SFX.mp3" id="114_4ryr2"]
+[ext_resource type="AudioStream" uid="uid://6fgvxxehe54a" path="res://Assets/Flame/Cauterize SFX.mp3" id="115_8ogsf"]
 [ext_resource type="Texture2D" uid="uid://b8ljawi165dyl" path="res://Assets/Flame/Flame Monster Attack_20260304185602.png" id="116_68kgg"]
 [ext_resource type="Texture2D" uid="uid://cheor33sbydu2" path="res://Assets/Flame/Flame Monster Attack_20260304185605.png" id="117_7um6h"]
 [ext_resource type="Texture2D" uid="uid://ckwpvgtcl3r4k" path="res://Assets/Flame/Burn_20260305201328.png" id="118_6ftri"]
@@ -164,16 +168,19 @@
 [ext_resource type="Texture2D" uid="uid://cwn0phcs7pgwk" path="res://Assets/Flame/Cauterize_20260305201358.png" id="136_kw7ah"]
 [ext_resource type="Texture2D" uid="uid://cgrule8tc1dur" path="res://Assets/Flame/Cauterize_20260305201402.png" id="137_mf4xc"]
 [ext_resource type="Texture2D" uid="uid://b80t7kcv7tb7b" path="res://Assets/Flame/Cauterize_20260305201418.png" id="138_d4atm"]
+[ext_resource type="Texture2D" uid="uid://cgglqamtfiayf" path="res://Assets/Lyx/Spell Cards_20260330235107.png" id="139_2xhfc"]
 [ext_resource type="Texture2D" uid="uid://lmevt7crbprn" path="res://Assets/Flame/Cauterize_20260305201420.png" id="139_segwh"]
 [ext_resource type="Script" uid="uid://da10dpu0oaaxl" path="res://flameclawspells.gd" id="140_htxqj"]
+[ext_resource type="Texture2D" uid="uid://dntw8s6m6jbaw" path="res://Assets/Lyx/Spell Cards_20260330234412.png" id="141_spc7n"]
 [ext_resource type="Script" uid="uid://dprkdu4kugtxi" path="res://turns.gd" id="163_6ftri"]
 [ext_resource type="Texture2D" uid="uid://dd6fi8tmsp0bl" path="res://Assets/Lyx/Lyx_s Turn_20260307120906.png" id="165_fa0h8"]
 [ext_resource type="Texture2D" uid="uid://dwvgoaicte1nq" path="res://Assets/Lyx/Lyx Death_20260314133807.png" id="165_yajp2"]
 [ext_resource type="Texture2D" uid="uid://bwv60lq53utek" path="res://Assets/Lyx/Lyx_s Turn_20260307120909.png" id="166_2lu0l"]
 [ext_resource type="Texture2D" uid="uid://d25me4wo0ja06" path="res://Assets/Lyx/Lyx Death_20260314133810.png" id="166_mergo"]
 [ext_resource type="Texture2D" uid="uid://c1n7wi0xlp8bk" path="res://Assets/Lyx/Lyx_s Turn_20260307120911.png" id="167_4b7pf"]
-[ext_resource type="AudioStream" uid="uid://ccphadfjm7tab" path="res://Assets/Lyx/Heal Sound.MP3" id="167_setgj"]
 [ext_resource type="Texture2D" uid="uid://bjmr6ffap6a1y" path="res://Assets/Lyx/Lyx Death_20260314133812.png" id="167_xat6b"]
+[ext_resource type="AudioStream" uid="uid://dh7hlxg8tfgse" path="res://Assets/Lyx/Giver SFX.mp3" id="168_15rkw"]
+[ext_resource type="AudioStream" uid="uid://e4bddasawtit" path="res://Assets/Lyx/Aid SFX.mp3" id="168_fnn0u"]
 [ext_resource type="Texture2D" uid="uid://cd22mqvx2268r" path="res://Assets/Lyx/Lyx_s Turn_20260307120914.png" id="168_hfh1d"]
 [ext_resource type="Texture2D" uid="uid://brbpe6l46421n" path="res://Assets/Lyx/Lyx Death_20260314133756.png" id="168_jpghq"]
 [ext_resource type="Texture2D" uid="uid://d0yv7jcmeo6jm" path="res://Assets/Lyx/Lyx_s Turn_20260307120916.png" id="169_htxqj"]
@@ -204,6 +211,17 @@
 [ext_resource type="Texture2D" uid="uid://dwrxaw1h11jai" path="res://Assets/Arena 1/VS Screen 1_20260310011833.jpg" id="192_rrc60"]
 [ext_resource type="Script" uid="uid://dcafqj0hcx07r" path="res://blackscreen_levri.gd" id="194_mergo"]
 [ext_resource type="AudioStream" uid="uid://damc7xm8fol04" path="res://Assets/Arena 1/Fire.mp3" id="201_xat6b"]
+[ext_resource type="Script" uid="uid://c5kliihr3256d" path="res://pop_up_menu.gd" id="205_arsyy"]
+[ext_resource type="Texture2D" uid="uid://gea0t25gxjb0" path="res://Assets/Colours/Untitled790_20260307120219.png" id="206_fnn0u"]
+[ext_resource type="Texture2D" uid="uid://cumivuek4c1km" path="res://Assets/Misc/Pop-up Menu_20260321172419.png" id="207_15rkw"]
+[ext_resource type="Texture2D" uid="uid://bi3d7504ij8sm" path="res://Assets/Misc/Untitled816_20260321143829.png" id="208_1lynw"]
+[ext_resource type="Texture2D" uid="uid://wjx1ne0gnlju" path="res://Assets/Misc/Untitled816_20260321144022.png" id="209_mu8oj"]
+[ext_resource type="Texture2D" uid="uid://dkbth5lcttchj" path="res://Assets/Misc/Untitled816_20260321143832.png" id="210_t3ibf"]
+[ext_resource type="Texture2D" uid="uid://bsamyndikcp8i" path="res://Assets/Misc/Untitled816_20260321144027.png" id="211_4ryr2"]
+[ext_resource type="Texture2D" uid="uid://bw8vy3kft536f" path="res://Assets/Misc/Untitled816_20260321143836.png" id="212_8ogsf"]
+[ext_resource type="Texture2D" uid="uid://co64xvokirwlr" path="res://Assets/Misc/Untitled816_20260321144030.png" id="213_co4y6"]
+[ext_resource type="Texture2D" uid="uid://cygxhxc8g888k" path="res://Assets/Menu/Loading Screen.png" id="221_2xhfc"]
+[ext_resource type="Texture2D" uid="uid://bx3wyenwspgvk" path="res://Assets/Flame/Phrases_20260331035239.png" id="225_b45al"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_rbn3w"]
 animations = [{
@@ -1348,6 +1366,86 @@ animations = [{
 "speed": 10.0
 }]
 
+[sub_resource type="SpriteFrames" id="SpriteFrames_2xhfc"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("208_1lynw")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("209_mu8oj")
+}],
+"loop": false,
+"name": &"new_animation",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_spc7n"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("210_t3ibf")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("211_4ryr2")
+}],
+"loop": false,
+"name": &"new_animation",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_noy2q"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("212_8ogsf")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("213_co4y6")
+}],
+"loop": false,
+"name": &"new_animation",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_46nyu"]
+size = Vector2(488, 116)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lmmqx"]
+size = Vector2(443, 103)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0t7c6"]
+size = Vector2(230, 124)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g7inf"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("225_b45al")
+}, {
+"duration": 3.0,
+"texture": ExtResource("225_b45al")
+}],
+"loop": false,
+"name": &"start",
+"speed": 1.0
+}]
+
 [node name="Arena 1" type="Node2D"]
 script = ExtResource("1_htxqj")
 
@@ -1392,7 +1490,7 @@ script = ExtResource("19_gbfjg")
 visible = false
 position = Vector2(1533, 367)
 scale = Vector2(0.75, 0.75)
-texture = ExtResource("16_h6ac2")
+texture = ExtResource("19_2xhfc")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Levri/LevriInfo/Traits"]
 position = Vector2(958, 271)
@@ -1444,7 +1542,7 @@ script = ExtResource("27_d7o0a")
 visible = false
 position = Vector2(1533, 367)
 scale = Vector2(0.75, 0.75)
-texture = ExtResource("20_x0oq3")
+texture = ExtResource("27_8ogsf")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Levri/LevriInfo/Rush"]
 position = Vector2(980, 649)
@@ -1523,6 +1621,11 @@ scale = Vector2(0.5, 0.5)
 sprite_frames = SubResource("SpriteFrames_igq0f")
 centered = false
 
+[node name="RoyalOrderSfx" type="AudioStreamPlayer" parent="Levri/Spells"]
+stream = ExtResource("65_15rkw")
+volume_db = -7.0
+pitch_scale = 0.9
+
 [node name="LevriSwordSfx" type="AudioStreamPlayer" parent="Levri/Spells"]
 stream = ExtResource("65_jpghq")
 volume_db = -10.0
@@ -1544,6 +1647,10 @@ volume_db = -5.0
 [node name="Strike Timer" type="Timer" parent="Levri/Spells"]
 wait_time = 0.2
 one_shot = true
+
+[node name="RushSfx" type="AudioStreamPlayer" parent="Levri/Spells"]
+stream = ExtResource("68_1lynw")
+volume_db = -4.0
 
 [node name="FlameClaw" type="Area2D" parent="."]
 script = ExtResource("119_vjnfk")
@@ -1585,7 +1692,7 @@ centered = false
 visible = false
 position = Vector2(-446, 423)
 scale = Vector2(0.75, 0.75)
-texture = ExtResource("106_tdyka")
+texture = ExtResource("74_co4y6")
 centered = false
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="FlameClaw/FlameClawInfo/Traits"]
@@ -1693,6 +1800,8 @@ top_level = true
 position = Vector2(-11, 445)
 scale = Vector2(0.35, 0.35)
 sprite_frames = SubResource("SpriteFrames_j6pls")
+frame = 7
+frame_progress = 1.0
 centered = false
 
 [node name="Fire (Levri)" type="AnimatedSprite2D" parent="FlameClaw/Spells"]
@@ -1723,6 +1832,23 @@ position = Vector2(1210, 401)
 scale = Vector2(0.3, 0.3)
 sprite_frames = SubResource("SpriteFrames_imad4")
 centered = false
+
+[node name="SmokeSfx" type="AudioStreamPlayer" parent="FlameClaw/Spells"]
+stream = ExtResource("112_t3ibf")
+volume_db = -5.0
+
+[node name="FireSfx" type="AudioStreamPlayer" parent="FlameClaw/Spells"]
+stream = ExtResource("112_mu8oj")
+volume_db = -7.0
+pitch_scale = 0.9
+
+[node name="BurnSfx" type="AudioStreamPlayer" parent="FlameClaw/Spells"]
+stream = ExtResource("114_4ryr2")
+volume_db = -6.0
+
+[node name="CauterizeSfx" type="AudioStreamPlayer" parent="FlameClaw/Spells"]
+stream = ExtResource("115_8ogsf")
+volume_db = -7.0
 
 [node name="Lyx" type="Area2D" parent="."]
 script = ExtResource("57_8vhvg")
@@ -1813,7 +1939,7 @@ script = ExtResource("79_pc5mr")
 visible = false
 position = Vector2(540, 278)
 scale = Vector2(0.75, 0.75)
-texture = ExtResource("35_rq4qd")
+texture = ExtResource("139_2xhfc")
 centered = false
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Lyx/LyxInfo/Aid"]
@@ -1827,7 +1953,7 @@ script = ExtResource("81_ijewg")
 visible = false
 position = Vector2(540, 278)
 scale = Vector2(0.75, 0.75)
-texture = ExtResource("36_h5eoc")
+texture = ExtResource("141_spc7n")
 centered = false
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Lyx/LyxInfo/Giver"]
@@ -1887,19 +2013,18 @@ scale = Vector2(0.6, 0.6)
 sprite_frames = SubResource("SpriteFrames_f1vb3")
 centered = false
 
-[node name="HealSound" type="AudioStreamPlayer" parent="Lyx/Spells"]
-stream = ExtResource("167_setgj")
-volume_db = -10.0
-
-[node name="HealSound2" type="AudioStreamPlayer" parent="Lyx/Spells"]
-stream = ExtResource("167_setgj")
-volume_db = -10.0
-pitch_scale = 0.8
-
 [node name="ShieldSoundSfx" type="AudioStreamPlayer" parent="Lyx/Spells"]
 stream = ExtResource("66_slvyt")
 volume_db = -5.0
 pitch_scale = 1.1
+
+[node name="AidSfx" type="AudioStreamPlayer" parent="Lyx/Spells"]
+stream = ExtResource("168_fnn0u")
+volume_db = -12.0
+
+[node name="GiverSfx" type="AudioStreamPlayer" parent="Lyx/Spells"]
+stream = ExtResource("168_15rkw")
+volume_db = -12.0
 
 [node name="LyxDead" type="AnimatedSprite2D" parent="."]
 visible = false
@@ -1973,6 +2098,11 @@ frame = 8
 frame_progress = 1.0
 centered = false
 
+[node name="Fire" type="AudioStreamPlayer" parent="Blackscreen"]
+stream = ExtResource("201_xat6b")
+autoplay = true
+parameters/looping = true
+
 [node name="BlackscreenLevri" type="Sprite2D" parent="."]
 visible = false
 z_index = 10
@@ -1999,11 +2129,66 @@ z_index = 10
 sprite_frames = SubResource("SpriteFrames_xr1vt")
 centered = false
 
-[node name="Fire" type="AudioStreamPlayer" parent="."]
-stream = ExtResource("201_xat6b")
-autoplay = true
-parameters/looping = true
+[node name="Menu" type="Node2D" parent="."]
+visible = false
+z_index = 20
+script = ExtResource("205_arsyy")
 
+[node name="Black" type="Sprite2D" parent="Menu"]
+texture = ExtResource("206_fnn0u")
+centered = false
+
+[node name="Popup" type="Sprite2D" parent="Menu"]
+texture = ExtResource("207_15rkw")
+centered = false
+
+[node name="ContinueSprite" type="AnimatedSprite2D" parent="Menu"]
+visible = false
+sprite_frames = SubResource("SpriteFrames_2xhfc")
+centered = false
+
+[node name="RestartSprite" type="AnimatedSprite2D" parent="Menu"]
+visible = false
+sprite_frames = SubResource("SpriteFrames_spc7n")
+centered = false
+
+[node name="ExitSprite" type="AnimatedSprite2D" parent="Menu"]
+visible = false
+sprite_frames = SubResource("SpriteFrames_noy2q")
+centered = false
+
+[node name="Continue" type="Area2D" parent="Menu"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Menu/Continue"]
+position = Vector2(1004, 416)
+shape = SubResource("RectangleShape2D_46nyu")
+
+[node name="Restart" type="Area2D" parent="Menu"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Menu/Restart"]
+position = Vector2(999.5, 554.5)
+shape = SubResource("RectangleShape2D_lmmqx")
+
+[node name="Exit" type="Area2D" parent="Menu"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Menu/Exit"]
+position = Vector2(1000, 692)
+shape = SubResource("RectangleShape2D_0t7c6")
+
+[node name="LoadingScreen" type="Sprite2D" parent="Menu"]
+visible = false
+z_index = 20
+texture = ExtResource("221_2xhfc")
+centered = false
+
+[node name="Phrases" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_g7inf")
+animation = &"start"
+centered = false
+
+[connection signal="start" from="." to="Levri" method="_on_arena_1_start"]
+[connection signal="start" from="." to="FlameClaw" method="_on_arena_1_start"]
+[connection signal="start" from="." to="Lyx" method="_on_arena_1_start"]
 [connection signal="start" from="." to="Turns" method="_on_arena_1_start"]
 [connection signal="gaurddown" from="Levri" to="Levri/Spells" method="_on_levri_gaurddown"]
 [connection signal="heavyguarddown" from="Levri" to="Lyx/Spells" method="_on_levri_heavyguarddown"]
@@ -2122,6 +2307,7 @@ parameters/looping = true
 [connection signal="FlameClawTurn" from="Turns" to="Lyx/LyxInfo/HeavyGuard" method="_on_turns_flame_claw_turn"]
 [connection signal="FlameClawTurn" from="Turns" to="Lyx/LyxInfo/Aid" method="_on_turns_flame_claw_turn"]
 [connection signal="FlameClawTurn" from="Turns" to="Lyx/LyxInfo/Giver" method="_on_turns_flame_claw_turn"]
+[connection signal="LevriTurn" from="Turns" to="Levri" method="_on_turns_levri_turn"]
 [connection signal="LevriTurn" from="Turns" to="Levri/LevriInfo/Royal Order" method="_on_turns_levri_turn"]
 [connection signal="LevriTurn" from="Turns" to="Levri/LevriInfo/Strike" method="_on_turns_levri_turn"]
 [connection signal="LevriTurn" from="Turns" to="Levri/LevriInfo/Rip" method="_on_turns_levri_turn"]
@@ -2131,6 +2317,7 @@ parameters/looping = true
 [connection signal="LevriTurn" from="Turns" to="Lyx/LyxInfo/HeavyGuard" method="_on_turns_levri_turn"]
 [connection signal="LevriTurn" from="Turns" to="Lyx/LyxInfo/Aid" method="_on_turns_levri_turn"]
 [connection signal="LevriTurn" from="Turns" to="Lyx/LyxInfo/Giver" method="_on_turns_levri_turn"]
+[connection signal="LyxTurn" from="Turns" to="Levri" method="_on_turns_lyx_turn"]
 [connection signal="LyxTurn" from="Turns" to="Levri/LevriInfo/Royal Order" method="_on_turns_lyx_turn"]
 [connection signal="LyxTurn" from="Turns" to="Levri/LevriInfo/Strike" method="_on_turns_lyx_turn"]
 [connection signal="LyxTurn" from="Turns" to="Levri/LevriInfo/Rip" method="_on_turns_lyx_turn"]
@@ -2149,6 +2336,20 @@ parameters/looping = true
 [connection signal="guardofflyx" from="Turns" to="FlameClaw" method="_on_turns_guardofflyx"]
 [connection signal="guardofflyx" from="Turns" to="Lyx" method="_on_turns_guardofflyx"]
 [connection signal="guardofflyx" from="Turns" to="Lyx/Spells" method="_on_turns_guardofflyx"]
+[connection signal="heavyguardofflyx" from="Turns" to="Levri" method="_on_turns_heavyguardofflyx"]
 [connection signal="heavyguardofflyx" from="Turns" to="Lyx/Spells" method="_on_turns_heavyguardofflyx"]
 [connection signal="levri" from="Turns" to="Turns" method="_on_levri"]
 [connection signal="lyx" from="Turns" to="Turns" method="_on_lyx"]
+[connection signal="firestop" from="BlackscreenLevri" to="Blackscreen" method="_on_blackscreen_levri_firestop"]
+[connection signal="cease" from="Menu" to="Levri" method="_on_menu_cease"]
+[connection signal="cease" from="Menu" to="FlameClaw" method="_on_menu_cease"]
+[connection signal="cease" from="Menu" to="Lyx" method="_on_menu_cease"]
+[connection signal="uncease" from="Menu" to="Levri" method="_on_menu_uncease"]
+[connection signal="uncease" from="Menu" to="FlameClaw" method="_on_menu_uncease"]
+[connection signal="uncease" from="Menu" to="Lyx" method="_on_menu_uncease"]
+[connection signal="mouse_entered" from="Menu/Continue" to="Menu" method="_on_continue_mouse_entered"]
+[connection signal="mouse_exited" from="Menu/Continue" to="Menu" method="_on_continue_mouse_exited"]
+[connection signal="mouse_entered" from="Menu/Restart" to="Menu" method="_on_restart_mouse_entered"]
+[connection signal="mouse_exited" from="Menu/Restart" to="Menu" method="_on_restart_mouse_exited"]
+[connection signal="mouse_entered" from="Menu/Exit" to="Menu" method="_on_exit_mouse_entered"]
+[connection signal="mouse_exited" from="Menu/Exit" to="Menu" method="_on_exit_mouse_exited"]

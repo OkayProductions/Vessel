@@ -1,7 +1,7 @@
 extends Area2D
 
 var inside := false
-var myturn := true
+var myturn := false
 var health := 100
 var gooberdead := false
 
@@ -141,6 +141,8 @@ func _on_goobershielddown() -> void:
 func _on_turns_goobershieldoff() -> void:
 	goobershield = false
 
+var alreadyusedshield := false
+
 func _on_turns_goober_turn() -> void:
 	roll_for_moves()
 
@@ -155,7 +157,12 @@ func roll_for_moves():
 	elif random_float < 0.66:
 		emit_signal("mouthlevri")
 	elif random_float < 0.99:
-		emit_signal("coingoober")
+		if alreadyusedshield:
+			alreadyusedshield = false
+			roll_for_moves()
+		else:
+			emit_signal("coingoober")
+			alreadyusedshield = true
 	else:
 		roll_for_moves()
 
@@ -241,6 +248,8 @@ func _on_spells_ripgoober_over() -> void:
 func _on_spells_gooberburnstatusover() -> void:
 	if goobershield:
 		goobershield = false
+		if_venomkingshield()
+		statuseffect = false
 		emit_signal("goobershielddown")
 		emit_signal("gooberturnover")
 	else:
@@ -264,7 +273,7 @@ func rush_damage():
 				if_venomkingshield()
 			else:
 				pass
-		if doubledamage:
+		elif doubledamage:
 			health -= 20
 			if_venomkingshield()
 		else:
@@ -280,7 +289,7 @@ func rush_damage():
 			else:
 				health -= 10
 				if_venomkingshield()
-		if doubledamage:
+		elif doubledamage:
 			health -= 40
 			if_venomkingshield()
 		else:
@@ -296,7 +305,7 @@ func rush_damage():
 			else:
 				health -= 20
 				if_venomkingshield()
-		if doubledamage:
+		elif doubledamage:
 			health -= 60
 			if_venomkingshield()
 		else:
@@ -312,7 +321,7 @@ func rush_damage():
 			else:
 				health -= 30
 				if_venomkingshield()
-		if doubledamage:
+		elif doubledamage:
 			health -= 80
 			if_venomkingshield()
 		else:
@@ -350,8 +359,11 @@ func _on_spells_silent_over() -> void:
 
 func if_venomkingshield():
 	if venomkingshield:
-		health += 10
-		venomkingshield = false
+		if health > 100:
+			venomkingshield = false
+		else:
+			health += 10
+			venomkingshield = false
 	else:
 		pass
 
@@ -369,3 +381,14 @@ func _on_spells_bribery_over() -> void:
 var statuseffect := false
 func _on_turns_gooberburnstatus() -> void:
 	statuseffect = true
+
+
+func _on_arena_3_start() -> void:
+	myturn = true
+
+
+func _on_menu_cease() -> void:
+	myturn = false
+
+func _on_menu_uncease() -> void:
+	myturn = true

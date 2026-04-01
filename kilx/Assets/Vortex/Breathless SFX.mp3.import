@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dc87x0din7nmh"
+path="res://.godot/imported/Breathless SFX.mp3-f72a8d7c5f20b24ca0f83c727d737f43.mp3str"
+
+[deps]
+
+source_file="res://Assets/Vortex/Breathless SFX.mp3"
+dest_files=["res://.godot/imported/Breathless SFX.mp3-f72a8d7c5f20b24ca0f83c727d737f43.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

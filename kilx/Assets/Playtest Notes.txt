@@ -3,42 +3,9 @@ Arena 1:
 - Lyx takes plus 10 damage
 - Levri's Rush does 10-30 damage
 
-Arena 2
-- Lyx's Giver takes 40
+Arena 2:
+- Lyx's Giver takes and gives 50
 
-Aid + Rush
+Arena 3:
+- Goon moves do 20 damage
 
-1:
-Lyx: 
-Levri: 
-2:
-Lyx: 
-Levri: 
-3:
-Lyx: 
-Levri: 
-4:
-Lyx: 
-Levri: 
-5:
-Lyx: 
-Levri: 
-
-
-Guard + Strike
-
-1:
-Lyx: 
-Levri: 
-2:
-Lyx: 
-Levri: 
-3:
-Lyx: 
-Levri: 
-4:
-Lyx: 
-Levri: 
-5:
-Lyx: 
-Levri: 

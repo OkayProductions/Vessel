@@ -18,6 +18,7 @@ func _on_venom_king_impulsivelyx() -> void:
 	await $VenomKingAttack.animation_finished
 	$"Impulsive (Lyx)".show()
 	$"Impulsive (Lyx)".play("default")
+	$ImpulsiveSfx.play()
 	
 	await $"Impulsive (Lyx)".animation_finished
 	$VenomKingAttack.stop()
@@ -33,6 +34,7 @@ func _on_venom_king_impulsivelevri() -> void:
 	await $VenomKingAttack.animation_finished
 	$"Impulsive (Levri)".show()
 	$"Impulsive (Levri)".play("default")
+	$ImpulsiveSfx.play()
 	
 	await $"Impulsive (Levri)".animation_finished
 	$VenomKingAttack.stop()
@@ -48,6 +50,7 @@ func _on_venom_king_calculatedlyx() -> void:
 	await $VenomKingAttack.animation_finished
 	$"Calculated (Lyx)".show()
 	$"Calculated (Lyx)".play("default")
+	$CalculatedSfx.play()
 	
 	await $"Calculated (Lyx)".animation_finished
 	$VenomKingAttack.stop()
@@ -63,6 +66,7 @@ func _on_venom_king_calculatedlevri() -> void:
 	await $VenomKingAttack.animation_finished
 	$"Calculated (Levri)".show()
 	$"Calculated (Levri)".play("default")
+	$CalculatedSfx.play()
 	
 	await $"Calculated (Levri)".animation_finished
 	$VenomKingAttack.stop()
@@ -78,6 +82,7 @@ func _on_venom_king_silent() -> void:
 	await $VenomKingAttack.animation_finished
 	$Silent.show()
 	$Silent.play("default")
+	$SilentSfx.play()
 	
 	await $Silent.animation_finished
 	$VenomKingAttack.stop()
@@ -93,6 +98,7 @@ func _on_venom_king_bribery() -> void:
 	await $VenomKingAttack.animation_finished
 	$Bribery.show()
 	$Bribery.play("default")
+	$BriberySfx.play()
 	
 	await $Bribery.animation_finished
 	$VenomKingAttack.stop()
@@ -108,6 +114,7 @@ func _on_turns_venomkingshieldoff() -> void:
 func _on_turns_levricalculatedstatus() -> void:
 	$"Calculated (Levri)".show()
 	$"Calculated (Levri)".play("default")
+	$CalculatedSfx.play()
 	await $"Calculated (Levri)".animation_finished
 	$"Calculated (Levri)".hide()
 	emit_signal("levricalculatedstatus_over")

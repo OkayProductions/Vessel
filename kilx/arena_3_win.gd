@@ -7,5 +7,9 @@ func _ready():
 	$Fadetoblack.play()
 	
 	await $Fadetoblack.animation_finished
+	
+	$AnimatedSprite2D.show()
+	$AnimatedSprite2D.play()
+	await $AnimatedSprite2D.animation_finished
 	if is_inside_tree():
-		get_tree().change_scene_to_file("res://arena_3.tscn")
+		get_tree().change_scene_to_file("res://arena_4.tscn")

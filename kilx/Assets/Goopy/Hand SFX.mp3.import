@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://i4yo7ku5v4xr"
+path="res://.godot/imported/Hand SFX.mp3-c3dda81111c7a7ab74f016ce5d737a4a.mp3str"
+
+[deps]
+
+source_file="res://Assets/Goopy/Hand SFX.mp3"
+dest_files=["res://.godot/imported/Hand SFX.mp3-c3dda81111c7a7ab74f016ce5d737a4a.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

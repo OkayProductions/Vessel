@@ -5,9 +5,7 @@ func _ready():
 	
 	await $Fadefromblack.animation_finished
 	$Fadefromblack.hide()
-	$DefeatLine2.play()
-	
-	await $DefeatLine2.finished
+	await $Lose.finished
 	$Fadetoblack.show()
 	$Fadetoblack.play()
 	

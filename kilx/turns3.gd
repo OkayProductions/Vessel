@@ -24,13 +24,20 @@ func _on_lyx() -> void:
 	$LyxTurn.hide()
 
 func _on_levri() -> void:
-	for i in range(1):
-		efficient_trait()
-		
+	efficient_trait()
+	
 	if efficienttrait:
-		emit_signal("lyx")
-		efficienttrait = false
-		efficienttraitdone = true
+		if lyxdead:
+			$LevriTurn.show()
+			$LevriTurn.play()
+			emit_signal("LevriTurn")
+			
+			await $LevriTurn.animation_finished
+			$LevriTurn.hide()
+		else:
+			emit_signal("lyx")
+			efficienttrait = false
+			efficienttraitdone = true
 	else:
 		$LevriTurn.show()
 		$LevriTurn.play()
@@ -70,24 +77,30 @@ func _on_levri_levriturnover() -> void:
 	$"Turn hesitate".start()
 	await $"Turn hesitate".timeout
 	if calculatedstatus >= 1 and calculatedstatus <= 1:
-		emit_signal("levricalculatedstatus")
-		calculatedstatus += 1
-	elif goopydead:
 		if venomkingdead:
-			emit_signal("goober")
+			if goopydead: # if Goopy is dead
+				if venomkingdead: # if Venomking is also dead
+					emit_signal("goober")
+					print("goober's turn because levri's ended")
+				else:# If just Goopy is dead
+					emit_signal("venomking")
+					print("venomking's turn because levri's ended")
+			else: #If Goopy is alive
+				emit_signal("goopy")
+				print("goopy's turn because levri's ended")
 		else:
-			emit_signal("venomking")
-		print("venomking's turn because levri's ended")
-	elif venomkingdead:
-		if goopydead:
+			emit_signal("levricalculatedstatus")
+			calculatedstatus += 1
+	elif goopydead: # if Goopy is dead
+		if venomkingdead: # if Venomking is also dead
 			emit_signal("goober")
 			print("goober's turn because levri's ended")
-		else:
-			emit_signal("goopy")
-			print("goopy's turn because levri's ended number 1")
-	else:
+		else:# If just Goopy is dead
+			emit_signal("venomking")
+			print("venomking's turn because levri's ended")
+	else: #If Goopy is alive
 		emit_signal("goopy")
-		print("goopy's turn because levri's ended number 2")
+		print("goopy's turn because levri's ended")
 
 var goopynotdone := true
 
@@ -98,32 +111,24 @@ func _on_goopy_goopyturnover() -> void:
 		emit_signal("goopyburnstatus")
 		goopyburn += 1
 		goopynotdone = false
-	else:
-		if venomkingdead:
-			if gooberdead:
-				pass
-				goopynotdone = true
-			else:
-				emit_signal("goober")
-				print("goober's turn because goopy's ended")
-				goopynotdone = true
-		elif gooberdead:
-			if lyxdead:
+	elif venomkingdead: #If venomking is dead
+		if gooberdead: # If Goober is also dead
+			if lyxdead: #If Lyx is also dead
 				emit_signal("levri")
 				turn_over()
 				goopynotdone = true
-			else:
+			else: # If Lyx is alive
 				emit_signal("lyx")
 				turn_over()
 				goopynotdone = true
-		elif lyxdead:
-			emit_signal("levri")
-			turn_over()
+		else: # If Goober isn't dead
+			emit_signal("goober")
+			print("goober's turn because goopy's ended")
 			goopynotdone = true
-		else:
-			emit_signal("venomking")
-			print("venomking's turn because goopy's turn is over")
-			goopynotdone = true
+	else: # If Venomking isn't dead
+		emit_signal("venomking")
+		print("venomking's turn because goopy's turn is over")
+		goopynotdone = true
 
 var venomkingnotdone := true
 
@@ -134,19 +139,19 @@ func _on_venom_king_venomkingturnover() -> void:
 		emit_signal("venomkingburnstatus")
 		venomkingburn += 1
 		venomkingnotdone = false
-	else:
-		if gooberdead:
-			emit_signal("lyx")
-			turn_over()
-			venomkingnotdone = true
-		elif lyxdead:
+	elif gooberdead: # If Goober is dead
+		if lyxdead: #If Lyx is also dead
 			emit_signal("levri")
 			turn_over()
 			venomkingnotdone = true
-		else:
-			emit_signal("goober")
-			print("goober's turn because venomking's ended")
+		else: # If Lyx isn't dead
+			emit_signal("lyx")
+			turn_over()
 			venomkingnotdone = true
+	else: # If Goober isn't dead
+		emit_signal("goober")
+		print("goober's turn because venomking's ended")
+		venomkingnotdone = true
 
 var goobernotdone := true
 
@@ -157,21 +162,29 @@ func _on_goober_gooberturnover() -> void:
 		emit_signal("gooberburnstatus")
 		gooberburn += 1
 		goobernotdone = false
+	elif lyxdead:
+		emit_signal("levri")
+		goobernotdone = true
+		turn_over()
 	else:
-		if lyxdead:
-			emit_signal("levri")
-			goobernotdone = true
-		else:
-			emit_signal("lyx")
-			goobernotdone = true
-	
-	turn_over()
+		emit_signal("lyx")
+		goobernotdone = true
+		turn_over()
 
 
 func _on_spells_royalorder_over() -> void:
 	royalorder = true
 	$"Turn hesitate".start()
 	await $"Turn hesitate".timeout
+	if lyxdead:
+		emit_signal("levri")
+	else:
+		emit_signal("lyx")
+	
+	turn_over()
+	royalorder = false
+
+func royal_order_burn_stats():
 	if calculatedstatus >= 1 and calculatedstatus <= 1:
 		emit_signal("levricalculatedstatus")
 		calculatedstatus += 1
@@ -193,13 +206,6 @@ func _on_spells_royalorder_over() -> void:
 		else:
 			emit_signal("gooberburnstatus")
 			gooberburn += 1
-	elif lyxdead:
-		emit_signal("levri")
-	else:
-		emit_signal("lyx")
-	
-	turn_over()
-	royalorder = false
 
 func turn_over():
 	if levriguardon:
@@ -348,11 +354,3 @@ func _on_spells_silent_over() -> void:
 	venomkingguardon = true
 	venomkingshieldduration = 0
 	venomkingshieldduration += 1
-
-
-func _process(_delta):
-	if Input.is_action_just_pressed("Reset"):
-		if lyxdead:
-			emit_signal("levri")
-		else:
-			emit_signal("lyx")

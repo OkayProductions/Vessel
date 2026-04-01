@@ -1,7 +1,7 @@
 extends Area2D
 
 var inside := false
-var myturn := true
+var myturn := false
 
 signal waityourturn
 signal youturn
@@ -176,8 +176,7 @@ func smoke_trait():
 		miss = true
 
 func _on_spells_strike_over() -> void:
-	for i in range(1):
-		smoke_trait()
+	smoke_trait()
 	if miss:
 		emit_signal("missed")
 		miss = false
@@ -191,8 +190,7 @@ func _on_spells_strike_over() -> void:
 signal ripmissed
 
 func _on_spells_rip_over() -> void:
-	for i in range(1):
-		smoke_trait()
+	smoke_trait()
 	if miss:
 		emit_signal("missed")
 		miss = false
@@ -278,3 +276,14 @@ func _on_spells_levri_guard_over() -> void:
 	levrishield = true
 func _on_turns_guardoff() -> void:
 	levrishield = false
+
+
+func _on_arena_1_start() -> void:
+	myturn = true
+
+
+func _on_menu_cease() -> void:
+	myturn = false
+
+func _on_menu_uncease() -> void:
+	myturn = true

@@ -18,6 +18,7 @@ func _on_timer_timeout() -> void:
 
 var clickone := false
 var clicktwo := false
+var clickthree := false
 
 func _process(_delta):
 	if clickone:
@@ -31,3 +32,11 @@ func _process(_delta):
 			clicktwo = false
 			$Label.hide()
 			$"Staff Pick Up".play("new_animation_1")
+			await $"Staff Pick Up".animation_finished
+			clickthree = true
+	if clickthree:
+		$Void.stop()
+		$Sprite2D.show()
+		if Input.is_action_pressed("Interact"):
+			if is_inside_tree():
+				get_tree().change_scene_to_file("res://quick_time_fight.tscn")

@@ -1,14 +1,10 @@
-[gd_scene load_steps=70 format=3 uid="uid://bbucmsbmi886y"]
+[gd_scene load_steps=74 format=3 uid="uid://bbucmsbmi886y"]
 
-[ext_resource type="Texture2D" uid="uid://dkasxc61mwpqj" path="res://Assets/Arena 4/The Blank Room_20260318171039.jpg" id="1_q66ax"]
 [ext_resource type="Script" uid="uid://cppwgfl1okay" path="res://arena_5.gd" id="1_runis"]
 [ext_resource type="Script" uid="uid://rw65m27x522n" path="res://lyx_limp.gd" id="2_56c8b"]
+[ext_resource type="Texture2D" uid="uid://f6e7wrnleeuv" path="res://Assets/Arena 4/The Blank Room_20260331024146.png" id="2_bnled"]
 [ext_resource type="Script" uid="uid://dcrcku205rgmk" path="res://floating_staff.gd" id="3_3ptuq"]
-[ext_resource type="Texture2D" uid="uid://tf26c1xmfk14" path="res://Assets/Arena 4/Lyx Limp_20260322114706.png" id="3_q0vwu"]
-[ext_resource type="Texture2D" uid="uid://bup15rn7vtvfk" path="res://Assets/Arena 4/Lyx Limp_20260322114709.png" id="4_37nue"]
-[ext_resource type="Texture2D" uid="uid://dac4wyor1vee1" path="res://Assets/Arena 4/Lyx Limp_20260322114711.png" id="5_i7loh"]
-[ext_resource type="Texture2D" uid="uid://b5i12sytr61nf" path="res://Assets/Arena 4/Lyx Limp_20260322114715.png" id="6_fvsve"]
-[ext_resource type="Texture2D" uid="uid://bbc14fabxl2tg" path="res://Assets/Arena 4/Lyx Limp_20260322114717.png" id="7_jrfyr"]
+[ext_resource type="Texture2D" uid="uid://brxjro6qujfwi" path="res://Assets/Arena 4/The Blank Room_20260331024114.png" id="3_fa68f"]
 [ext_resource type="Texture2D" uid="uid://tu3ewvnlu5n4" path="res://Assets/Arena 4/Floating Staff_20260318204212.png" id="8_vilbj"]
 [ext_resource type="Texture2D" uid="uid://v3h3c80gc0la" path="res://Assets/Arena 4/Floating Staff_20260318204215.png" id="9_runis"]
 [ext_resource type="Texture2D" uid="uid://b5dp6hy38ld20" path="res://Assets/Arena 4/Floating Staff_20260318204218.png" id="10_3ptuq"]
@@ -33,7 +29,6 @@
 [ext_resource type="Texture2D" uid="uid://xa2ooj5g2aoi" path="res://Assets/Arena 4/Staff Pick Up_20260322052856.jpg" id="25_bnled"]
 [ext_resource type="Texture2D" uid="uid://drf8g4d62507s" path="res://Assets/Arena 4/Staff Pick Up_20260322052858.jpg" id="26_fa68f"]
 [ext_resource type="AudioStream" uid="uid://38no58kvolwl" path="res://Assets/Arena 4/Void.mp3" id="26_vsf06"]
-[ext_resource type="AudioStream" uid="uid://lydo1j6e84sq" path="res://Assets/Arena 4/Footsteps.mp3" id="26_wu2e2"]
 [ext_resource type="Texture2D" uid="uid://bpk7n62epy1rf" path="res://Assets/Arena 4/Staff Pick Up_20260322052900.jpg" id="27_r3wj6"]
 [ext_resource type="Texture2D" uid="uid://dyeavn42kppym" path="res://Assets/Arena 4/Staff Pick Up_20260322052902.jpg" id="28_nd3ce"]
 [ext_resource type="Texture2D" uid="uid://c0wq68iphdyvh" path="res://Assets/Arena 4/Untitled819_20260322042515.png" id="28_stw5n"]
@@ -51,16 +46,25 @@
 [ext_resource type="Texture2D" uid="uid://bjpeinuvw6se3" path="res://Assets/Arena 4/Untitled819_20260322042529.png" id="34_kv1vg"]
 [ext_resource type="Texture2D" uid="uid://dschqlrseowb4" path="res://Assets/Arena 4/Untitled819_20260322042532.png" id="35_5ugq8"]
 [ext_resource type="FontFile" uid="uid://b0go2ne76k1ud" path="res://Assets/Misc/Font - Jex.ttf" id="35_gnhht"]
+[ext_resource type="Texture2D" uid="uid://bmgt0w1s1d0uu" path="res://Assets/Arena 4/Tutorial 3_20260330050206.jpg" id="35_rrmc6"]
 [ext_resource type="Texture2D" uid="uid://1ssiiklc2kky" path="res://Assets/Colours/Untitled790_20260307120229.png" id="36_igo01"]
 [ext_resource type="Texture2D" uid="uid://dfofm3w8dw1wa" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122408.png" id="37_ag2rt"]
 [ext_resource type="Texture2D" uid="uid://dcoxl6gy5jhp8" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122413.png" id="38_5g6w4"]
+[ext_resource type="Texture2D" uid="uid://b6m7ku8bu7jyi" path="res://Assets/Arena 4/Lyx Limp_20260331015436.png" id="39_efo11"]
 [ext_resource type="Texture2D" uid="uid://cyqjsnyeo62it" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122417.png" id="39_shh43"]
 [ext_resource type="Texture2D" uid="uid://bhqe80bkomq82" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122436.png" id="40_ihfdk"]
+[ext_resource type="Texture2D" uid="uid://bgumswha84g5p" path="res://Assets/Arena 4/Lyx Limp_20260331015439.png" id="40_tpurt"]
+[ext_resource type="Texture2D" uid="uid://bpaqp2av0x14q" path="res://Assets/Arena 4/Lyx Limp_20260331015442.png" id="41_bnled"]
 [ext_resource type="Texture2D" uid="uid://duu6s013fqwrc" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122439.png" id="41_muywc"]
 [ext_resource type="Texture2D" uid="uid://dxfqpf11t4b8g" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122442.png" id="42_cyl7f"]
+[ext_resource type="Texture2D" uid="uid://dyknv3uq0ngfe" path="res://Assets/Arena 4/Lyx Limp_20260331015445.png" id="42_fa68f"]
+[ext_resource type="AudioStream" uid="uid://dkxe58w147pce" path="res://Assets/Arena 4/Limping SFX.mp3" id="42_gnhht"]
+[ext_resource type="Texture2D" uid="uid://skur6or8vbcm" path="res://Assets/Arena 4/Lyx Limp_20260331015447.png" id="43_r3wj6"]
 [ext_resource type="Texture2D" uid="uid://cd4hbtoyy714n" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122446.png" id="43_vef12"]
 [ext_resource type="Texture2D" uid="uid://bimwewd5jmxq7" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122451.png" id="44_mfko8"]
 [ext_resource type="Texture2D" uid="uid://dagvkj3e7hlmw" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122455.png" id="45_07y48"]
+[ext_resource type="Texture2D" uid="uid://bsxlexw5d5c30" path="res://Assets/Arena 4/Lyx Fall_20260331022259.png" id="51_tpurt"]
+[ext_resource type="Texture2D" uid="uid://dmd4qpoun4bvr" path="res://Assets/Arena 4/Lyx Fall_20260331022326.png" id="54_bnled"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_uatvx"]
 animations = [{
@@ -176,7 +180,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("33_1a664")
 }, {
-"duration": 1.0,
+"duration": 15.0,
 "texture": ExtResource("34_bw0qa")
 }],
 "loop": false,
@@ -189,23 +193,23 @@ font = ExtResource("35_gnhht")
 font_size = 100
 font_color = Color(0, 0, 0, 1)
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_nmuni"]
+[sub_resource type="SpriteFrames" id="SpriteFrames_rrmc6"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("3_q0vwu")
+"texture": ExtResource("39_efo11")
 }, {
 "duration": 1.0,
-"texture": ExtResource("4_37nue")
+"texture": ExtResource("40_tpurt")
 }, {
 "duration": 1.0,
-"texture": ExtResource("5_i7loh")
+"texture": ExtResource("41_bnled")
 }, {
 "duration": 1.0,
-"texture": ExtResource("6_fvsve")
+"texture": ExtResource("42_fa68f")
 }, {
 "duration": 1.0,
-"texture": ExtResource("7_jrfyr")
+"texture": ExtResource("43_r3wj6")
 }],
 "loop": true,
 "name": &"default",
@@ -213,7 +217,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("7_jrfyr")
+"texture": ExtResource("43_r3wj6")
 }],
 "loop": true,
 "name": &"idle",
@@ -241,7 +245,19 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("32_uatvx")
 }, {
-"duration": 5.0,
+"duration": 7.0,
+"texture": ExtResource("33_pgdtp")
+}, {
+"duration": 22.0,
+"texture": ExtResource("33_pgdtp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_pgdtp")
+}, {
+"duration": 2.0,
+"texture": ExtResource("51_tpurt")
+}, {
+"duration": 2.0,
 "texture": ExtResource("33_pgdtp")
 }, {
 "duration": 1.0,
@@ -296,8 +312,16 @@ animations = [{
 [node name="Arena 5" type="Node2D"]
 script = ExtResource("1_runis")
 
+[node name="Parallax2D" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.9, 0.9)
+
+[node name="TheBlankRoom20260331024146" type="Sprite2D" parent="Parallax2D"]
+texture = ExtResource("2_bnled")
+centered = false
+metadata/_edit_lock_ = true
+
 [node name="Sprite2D" type="Sprite2D" parent="."]
-texture = ExtResource("1_q66ax")
+texture = ExtResource("3_fa68f")
 centered = false
 metadata/_edit_lock_ = true
 
@@ -318,8 +342,14 @@ visible = false
 z_index = 10
 position = Vector2(2000, 0)
 sprite_frames = SubResource("SpriteFrames_aa2jh")
-animation = &"new_animation"
+animation = &"new_animation_1"
 centered = false
+
+[node name="Sprite2D" type="Sprite2D" parent="Floating Staff"]
+visible = false
+z_index = 10
+position = Vector2(3000, 562)
+texture = ExtResource("35_rrmc6")
 
 [node name="Label" type="Label" parent="Floating Staff"]
 visible = false
@@ -334,6 +364,11 @@ label_settings = SubResource("LabelSettings_rrmc6")
 [node name="Timer" type="Timer" parent="Floating Staff"]
 one_shot = true
 
+[node name="Void" type="AudioStreamPlayer" parent="Floating Staff"]
+stream = ExtResource("26_vsf06")
+autoplay = true
+parameters/looping = true
+
 [node name="LyxLimp" type="CharacterBody2D" parent="."]
 visible = false
 position = Vector2(501, 773)
@@ -343,9 +378,8 @@ floor_constant_speed = true
 script = ExtResource("2_56c8b")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="LyxLimp"]
-sprite_frames = SubResource("SpriteFrames_nmuni")
+sprite_frames = SubResource("SpriteFrames_rrmc6")
 animation = &"idle"
-metadata/_edit_lock_ = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="LyxLimp"]
 position = Vector2(-25, 45)
@@ -362,20 +396,23 @@ limit_bottom = 0
 drag_horizontal_enabled = true
 
 [node name="Footsteps" type="AudioStreamPlayer" parent="LyxLimp"]
-stream = ExtResource("26_wu2e2")
-volume_db = -5.0
-pitch_scale = 0.7
-parameters/looping = true
-
-[node name="Void" type="AudioStreamPlayer" parent="."]
-stream = ExtResource("26_vsf06")
-autoplay = true
+stream = ExtResource("42_gnhht")
+volume_db = -7.0
 parameters/looping = true
 
 [node name="Transition" type="AnimatedSprite2D" parent="."]
 position = Vector2(364, 778)
 scale = Vector2(0.365, 0.365)
 sprite_frames = SubResource("SpriteFrames_3kcga")
+metadata/_edit_lock_ = true
+
+[node name="NotAgain" type="Sprite2D" parent="."]
+visible = false
+self_modulate = Color(1, 1, 1, 0.380392)
+position = Vector2(-17, 451)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("54_bnled")
+centered = false
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
 sprite_frames = SubResource("SpriteFrames_fjbug")
@@ -386,3 +423,4 @@ metadata/_edit_lock_ = true
 [connection signal="body_entered" from="Floating Staff" to="Floating Staff" method="_on_body_entered"]
 [connection signal="lyxdone" from="Floating Staff" to="LyxLimp" method="_on_floating_staff_lyxdone"]
 [connection signal="timeout" from="Floating Staff/Timer" to="Floating Staff" method="_on_timer_timeout"]
+[connection signal="frame_changed" from="Transition" to="." method="_on_transition_frame_changed"]

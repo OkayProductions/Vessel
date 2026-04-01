@@ -85,6 +85,7 @@ func _process(_delta):
 		await $LevriAttack.animation_finished
 		$RushZap.show()
 		$RushZap.play("default")
+		$RushSfx.play()
 		
 		await $RushZap.animation_finished
 		$LevriAttack.stop()
@@ -99,6 +100,7 @@ func _process(_delta):
 		await $LevriAttack.animation_finished
 		$RushVortex.show()
 		$RushVortex.play("default")
+		$RushSfx.play()
 		
 		await $RushVortex.animation_finished
 		$LevriAttack.stop()
@@ -112,6 +114,7 @@ func _on_royal_order_royalorder() -> void:
 	await $LevriAttack.animation_finished
 	$"Royal Order".show()
 	$"Royal Order".play("default")
+	$RoyalOrderSfx.play()
 	
 	await $"Royal Order".animation_finished
 	$LevriAttack.stop()

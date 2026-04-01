@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://srvt2j0cftfv"
+path="res://.godot/imported/Bribery SFX.mp3-69fb1fc7d544c1178cab37f412ffc0de.mp3str"
+
+[deps]
+
+source_file="res://Assets/VenomKing/Bribery SFX.mp3"
+dest_files=["res://.godot/imported/Bribery SFX.mp3-69fb1fc7d544c1178cab37f412ffc0de.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,75 @@
+[gd_scene load_steps=12 format=3 uid="uid://c8bqcal3dxo1d"]
+
+[ext_resource type="Script" uid="uid://cqjh8p2xyg1or" path="res://extrass.gd" id="1_c1akh"]
+[ext_resource type="Texture2D" uid="uid://cam33vdtq4h5j" path="res://Assets/yay/Menu_20260320230103.jpg" id="2_w10vy"]
+[ext_resource type="Texture2D" uid="uid://gea0t25gxjb0" path="res://Assets/Colours/Untitled790_20260307120219.png" id="3_ue32i"]
+[ext_resource type="FontFile" uid="uid://b0go2ne76k1ud" path="res://Assets/Misc/Font - Jex.ttf" id="4_67wr5"]
+[ext_resource type="Texture2D" uid="uid://8d8rbiulc3hp" path="res://Assets/yay/Death Screen 1.jpg" id="5_4h0m2"]
+[ext_resource type="Texture2D" uid="uid://dg6i4bta45pkc" path="res://Assets/yay/Loading Screen.png" id="6_0odbs"]
+[ext_resource type="Texture2D" uid="uid://cpluk6qq7sg20" path="res://Assets/yay/Logo_20260322122818.png" id="7_vl32w"]
+[ext_resource type="Texture2D" uid="uid://64nysy0qfpbl" path="res://Assets/yay/Memories BG 1_20260329153921.png" id="8_7u0a0"]
+[ext_resource type="Texture2D" uid="uid://ygxausc871q0" path="res://Assets/yay/Memories BG 2_20260329165707.jpg" id="9_cgilj"]
+[ext_resource type="Texture2D" uid="uid://hv7l7n5lj4uf" path="res://Assets/yay/Memories_20260329175534.jpg" id="10_ks74d"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_7141e"]
+font = ExtResource("4_67wr5")
+font_size = 100
+outline_size = 10
+outline_color = Color(0, 0, 0, 1)
+
+[node name="Extras" type="Node2D"]
+script = ExtResource("1_c1akh")
+
+[node name="Menu20260320230104" type="Sprite2D" parent="."]
+texture = ExtResource("2_w10vy")
+centered = false
+
+[node name="Untitled79020260307120219" type="Sprite2D" parent="."]
+texture = ExtResource("3_ue32i")
+centered = false
+
+[node name="Wield" type="Label" parent="."]
+offset_left = 649.0
+offset_top = 88.0
+offset_right = 1953.0
+offset_bottom = 319.0
+text = "Bruh I'm so dead but here's 
+some art! Press escape to
+return to the menu."
+label_settings = SubResource("LabelSettings_7141e")
+horizontal_alignment = 1
+
+[node name="DeathScreen1" type="Sprite2D" parent="."]
+position = Vector2(342, 192)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("5_4h0m2")
+
+[node name="LoadingScreen" type="Sprite2D" parent="."]
+position = Vector2(978, 565)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("6_0odbs")
+
+[node name="Logo20260322122818" type="Sprite2D" parent="."]
+position = Vector2(1618, 559)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("7_vl32w")
+
+[node name="MemoriesBg120260329153921" type="Sprite2D" parent="."]
+position = Vector2(342, 562)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("8_7u0a0")
+
+[node name="MemoriesBg220260329165707" type="Sprite2D" parent="."]
+position = Vector2(986, 931)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("9_cgilj")
+
+[node name="Memories20260329175534" type="Sprite2D" parent="."]
+position = Vector2(1621, 929)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("10_ks74d")
+
+[node name="Menu20260320230103" type="Sprite2D" parent="."]
+position = Vector2(331, 926)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("2_w10vy")

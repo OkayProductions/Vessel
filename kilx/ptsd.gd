@@ -1,6 +1,6 @@
 extends Area2D
 
-var myturn := true
+var myturn := false
 var death := 0
 
 signal waityourturn
@@ -241,6 +241,9 @@ func roll_for_moves_zap():
 		if vortexdead:
 			print("undecided")
 			roll_for_moves_zap()
+		elif zapalreadyusedshield:
+			zapalreadyusedshield = false
+			roll_for_moves_zap()
 		else:
 			print("static")
 			emit_signal("zapstatic")
@@ -255,7 +258,7 @@ func roll_for_moves_zap():
 			print("undecided")
 			roll_for_moves_zap()
 
-
+var zapalreadyusedshield := false
 func _on_spells_shocklyx_over() -> void:
 	emit_signal("zapturnover")
 func _on_spells_shocklevri_over() -> void:
@@ -263,6 +266,7 @@ func _on_spells_shocklevri_over() -> void:
 func _on_spells_static_over() -> void:
 	emit_signal("zapturnover")
 	zapshield = true
+	zapalreadyusedshield = true
 func _on_spells_revivezap_over() -> void:
 	emit_signal("zapturnover")
 	roll_for_vortex_health()
@@ -271,30 +275,30 @@ func roll_for_vortex_health():
 	var random_float = randf()
 	
 	if random_float < 0.33:
-		if vortexhealth > 100:
+		if vortexhealth == 100:
 			pass
 		else:
 			vortexhealth += 10
 			print(vortexhealth)
 	elif random_float < 0.66:
-		if vortexhealth > 100:
+		if vortexhealth == 100:
 			pass
-		elif vortexhealth > 90:
+		elif vortexhealth == 90:
 			vortexhealth += 10
 			print(vortexhealth)
 		else:
 			vortexhealth += 20
 			print(vortexhealth)
 	else:
-		if vortexhealth > 100:
+		if vortexhealth == 100:
 			pass
-		if vortexhealth > 90:
+		if vortexhealth == 90:
 			vortexhealth += 10
 			print(vortexhealth)
-		elif vortexhealth > 80:
+		elif vortexhealth == 80:
 			vortexhealth += 20
 			print(vortexhealth)
-		elif vortexhealth > 70:
+		elif vortexhealth == 70:
 			vortexhealth += 30
 			print(vortexhealth)
 
@@ -305,8 +309,7 @@ signal incorporeal
 signal vortexrevive
 
 func _on_turns_vortex_turn() -> void:
-	for i in range(1):
-		roll_for_moves_vortex()
+	roll_for_moves_vortex()
 
 func roll_for_moves_vortex():
 	var random_float = randf()
@@ -325,6 +328,9 @@ func roll_for_moves_vortex():
 		if zapdead:
 			print("undecided")
 			roll_for_moves_vortex()
+		elif vortexalreadyusedshield:
+			vortexalreadyusedshield = false
+			roll_for_moves_vortex()
 		else:
 			print("incorporeal")
 			emit_signal("incorporeal")
@@ -339,16 +345,17 @@ func roll_for_moves_vortex():
 			print("undecided")
 			roll_for_moves_vortex()
 
-
+var vortexalreadyusedshield := false
 func _on_spells_breathlesslyx_over() -> void:
 	emit_signal("vortexturnover")
 func _on_spells_breathlesslevri_over() -> void:
 	emit_signal("vortexturnover")
 func _on_spells_incorporeal_over() -> void:
+	vortexalreadyusedshield = true
 	$VortexIdle.set_modulate("ffffffc8")
 	$Timer.start()
 func _on_timer_timeout():
-	$VortexIdle.set_modulate("ffffffaf")
+	$VortexIdle.set_modulate("ffffff61")
 	vortexshield = true
 	emit_signal("vortexturnover")
 func _on_spells_revivevortex_over() -> void:
@@ -360,30 +367,30 @@ func roll_for_zap_health():
 	var random_float = randf()
 	
 	if random_float < 0.33:
-		if zaphealth > 100:
+		if zaphealth == 100:
 			pass
 		else:
 			zaphealth += 10
 			print(zaphealth)
 	elif random_float < 0.66:
-		if zaphealth > 100:
+		if zaphealth == 100:
 			pass
-		elif zaphealth > 90:
+		elif zaphealth == 90:
 			zaphealth += 10
 			print(zaphealth)
 		else:
 			zaphealth += 20
 			print(zaphealth)
 	else:
-		if zaphealth > 100:
+		if zaphealth == 100:
 			pass
-		if zaphealth > 90:
+		if zaphealth == 90:
 			zaphealth += 10
 			print(zaphealth)
-		elif zaphealth > 80:
+		elif zaphealth == 80:
 			zaphealth += 20
 			print(zaphealth)
-		elif zaphealth > 70:
+		elif zaphealth == 70:
 			zaphealth += 30
 			print(zaphealth)
 
@@ -456,7 +463,7 @@ func _on_spells_ripvortex_over() -> void:
 func _on_spells_burnstatusoverzap() -> void:
 	if lyxdead:
 		return
-	if zapshield:
+	elif zapshield:
 		zapshield = false
 		emit_signal("zapshielddown")
 		return
@@ -466,9 +473,10 @@ func _on_spells_burnstatusoverzap() -> void:
 func _on_spells_burnstatusovervortex() -> void:
 	if lyxdead:
 		return
-	if vortexshield:
+	elif vortexshield:
 		vortexshield = false
 		emit_signal("vortexshielddown")
+		emit_signal("vortexturnover")
 		return
 	else:
 		vortexhealth -= 10
@@ -482,8 +490,7 @@ func _on_spells_rushzap_over() -> void:
 		emit_signal("zapshielddown")
 		return
 	else:
-		for i in range(1):
-			rushzap_damage()
+		rushzap_damage()
 func _on_spells_rushvortex_over() -> void:
 	if lyxdead:
 		return
@@ -492,8 +499,7 @@ func _on_spells_rushvortex_over() -> void:
 		emit_signal("vortexshielddown")
 		return
 	else:
-		for i in range(1):
-			rushvortex_damage()
+		rushvortex_damage()
 
 func rushzap_damage():
 	if lyxdead:
@@ -610,3 +616,14 @@ func _on_lyx_lyxdead() -> void:
 		print(zaphealth)
 		vortexhealth -= 40
 		print(vortexhealth)
+
+
+func _on_arena_2_start() -> void:
+	myturn = true
+
+
+func _on_menu_cease() -> void:
+	myturn = false
+
+func _on_menu_uncease() -> void:
+	myturn = true

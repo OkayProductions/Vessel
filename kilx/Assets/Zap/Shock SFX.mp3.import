@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://5ige5wswqfyn"
+path="res://.godot/imported/Shock SFX.mp3-c55c4896273a453b80b621236df5ae50.mp3str"
+
+[deps]
+
+source_file="res://Assets/Zap/Shock SFX.mp3"
+dest_files=["res://.godot/imported/Shock SFX.mp3-c55c4896273a453b80b621236df5ae50.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

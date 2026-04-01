@@ -1,0 +1,709 @@
+[gd_scene load_steps=121 format=3 uid="uid://d31qg7qrhtsyi"]
+
+[ext_resource type="Texture2D" uid="uid://ch00owptxpbkc" path="res://Assets/Arena 4/Quick Time Fight_20260328211954.jpg" id="1_tddoj"]
+[ext_resource type="Script" uid="uid://dqnlagmhmp2am" path="res://quick_time_fight.gd" id="1_ybld1"]
+[ext_resource type="Texture2D" uid="uid://dqxed8m6evdur" path="res://Assets/Arena 4/Quick Time Fight_20260328211957.jpg" id="2_r0d0g"]
+[ext_resource type="Texture2D" uid="uid://cjnib384bnn8" path="res://Assets/Arena 4/Quick Time Fight_20260328211959.jpg" id="3_j0jou"]
+[ext_resource type="Texture2D" uid="uid://7k1wv20m8k8a" path="res://Assets/Arena 4/Quick Time Fight_20260328212001.jpg" id="4_qmpui"]
+[ext_resource type="Texture2D" uid="uid://cohyxud8kn4tx" path="res://Assets/Arena 4/Quick Time Fight_20260328212003.jpg" id="5_wuh8g"]
+[ext_resource type="Texture2D" uid="uid://0pfcictfq4iv" path="res://Assets/Arena 4/Quick Time Fight_20260328212006.jpg" id="6_ybld1"]
+[ext_resource type="Texture2D" uid="uid://cln27hsfs4ahy" path="res://Assets/Arena 4/Quick Time Fight_20260328212008.jpg" id="7_r6xis"]
+[ext_resource type="Texture2D" uid="uid://d33yhujds4sh2" path="res://Assets/Arena 4/Quick Time Fight_20260328212011.jpg" id="8_18b0t"]
+[ext_resource type="Texture2D" uid="uid://cg7t65nxgy4cs" path="res://Assets/Arena 4/Quick Time Fight_20260328212013.jpg" id="9_ujdvw"]
+[ext_resource type="Texture2D" uid="uid://cr30rgifdpcvn" path="res://Assets/Arena 4/Quick Time Fight_20260328212015.jpg" id="10_bgor3"]
+[ext_resource type="Texture2D" uid="uid://ix6lcqa8nyn3" path="res://Assets/Arena 4/Quick Time Fight_20260328212640.jpg" id="11_hs2a6"]
+[ext_resource type="Texture2D" uid="uid://c28yrw4vyj1qx" path="res://Assets/Arena 4/Quick Time Fight_20260328212643.jpg" id="12_81wti"]
+[ext_resource type="Texture2D" uid="uid://cheje1me2ja2v" path="res://Assets/Arena 4/Quick Time Fight_20260328212645.jpg" id="13_iluur"]
+[ext_resource type="Texture2D" uid="uid://6hqjvi0kcwmf" path="res://Assets/Arena 4/Quick Time Fight_20260328212648.jpg" id="14_10xo4"]
+[ext_resource type="Texture2D" uid="uid://cxstxfc82ty2a" path="res://Assets/Arena 4/Quick Time Fight_20260328212650.jpg" id="15_jworq"]
+[ext_resource type="Texture2D" uid="uid://bn6lkujktqych" path="res://Assets/Arena 4/Quick Time Fight_20260328212653.jpg" id="16_s668f"]
+[ext_resource type="Texture2D" uid="uid://c140hxh3e7ehg" path="res://Assets/Arena 4/Quick Time Fight_20260328212655.jpg" id="17_qaxo1"]
+[ext_resource type="Texture2D" uid="uid://cjfvd68r0501r" path="res://Assets/Arena 4/Quick Time Fight_20260328212657.jpg" id="18_7slg4"]
+[ext_resource type="Texture2D" uid="uid://rhby22ke3tln" path="res://Assets/Arena 4/Quick Time Fight_20260328212700.jpg" id="19_c1poa"]
+[ext_resource type="Texture2D" uid="uid://d2fatyojm2wcl" path="res://Assets/Arena 4/Quick Time Fight_20260328212702.jpg" id="20_3rlcc"]
+[ext_resource type="Texture2D" uid="uid://3ghrter6rfyc" path="res://Assets/Arena 4/Quick Time Fight_20260328212704.jpg" id="21_wekhm"]
+[ext_resource type="Texture2D" uid="uid://cvcrmmdkscsk1" path="res://Assets/Arena 4/Quick Time Fight_20260328212706.jpg" id="22_qajfj"]
+[ext_resource type="Texture2D" uid="uid://djyhjj1fc7y0" path="res://Assets/Arena 4/Quick Time Fight_20260328212017.jpg" id="23_n8iwm"]
+[ext_resource type="Texture2D" uid="uid://d07o17vijo2f1" path="res://Assets/Arena 4/Quick Time Fight_20260328212020.jpg" id="24_qwd5r"]
+[ext_resource type="Texture2D" uid="uid://cf7x87trbkym2" path="res://Assets/Arena 4/Quick Time Fight_20260328212023.jpg" id="25_jkdqq"]
+[ext_resource type="Texture2D" uid="uid://cyui6yr7m4whm" path="res://Assets/Arena 4/Quick Time Fight_20260328212026.jpg" id="26_2a8t2"]
+[ext_resource type="Texture2D" uid="uid://bo4facem5b7tb" path="res://Assets/Arena 4/Quick Time Fight_20260328212029.jpg" id="27_iq5si"]
+[ext_resource type="Texture2D" uid="uid://c50fvb8f7mx32" path="res://Assets/Arena 4/Quick Time Fight_20260328212031.jpg" id="28_3wwng"]
+[ext_resource type="Texture2D" uid="uid://borwek28i24sx" path="res://Assets/Arena 4/Quick Time Fight_20260328212034.jpg" id="29_3aj6n"]
+[ext_resource type="Texture2D" uid="uid://djchmf73ucusp" path="res://Assets/Arena 4/Quick Time Fight_20260328212036.jpg" id="30_iwvjb"]
+[ext_resource type="Texture2D" uid="uid://y6k6udpwhodq" path="res://Assets/Arena 4/Quick Time Fight_20260328212039.jpg" id="31_e5fcw"]
+[ext_resource type="Texture2D" uid="uid://dansswe4kmyjp" path="res://Assets/Arena 4/Quick Time Fight_20260328212042.jpg" id="32_qgadu"]
+[ext_resource type="Texture2D" uid="uid://b7afe2w54if3l" path="res://Assets/Arena 4/Quick Time Fight_20260328212045.jpg" id="33_33uf1"]
+[ext_resource type="Texture2D" uid="uid://ck4xahfvc0saa" path="res://Assets/Arena 4/Quick Time Fight_20260328212048.jpg" id="34_f6er7"]
+[ext_resource type="Texture2D" uid="uid://by0u33qib1mj" path="res://Assets/Arena 4/Quick Time Fight_20260328212051.jpg" id="35_ehnll"]
+[ext_resource type="Texture2D" uid="uid://ct5ahwjkull6r" path="res://Assets/Arena 4/Quick Time Fight_20260328212053.jpg" id="36_6a4pe"]
+[ext_resource type="Texture2D" uid="uid://cpos6323heiv2" path="res://Assets/Arena 4/Quick Time Fight_20260328212056.jpg" id="37_sweki"]
+[ext_resource type="Texture2D" uid="uid://bsp0okno2wm0t" path="res://Assets/Arena 4/Quick Time Fight_20260328212058.jpg" id="38_cyq5e"]
+[ext_resource type="Texture2D" uid="uid://c4ixuuaex6ysm" path="res://Assets/Arena 4/Quick Time Fight_20260328212100.jpg" id="39_3gjtl"]
+[ext_resource type="Texture2D" uid="uid://dhkscdv8isljg" path="res://Assets/Arena 4/Quick Time Fight_20260328212103.jpg" id="40_a0xvy"]
+[ext_resource type="Texture2D" uid="uid://xkos1ws2drl8" path="res://Assets/Arena 4/Quick Time Fight_20260328212105.jpg" id="41_il6ns"]
+[ext_resource type="Texture2D" uid="uid://drsfs6dn56g4g" path="res://Assets/Arena 4/Quick Time Fight_20260328212107.jpg" id="42_4d22w"]
+[ext_resource type="Texture2D" uid="uid://cq42wqwbmu7if" path="res://Assets/Arena 4/Quick Time Fight_20260328212110.jpg" id="43_vifts"]
+[ext_resource type="Texture2D" uid="uid://b0qrl457qrhi3" path="res://Assets/Arena 4/Quick Time Fight_20260328212112.jpg" id="44_f81i3"]
+[ext_resource type="Texture2D" uid="uid://d2wrwk1jotv3m" path="res://Assets/Arena 4/Quick Time Fight_20260328212115.jpg" id="45_nnf3e"]
+[ext_resource type="Texture2D" uid="uid://u4emtjj51ls4" path="res://Assets/Arena 4/Quick Time Fight_20260328212118.jpg" id="46_a7m4o"]
+[ext_resource type="Texture2D" uid="uid://d3vohp7c63mub" path="res://Assets/Arena 4/Quick Time Fight_20260328212120.jpg" id="47_smdon"]
+[ext_resource type="Texture2D" uid="uid://b26f4tx4hhur4" path="res://Assets/Arena 4/Quick Time Fight_20260328212122.jpg" id="48_qjeec"]
+[ext_resource type="Texture2D" uid="uid://blqh7gv4ubnd7" path="res://Assets/Arena 4/Quick Time Fight_20260328212125.jpg" id="49_ukf8p"]
+[ext_resource type="Texture2D" uid="uid://bt1c51yc6vj0j" path="res://Assets/Arena 4/Quick Time Fight_20260328212127.jpg" id="50_l8y7t"]
+[ext_resource type="Texture2D" uid="uid://bu45ln04lxsen" path="res://Assets/Arena 4/Quick Time Fight_20260328212130.jpg" id="51_dvaxr"]
+[ext_resource type="Texture2D" uid="uid://8ebhrdxxjihd" path="res://Assets/Arena 4/Quick Time Fight_20260328212132.jpg" id="52_7k3a5"]
+[ext_resource type="Texture2D" uid="uid://b66mhjnh1qgly" path="res://Assets/Arena 4/Quick Time Fight_20260328212134.jpg" id="53_t3f6t"]
+[ext_resource type="Texture2D" uid="uid://0qdi434l5dw2" path="res://Assets/Arena 4/Quick Time Fight_20260328212136.jpg" id="54_leye3"]
+[ext_resource type="Texture2D" uid="uid://5v0y616s61p7" path="res://Assets/Arena 4/Quick Time Fight_20260328212139.jpg" id="55_bojdl"]
+[ext_resource type="Texture2D" uid="uid://bghmqk7fhes0y" path="res://Assets/Arena 4/Quick Time Fight_20260328212142.jpg" id="56_rokq6"]
+[ext_resource type="Texture2D" uid="uid://b01ynxhxexauo" path="res://Assets/Arena 4/Quick Time Fight_20260328212144.jpg" id="57_kq0ck"]
+[ext_resource type="Texture2D" uid="uid://djwnqd8jvj1kr" path="res://Assets/Arena 4/Quick Time Fight_20260328212146.jpg" id="58_wj61i"]
+[ext_resource type="Texture2D" uid="uid://ba8of7hs5osbn" path="res://Assets/Arena 4/Quick Time Fight_20260328212148.jpg" id="59_jm2cd"]
+[ext_resource type="Texture2D" uid="uid://bdnxnhdskdf" path="res://Assets/Arena 4/Quick Time Fight_20260328212150.jpg" id="60_hns2y"]
+[ext_resource type="Texture2D" uid="uid://buqjnoo83lwtb" path="res://Assets/Arena 4/Quick Time Fight_20260328212152.jpg" id="61_tupes"]
+[ext_resource type="Texture2D" uid="uid://imlvfyll5rfe" path="res://Assets/Arena 4/Quick Time Fight_20260328212155.jpg" id="62_cd2jh"]
+[ext_resource type="Texture2D" uid="uid://cwj6stc4ew7wl" path="res://Assets/Arena 4/Quick Time Fight_20260328212158.jpg" id="63_h87vp"]
+[ext_resource type="Texture2D" uid="uid://d0qy3g0o5jg17" path="res://Assets/Arena 4/Quick Time Fight_20260328212200.jpg" id="64_nj1jp"]
+[ext_resource type="Texture2D" uid="uid://dchcx8q8bql4l" path="res://Assets/Arena 4/Quick Time Fight_20260328212202.jpg" id="65_k2vl0"]
+[ext_resource type="Texture2D" uid="uid://dcl0i28ektpki" path="res://Assets/Arena 4/Quick Time Fight_20260328212204.jpg" id="66_a10c4"]
+[ext_resource type="Texture2D" uid="uid://csm6be45y6q0r" path="res://Assets/Arena 4/Quick Time Fight_20260328212207.jpg" id="67_rumdi"]
+[ext_resource type="Texture2D" uid="uid://x50ta188hnmu" path="res://Assets/Arena 4/Quick Time Fight_20260328212209.jpg" id="68_uqd2u"]
+[ext_resource type="Texture2D" uid="uid://cvloa3nkjv1tc" path="res://Assets/Arena 4/Quick Time Fight_20260328212211.jpg" id="69_i36ga"]
+[ext_resource type="Texture2D" uid="uid://cevajodj1k5j" path="res://Assets/Arena 4/Quick Time Fight_20260328212213.jpg" id="70_1jpio"]
+[ext_resource type="Texture2D" uid="uid://dbwu3nhiik42h" path="res://Assets/Arena 4/Quick Time Fight_20260328212217.jpg" id="71_tpae8"]
+[ext_resource type="Texture2D" uid="uid://2cw7uoptpyxe" path="res://Assets/Arena 4/Quick Time Fight_20260328212543.jpg" id="72_2dmg1"]
+[ext_resource type="Texture2D" uid="uid://deu2ivhjd344b" path="res://Assets/Arena 4/Quick Time Fight_20260328212547.jpg" id="73_bhe80"]
+[ext_resource type="Texture2D" uid="uid://by5xvqvp5dm0h" path="res://Assets/Arena 4/Quick Time Fight_20260328212549.jpg" id="74_8mctb"]
+[ext_resource type="Texture2D" uid="uid://b5jwsg484dkaj" path="res://Assets/Arena 4/Quick Time Fight_20260328212552.jpg" id="75_bgfbs"]
+[ext_resource type="Texture2D" uid="uid://dhsq7owjgkucp" path="res://Assets/Arena 4/Quick Time Fight_20260328212554.jpg" id="76_m5x1l"]
+[ext_resource type="Texture2D" uid="uid://cptanifcbhgcc" path="res://Assets/Arena 4/Quick Time Fight_20260328212556.jpg" id="77_irbnq"]
+[ext_resource type="Texture2D" uid="uid://da1tc8qhtqrwg" path="res://Assets/Arena 4/Quick Time Fight_20260328212558.jpg" id="78_4xotn"]
+[ext_resource type="Texture2D" uid="uid://6t4maa8j3dgk" path="res://Assets/Arena 4/Quick Time Fight_20260328212600.jpg" id="79_ui85n"]
+[ext_resource type="Texture2D" uid="uid://brtouga7h4533" path="res://Assets/Arena 4/Quick Time Fight_20260328212602.jpg" id="80_mghtn"]
+[ext_resource type="Texture2D" uid="uid://dd3w2ad2hg4jn" path="res://Assets/Arena 4/Quick Time Fight_20260328212604.jpg" id="81_mqf1h"]
+[ext_resource type="Texture2D" uid="uid://de5qu0438hyhx" path="res://Assets/Arena 4/Quick Time Fight_20260328212607.jpg" id="82_i1csb"]
+[ext_resource type="Texture2D" uid="uid://c3vpmkpxquyk2" path="res://Assets/Arena 4/Quick Time Fight_20260328212609.jpg" id="83_nvi21"]
+[ext_resource type="Texture2D" uid="uid://bbnn84ylksn1b" path="res://Assets/Arena 4/Quick Time Fight_20260328212611.jpg" id="84_mmimt"]
+[ext_resource type="Texture2D" uid="uid://c0pt80axtd41s" path="res://Assets/Arena 4/Quick Time Fight_20260328212613.jpg" id="85_cgtnp"]
+[ext_resource type="Texture2D" uid="uid://b3cs8edt7vhev" path="res://Assets/Arena 4/Quick Time Fight_20260328212616.jpg" id="86_iqs4f"]
+[ext_resource type="Texture2D" uid="uid://daekak54ho4io" path="res://Assets/Arena 4/Quick Time Fight_20260328212618.jpg" id="87_xn3vf"]
+[ext_resource type="Texture2D" uid="uid://b6v6bsamj020o" path="res://Assets/Arena 4/Quick Time Fight_20260328212621.jpg" id="88_ngu88"]
+[ext_resource type="Texture2D" uid="uid://cjpw1mbwlfkn8" path="res://Assets/Arena 4/Quick Time Fight_20260328212623.jpg" id="89_8dni6"]
+[ext_resource type="Texture2D" uid="uid://b3p3oyq4hevd2" path="res://Assets/Arena 4/Quick Time Fight_20260328212625.jpg" id="90_u8vbb"]
+[ext_resource type="Texture2D" uid="uid://cc6oixc4ik77t" path="res://Assets/Arena 4/Quick Time Fight_20260328212629.jpg" id="91_4oep7"]
+[ext_resource type="Texture2D" uid="uid://b3owmvri41w71" path="res://Assets/Arena 4/Quick Time Fight_20260328212631.jpg" id="92_ftawb"]
+[ext_resource type="Texture2D" uid="uid://b448imhgu4t5s" path="res://Assets/Arena 4/Quick Time Fight_20260328212638.jpg" id="93_sja3y"]
+[ext_resource type="Texture2D" uid="uid://bx5wpeqp5ykyr" path="res://Assets/Arena 4/Up.png" id="95_r6xis"]
+[ext_resource type="Texture2D" uid="uid://xk7y7mrj57rq" path="res://Assets/Arena 4/Right.png" id="96_18b0t"]
+[ext_resource type="Texture2D" uid="uid://cli5xtdvn5c7y" path="res://Assets/Arena 4/Left.png" id="97_ujdvw"]
+[ext_resource type="Texture2D" uid="uid://c2ttfm1lriw7a" path="res://Assets/Arena 4/Down.png" id="98_bgor3"]
+[ext_resource type="Texture2D" uid="uid://bb36dy2thr2vs" path="res://Assets/End/Untitled833_20260331112026.jpg" id="99_qaxo1"]
+[ext_resource type="AudioStream" uid="uid://chqnwhgbdvpv3" path="res://Assets/Arena 4/Shadow (Loop).mp3" id="99_r6xis"]
+[ext_resource type="Texture2D" uid="uid://cfmqqpa2a03lu" path="res://Assets/End/Untitled833_20260331112028.jpg" id="100_7slg4"]
+[ext_resource type="Texture2D" uid="uid://cfwwewkdbmobl" path="res://Assets/End/Untitled833_20260331112030.jpg" id="101_c1poa"]
+[ext_resource type="Texture2D" uid="uid://drj0ym81c2e1s" path="res://Assets/End/Untitled833_20260331112032.jpg" id="102_3rlcc"]
+[ext_resource type="Texture2D" uid="uid://b33yw8pa2snt4" path="res://Assets/End/Untitled833_20260331112034.jpg" id="103_wekhm"]
+[ext_resource type="Texture2D" uid="uid://bmdbobavpr3gh" path="res://Assets/End/Untitled833_20260331112036.jpg" id="104_qajfj"]
+[ext_resource type="Texture2D" uid="uid://bd3rgkf7hcl30" path="res://Assets/End/Untitled833_20260331112038.jpg" id="105_n8iwm"]
+[ext_resource type="Texture2D" uid="uid://bb24mcuv7uff3" path="res://Assets/End/Untitled833_20260331112040.jpg" id="106_qwd5r"]
+[ext_resource type="Texture2D" uid="uid://c70o1c1nn7pw2" path="res://Assets/End/Untitled833_20260331112042.jpg" id="107_jkdqq"]
+[ext_resource type="Texture2D" uid="uid://chke3ogs6h54w" path="res://Assets/End/Untitled833_20260331112044.jpg" id="108_2a8t2"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_m7dyw"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_tddoj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_r0d0g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_j0jou")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_qmpui")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_wuh8g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_ybld1")
+}, {
+"duration": 2.0,
+"texture": ExtResource("7_r6xis")
+}, {
+"duration": 5.0,
+"texture": ExtResource("8_18b0t")
+}, {
+"duration": 4.0,
+"texture": ExtResource("9_ujdvw")
+}, {
+"duration": 3.0,
+"texture": ExtResource("10_bgor3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_bgor3")
+}],
+"loop": false,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ybld1"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("23_n8iwm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_qwd5r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_jkdqq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_2a8t2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_iq5si")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_3wwng")
+}, {
+"duration": 3.0,
+"texture": ExtResource("29_3aj6n")
+}, {
+"duration": 3.0,
+"texture": ExtResource("30_iwvjb")
+}, {
+"duration": 2.0,
+"texture": ExtResource("31_e5fcw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_e5fcw")
+}],
+"loop": false,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_r6xis"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("32_qgadu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_33uf1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_f6er7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_ehnll")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_6a4pe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_sweki")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_cyq5e")
+}, {
+"duration": 3.0,
+"texture": ExtResource("39_3gjtl")
+}, {
+"duration": 3.0,
+"texture": ExtResource("40_a0xvy")
+}, {
+"duration": 2.0,
+"texture": ExtResource("41_il6ns")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_il6ns")
+}],
+"loop": false,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_18b0t"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("42_4d22w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_vifts")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_f81i3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_nnf3e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_a7m4o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_smdon")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_qjeec")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_ukf8p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_l8y7t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_dvaxr")
+}, {
+"duration": 3.0,
+"texture": ExtResource("52_7k3a5")
+}, {
+"duration": 3.0,
+"texture": ExtResource("53_t3f6t")
+}, {
+"duration": 2.0,
+"texture": ExtResource("54_leye3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_leye3")
+}],
+"loop": false,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ujdvw"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("55_bojdl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_rokq6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_kq0ck")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_wj61i")
+}, {
+"duration": 4.0,
+"texture": ExtResource("59_jm2cd")
+}, {
+"duration": 4.0,
+"texture": ExtResource("60_hns2y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("61_tupes")
+}, {
+"duration": 1.0,
+"texture": ExtResource("61_tupes")
+}],
+"loop": false,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bgor3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("62_cd2jh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("63_h87vp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("64_nj1jp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("65_k2vl0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("66_a10c4")
+}, {
+"duration": 4.0,
+"texture": ExtResource("67_rumdi")
+}, {
+"duration": 4.0,
+"texture": ExtResource("68_uqd2u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("68_uqd2u")
+}],
+"loop": false,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_hs2a6"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("69_i36ga")
+}, {
+"duration": 1.0,
+"texture": ExtResource("70_1jpio")
+}, {
+"duration": 1.0,
+"texture": ExtResource("71_tpae8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("72_2dmg1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("73_bhe80")
+}, {
+"duration": 1.0,
+"texture": ExtResource("74_8mctb")
+}, {
+"duration": 3.0,
+"texture": ExtResource("75_bgfbs")
+}, {
+"duration": 3.0,
+"texture": ExtResource("76_m5x1l")
+}, {
+"duration": 2.0,
+"texture": ExtResource("77_irbnq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("77_irbnq")
+}],
+"loop": false,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_81wti"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("78_4xotn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("79_ui85n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("80_mghtn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("81_mqf1h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("82_i1csb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("83_nvi21")
+}, {
+"duration": 3.0,
+"texture": ExtResource("84_mmimt")
+}, {
+"duration": 3.0,
+"texture": ExtResource("85_cgtnp")
+}, {
+"duration": 2.0,
+"texture": ExtResource("86_iqs4f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("86_iqs4f")
+}],
+"loop": false,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_iluur"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("87_xn3vf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("88_ngu88")
+}, {
+"duration": 1.0,
+"texture": ExtResource("89_8dni6")
+}, {
+"duration": 2.0,
+"texture": ExtResource("90_u8vbb")
+}, {
+"duration": 4.0,
+"texture": ExtResource("91_4oep7")
+}, {
+"duration": 3.0,
+"texture": ExtResource("92_ftawb")
+}, {
+"duration": 3.0,
+"texture": ExtResource("93_sja3y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("93_sja3y")
+}],
+"loop": false,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_10xo4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_hs2a6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_81wti")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_iluur")
+}, {
+"duration": 4.0,
+"texture": ExtResource("14_10xo4")
+}, {
+"duration": 3.0,
+"texture": ExtResource("15_jworq")
+}, {
+"duration": 3.0,
+"texture": ExtResource("16_s668f")
+}, {
+"duration": 3.0,
+"texture": ExtResource("17_qaxo1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_qaxo1")
+}],
+"loop": false,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_jworq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("18_7slg4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_c1poa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_3rlcc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_wekhm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_qajfj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("99_qaxo1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("100_7slg4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("101_c1poa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("102_3rlcc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("103_wekhm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("104_qajfj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("105_n8iwm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("106_qwd5r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("107_jkdqq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("108_2a8t2")
+}],
+"loop": false,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="Quick-Time Fight" type="Node2D"]
+script = ExtResource("1_ybld1")
+
+[node name="Animation1" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_m7dyw")
+centered = false
+metadata/_edit_lock_ = true
+
+[node name="1Up" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(947, 547)
+scale = Vector2(0.3, 0.259)
+texture = ExtResource("95_r6xis")
+
+[node name="Animation2" type="AnimatedSprite2D" parent="."]
+visible = false
+sprite_frames = SubResource("SpriteFrames_ybld1")
+centered = false
+
+[node name="2Right" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(242, 693)
+scale = Vector2(0.2, 0.313)
+texture = ExtResource("96_18b0t")
+
+[node name="Animation3" type="AnimatedSprite2D" parent="."]
+visible = false
+sprite_frames = SubResource("SpriteFrames_r6xis")
+centered = false
+
+[node name="3Down" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(1022, 615)
+scale = Vector2(0.4, 0.406)
+texture = ExtResource("98_bgor3")
+
+[node name="Animation4" type="AnimatedSprite2D" parent="."]
+visible = false
+sprite_frames = SubResource("SpriteFrames_18b0t")
+centered = false
+
+[node name="4Left" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(483, 582)
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("97_ujdvw")
+
+[node name="Animation5" type="AnimatedSprite2D" parent="."]
+visible = false
+sprite_frames = SubResource("SpriteFrames_ujdvw")
+centered = false
+
+[node name="5Left" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(483, 582)
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("97_ujdvw")
+
+[node name="Animation6" type="AnimatedSprite2D" parent="."]
+visible = false
+sprite_frames = SubResource("SpriteFrames_bgor3")
+centered = false
+
+[node name="6Right" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(1540, 309)
+scale = Vector2(0.3, 0.343)
+texture = ExtResource("96_18b0t")
+
+[node name="Animation7" type="AnimatedSprite2D" parent="."]
+visible = false
+sprite_frames = SubResource("SpriteFrames_hs2a6")
+centered = false
+
+[node name="7Up" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(739, 353)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("95_r6xis")
+
+[node name="Animation8" type="AnimatedSprite2D" parent="."]
+visible = false
+sprite_frames = SubResource("SpriteFrames_81wti")
+centered = false
+
+[node name="8Down" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(1415, 635)
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("98_bgor3")
+
+[node name="Animation9" type="AnimatedSprite2D" parent="."]
+visible = false
+sprite_frames = SubResource("SpriteFrames_iluur")
+centered = false
+metadata/_edit_lock_ = true
+
+[node name="9Up" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(250, 300)
+scale = Vector2(0.28, 0.28)
+texture = ExtResource("95_r6xis")
+
+[node name="9Right" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(1734, 310)
+scale = Vector2(0.2665, 0.345471)
+texture = ExtResource("96_18b0t")
+
+[node name="Animation10" type="AnimatedSprite2D" parent="."]
+visible = false
+sprite_frames = SubResource("SpriteFrames_10xo4")
+centered = false
+metadata/_edit_lock_ = true
+
+[node name="10Left" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(552, 161.25)
+scale = Vector2(0.15, 0.15)
+texture = ExtResource("97_ujdvw")
+
+[node name="10Up" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(851, 159.25)
+scale = Vector2(0.15, 0.15)
+texture = ExtResource("95_r6xis")
+
+[node name="10Right" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(1147, 165.25)
+scale = Vector2(0.15, 0.15)
+texture = ExtResource("96_18b0t")
+
+[node name="10Down" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(1437, 164.25)
+scale = Vector2(0.15, 0.15)
+texture = ExtResource("98_bgor3")
+
+[node name="Animation11" type="AnimatedSprite2D" parent="."]
+visible = false
+sprite_frames = SubResource("SpriteFrames_jworq")
+centered = false
+
+[node name="Shadow(loop)" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("99_r6xis")
+autoplay = true
+
+[connection signal="animation_finished" from="Animation1" to="." method="_on_animation_animation_finished"]
+[connection signal="frame_changed" from="Animation1" to="." method="_on_animation_frame_changed"]
+[connection signal="animation_finished" from="Animation2" to="." method="_on_animation_2_animation_finished"]
+[connection signal="frame_changed" from="Animation2" to="." method="_on_animation_2_frame_changed"]
+[connection signal="animation_finished" from="Animation3" to="." method="_on_animation_3_animation_finished"]
+[connection signal="frame_changed" from="Animation3" to="." method="_on_animation_3_frame_changed"]
+[connection signal="animation_finished" from="Animation4" to="." method="_on_animation_4_animation_finished"]
+[connection signal="frame_changed" from="Animation4" to="." method="_on_animation_4_frame_changed"]
+[connection signal="animation_finished" from="Animation5" to="." method="_on_animation_5_animation_finished"]
+[connection signal="frame_changed" from="Animation5" to="." method="_on_animation_5_frame_changed"]
+[connection signal="animation_finished" from="Animation6" to="." method="_on_animation_6_animation_finished"]
+[connection signal="frame_changed" from="Animation6" to="." method="_on_animation_6_frame_changed"]
+[connection signal="animation_finished" from="Animation7" to="." method="_on_animation_7_animation_finished"]
+[connection signal="frame_changed" from="Animation7" to="." method="_on_animation_7_frame_changed"]
+[connection signal="animation_finished" from="Animation8" to="." method="_on_animation_8_animation_finished"]
+[connection signal="frame_changed" from="Animation8" to="." method="_on_animation_8_frame_changed"]
+[connection signal="animation_finished" from="Animation9" to="." method="_on_animation_9_animation_finished"]
+[connection signal="frame_changed" from="Animation9" to="." method="_on_animation_9_frame_changed"]
+[connection signal="animation_finished" from="Animation10" to="." method="_on_animation_10_animation_finished"]
+[connection signal="frame_changed" from="Animation10" to="." method="_on_animation_10_frame_changed"]
+[connection signal="animation_finished" from="Animation11" to="." method="_on_animation_11_animation_finished"]
+[connection signal="frame_changed" from="Animation11" to="." method="_on_animation_11_frame_changed"]

@@ -1,7 +1,7 @@
 extends Area2D
 
 var inside := false
-var myturn := true
+var myturn := false
 var health := 100
 var venomkingdead := false
 var death := 0
@@ -158,6 +158,8 @@ func _on_turns_venomkingshieldoff() -> void:
 func _on_turns_venom_king_turn() -> void:
 	roll_for_moves()
 
+var alreadyusedshield := false
+
 func roll_for_moves():
 	var random_float = randf()
 	
@@ -176,7 +178,12 @@ func roll_for_moves():
 	elif random_float < 0.64:
 		emit_signal("calculatedlevri")
 	elif random_float < 0.80:
-		emit_signal("silent")
+		if alreadyusedshield:
+			alreadyusedshield = false
+			roll_for_moves()
+		else:
+			emit_signal("silent")
+			alreadyusedshield = true
 	elif random_float < 0.96:
 		if health > 90:
 			roll_for_moves()
@@ -302,7 +309,7 @@ func rush_damage():
 				print(health)
 			else:
 				pass
-		if doubledamage:
+		elif doubledamage:
 			health -= 20
 		else:
 			health -= 10
@@ -317,7 +324,7 @@ func rush_damage():
 			else:
 				health -= 10
 				print(health)
-		if doubledamage:
+		elif doubledamage:
 			health -= 40
 		else:
 			health -= 20
@@ -332,7 +339,7 @@ func rush_damage():
 			else:
 				health -= 20
 				print(health)
-		if doubledamage:
+		elif doubledamage:
 			health -= 60
 		else:
 			health -= 30
@@ -347,7 +354,7 @@ func rush_damage():
 			else:
 				health -= 30
 				print(health)
-		if doubledamage:
+		elif doubledamage:
 			health -= 80
 		else:
 			health -= 40
@@ -385,3 +392,14 @@ func _on_goober_gooberisdead() -> void:
 var statuseffect := false
 func _on_turns_venomkingburnstatus() -> void:
 	statuseffect = true
+
+
+func _on_arena_3_start() -> void:
+	myturn = true
+
+
+func _on_menu_cease() -> void:
+	myturn = false
+
+func _on_menu_uncease() -> void:
+	myturn = true

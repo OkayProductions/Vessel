@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dkxe58w147pce"
+path="res://.godot/imported/Limping SFX.mp3-4e92fe3b9acd2c57a97bc9f7a8db4e7f.mp3str"
+
+[deps]
+
+source_file="res://Assets/Arena 4/Limping SFX.mp3"
+dest_files=["res://.godot/imported/Limping SFX.mp3-4e92fe3b9acd2c57a97bc9f7a8db4e7f.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

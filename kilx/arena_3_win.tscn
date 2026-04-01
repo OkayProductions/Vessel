@@ -1,4 +1,4 @@
-[gd_scene load_steps=19 format=3 uid="uid://cgb0g6xu4ikpq"]
+[gd_scene load_steps=22 format=3 uid="uid://cgb0g6xu4ikpq"]
 
 [ext_resource type="Script" uid="uid://bmhtms2ia7qvm" path="res://arena_3_win.gd" id="1_4p7iv"]
 [ext_resource type="Texture2D" uid="uid://xabe6ch5hue7" path="res://Assets/Arena 3/Untitled801_20260311074153.jpg" id="2_3bnl2"]
@@ -16,6 +16,8 @@
 [ext_resource type="Texture2D" uid="uid://dcoxl6gy5jhp8" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122413.png" id="13_kjfgl"]
 [ext_resource type="Texture2D" uid="uid://dfofm3w8dw1wa" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122408.png" id="14_h6ns2"]
 [ext_resource type="Texture2D" uid="uid://1ssiiklc2kky" path="res://Assets/Colours/Untitled790_20260307120229.png" id="15_ic4rr"]
+[ext_resource type="AudioStream" uid="uid://c2835lkhaqbj5" path="res://Assets/Misc/Win.mp3" id="17_qovee"]
+[ext_resource type="Texture2D" uid="uid://dwg4cie0dkwhi" path="res://Assets/VenomKing/Phrases_20260331043057.png" id="18_1su3j"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_u87o6"]
 animations = [{
@@ -78,6 +80,20 @@ animations = [{
 "speed": 20.0
 }]
 
+[sub_resource type="SpriteFrames" id="SpriteFrames_j2mhg"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("18_1su3j")
+}, {
+"duration": 2.0,
+"texture": ExtResource("18_1su3j")
+}],
+"loop": false,
+"name": &"default",
+"speed": 1.0
+}]
+
 [node name="Arena 3 WIN" type="Node2D"]
 script = ExtResource("1_4p7iv")
 
@@ -88,4 +104,14 @@ centered = false
 [node name="Fadetoblack" type="AnimatedSprite2D" parent="."]
 visible = false
 sprite_frames = SubResource("SpriteFrames_8bph3")
+centered = false
+
+[node name="Win" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("17_qovee")
+volume_db = -10.0
+autoplay = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+visible = false
+sprite_frames = SubResource("SpriteFrames_j2mhg")
 centered = false

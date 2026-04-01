@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c8sk11fti2n7s"
+path="res://.godot/imported/Silent SFX.mp3-672a428365c95a34a60d6915ba82bbeb.mp3str"
+
+[deps]
+
+source_file="res://Assets/VenomKing/Silent SFX.mp3"
+dest_files=["res://.godot/imported/Silent SFX.mp3-672a428365c95a34a60d6915ba82bbeb.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

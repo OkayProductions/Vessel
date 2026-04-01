@@ -39,7 +39,7 @@ func _on_aid_aid() -> void:
 	await $LyxAttack.animation_finished
 	$Aid.show()
 	$Aid.play("default")
-	$HealSound.play()
+	$AidSfx.play()
 	
 	await $Aid.animation_finished
 	$LyxAttack.stop()
@@ -53,7 +53,7 @@ func _on_giver_giver() -> void:
 	await $LyxAttack.animation_finished
 	$Giver.show()
 	$Giver.play("default")
-	$HealSound2.play()
+	$GiverSfx.play()
 	
 	await $Giver.animation_finished
 	$LyxAttack.stop()

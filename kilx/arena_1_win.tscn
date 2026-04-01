@@ -1,4 +1,4 @@
-[gd_scene load_steps=18 format=3 uid="uid://gmk40335567i"]
+[gd_scene load_steps=23 format=3 uid="uid://gmk40335567i"]
 
 [ext_resource type="Script" uid="uid://cfydpva6caegd" path="res://arena_1_win.gd" id="1_h2kyu"]
 [ext_resource type="Texture2D" uid="uid://bteyh5atin1w4" path="res://Assets/Arena 1/Victory 1_20260309225619.jpg" id="2_jk4vh"]
@@ -15,6 +15,9 @@
 [ext_resource type="Texture2D" uid="uid://dcoxl6gy5jhp8" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122413.png" id="13_cak63"]
 [ext_resource type="Texture2D" uid="uid://dfofm3w8dw1wa" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122408.png" id="14_iwjka"]
 [ext_resource type="Texture2D" uid="uid://1ssiiklc2kky" path="res://Assets/Colours/Untitled790_20260307120229.png" id="15_h2kyu"]
+[ext_resource type="AudioStream" uid="uid://c2835lkhaqbj5" path="res://Assets/Misc/Win.mp3" id="16_jk4vh"]
+[ext_resource type="FontFile" uid="uid://b0go2ne76k1ud" path="res://Assets/Misc/Font - Jex.ttf" id="17_ldjc5"]
+[ext_resource type="Texture2D" uid="uid://c1eqnyhj2bac6" path="res://Assets/Flame/Phrases_20260331035813.png" id="18_13tn1"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_8ecbs"]
 animations = [{
@@ -74,6 +77,24 @@ animations = [{
 "speed": 20.0
 }]
 
+[sub_resource type="LabelSettings" id="LabelSettings_13tn1"]
+font = ExtResource("17_ldjc5")
+font_size = 100
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qq2or"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("18_13tn1")
+}, {
+"duration": 5.0,
+"texture": ExtResource("18_13tn1")
+}],
+"loop": false,
+"name": &"default",
+"speed": 1.0
+}]
+
 [node name="Arena 1 WIN" type="Node2D"]
 script = ExtResource("1_h2kyu")
 
@@ -87,3 +108,36 @@ centered = false
 visible = false
 sprite_frames = SubResource("SpriteFrames_0ddrk")
 centered = false
+
+[node name="Win" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("16_jk4vh")
+volume_db = -10.0
+autoplay = true
+
+[node name="Upgrade" type="Label" parent="."]
+visible = false
+offset_left = 459.0
+offset_top = 456.0
+offset_right = 1540.0
+offset_bottom = 687.0
+text = "Moves Upgraded!
+Lyx: Aid heals 20 health.
+Levri: Rush deals 10-40 damage."
+label_settings = SubResource("LabelSettings_13tn1")
+horizontal_alignment = 1
+
+[node name="Fadetoblack2" type="AnimatedSprite2D" parent="."]
+visible = false
+sprite_frames = SubResource("SpriteFrames_0ddrk")
+centered = false
+
+[node name="Timer" type="Timer" parent="."]
+wait_time = 6.0
+one_shot = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+visible = false
+sprite_frames = SubResource("SpriteFrames_qq2or")
+centered = false
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

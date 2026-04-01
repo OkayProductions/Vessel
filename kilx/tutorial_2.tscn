@@ -1,0 +1,246 @@
+[gd_scene load_steps=31 format=3 uid="uid://bh6v1pth3bh4x"]
+
+[ext_resource type="Script" uid="uid://dm7m57naudj1e" path="res://tutorial_2.gd" id="1_dor5v"]
+[ext_resource type="Texture2D" uid="uid://d3u43vphfi7gl" path="res://Assets/Arena 2/VS Screen 2_20260312160244.jpg" id="2_o6y4f"]
+[ext_resource type="Texture2D" uid="uid://c5pns6vy21urx" path="res://Assets/Arena 2/VS Screen 2_20260312160246.jpg" id="3_3inn0"]
+[ext_resource type="Texture2D" uid="uid://g1kypn04waw5" path="res://Assets/Arena 2/VS Screen 2_20260312160248.jpg" id="4_kjb68"]
+[ext_resource type="Texture2D" uid="uid://dom12rw7wbjue" path="res://Assets/Arena 2/VS Screen 2_20260312160251.jpg" id="5_bqexd"]
+[ext_resource type="Texture2D" uid="uid://c3ivdqwvmdyaf" path="res://Assets/Arena 2/VS Screen 2_20260312160253.jpg" id="6_xknu3"]
+[ext_resource type="Texture2D" uid="uid://blmts2poi6qvl" path="res://Assets/Arena 2/VS Screen 2_20260312160256.jpg" id="7_wjhds"]
+[ext_resource type="Texture2D" uid="uid://crtv4qcrxfdc5" path="res://Assets/Colours/Untitled790_20260307120223.png" id="8_h01qx"]
+[ext_resource type="Texture2D" uid="uid://c417t5monkl61" path="res://Assets/Tutorial/Tutorial2_20260330030752.png" id="9_ddaeo"]
+[ext_resource type="Texture2D" uid="uid://baia5xd0wjpfs" path="res://Assets/Tutorial/Tutorial2_20260330030758.png" id="10_3grwh"]
+[ext_resource type="Texture2D" uid="uid://bi8kamyxc12jg" path="res://Assets/Tutorial/Tutorial2_20260330031453.png" id="11_0bsrk"]
+[ext_resource type="Texture2D" uid="uid://c6ixbciac3yob" path="res://Assets/Tutorial/Tutorial2_20260330031759.png" id="12_tx38q"]
+[ext_resource type="Texture2D" uid="uid://cw8si0fho4th4" path="res://Assets/Tutorial/Tutorial2_20260330032254.png" id="13_5k4y4"]
+[ext_resource type="Texture2D" uid="uid://c00ff10t01bw3" path="res://Assets/Tutorial/Okay Idle_20260329211847.png" id="14_f5ceb"]
+[ext_resource type="Texture2D" uid="uid://dfemj8p6g7v5d" path="res://Assets/Tutorial/Okay Idle_20260329211850.png" id="15_xlcn5"]
+[ext_resource type="Texture2D" uid="uid://cq2u17mkq4wwu" path="res://Assets/Tutorial/Okay Idle_20260329211852.png" id="16_uaiif"]
+[ext_resource type="Texture2D" uid="uid://dukwp1torb0nc" path="res://Assets/Tutorial/Tutorial2_20260330032906.png" id="17_am2ly"]
+[ext_resource type="Texture2D" uid="uid://dmiyart0mjl2n" path="res://Assets/Tutorial/Tutorial2_20260330033142.png" id="18_abaj2"]
+[ext_resource type="FontFile" uid="uid://b0go2ne76k1ud" path="res://Assets/Misc/Font - Jex.ttf" id="19_3grwh"]
+[ext_resource type="Script" uid="uid://c2ca8b4a04oga" path="res://skip_2.gd" id="20_tx38q"]
+[ext_resource type="Texture2D" uid="uid://xk7y7mrj57rq" path="res://Assets/Arena 4/Right.png" id="21_5k4y4"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ehvy4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_o6y4f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_3inn0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_kjb68")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_bqexd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_xknu3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_wjhds")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_bqexd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_xknu3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_wjhds")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_bqexd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_xknu3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_wjhds")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_bqexd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_xknu3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_wjhds")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_bqexd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_xknu3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_wjhds")
+}],
+"loop": false,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_id8qi"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_ddaeo")
+}, {
+"duration": 2.0,
+"texture": ExtResource("9_ddaeo")
+}, {
+"duration": 4.0,
+"texture": ExtResource("10_3grwh")
+}],
+"loop": false,
+"name": &"default",
+"speed": 1.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qr8ld"]
+animations = [{
+"frames": [{
+"duration": 0.1,
+"texture": ExtResource("11_0bsrk")
+}, {
+"duration": 0.2,
+"texture": ExtResource("12_tx38q")
+}, {
+"duration": 0.2,
+"texture": ExtResource("13_5k4y4")
+}],
+"loop": false,
+"name": &"default",
+"speed": 1.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_1ukvt"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("14_f5ceb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_xlcn5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_uaiif")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_xlcn5")
+}],
+"loop": true,
+"name": &"default",
+"speed": 8.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_3uk5o"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("17_am2ly")
+}, {
+"duration": 5.0,
+"texture": ExtResource("17_am2ly")
+}, {
+"duration": 0.5,
+"texture": ExtResource("18_abaj2")
+}],
+"loop": false,
+"name": &"default",
+"speed": 1.0
+}]
+
+[sub_resource type="LabelSettings" id="LabelSettings_0bsrk"]
+font = ExtResource("19_3grwh")
+font_size = 80
+outline_size = 25
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_f5ceb"]
+font = ExtResource("19_3grwh")
+font_size = 85
+font_color = Color(0, 0, 0, 1)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xlcn5"]
+size = Vector2(93, 72)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uaiif"]
+size = Vector2(120, 166)
+
+[node name="Tutorial2" type="Node2D"]
+script = ExtResource("1_dor5v")
+
+[node name="Versus" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_ehvy4")
+centered = false
+
+[node name="Black" type="Sprite2D" parent="."]
+visible = false
+texture = ExtResource("8_h01qx")
+centered = false
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+visible = false
+sprite_frames = SubResource("SpriteFrames_id8qi")
+centered = false
+
+[node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="."]
+visible = false
+sprite_frames = SubResource("SpriteFrames_qr8ld")
+centered = false
+
+[node name="Okay" type="AnimatedSprite2D" parent="."]
+visible = false
+sprite_frames = SubResource("SpriteFrames_1ukvt")
+centered = false
+
+[node name="AnimatedSprite2D3" type="AnimatedSprite2D" parent="."]
+visible = false
+sprite_frames = SubResource("SpriteFrames_3uk5o")
+centered = false
+
+[node name="Continue" type="Label" parent="."]
+visible = false
+offset_left = 31.0
+offset_top = 33.0
+offset_right = 1112.0
+offset_bottom = 108.0
+text = "Click or press e to continue."
+label_settings = SubResource("LabelSettings_0bsrk")
+horizontal_alignment = 1
+
+[node name="Skip2" type="Area2D" parent="."]
+visible = false
+script = ExtResource("20_tx38q")
+
+[node name="Sprite2D" type="Sprite2D" parent="Skip2"]
+position = Vector2(1883, 99)
+scale = Vector2(0.11, 0.11)
+texture = ExtResource("21_5k4y4")
+
+[node name="Wield" type="Label" parent="Skip2"]
+offset_left = 1357.0
+offset_top = 68.0
+offset_right = 2438.0
+offset_bottom = 143.0
+text = "SKIP"
+label_settings = SubResource("LabelSettings_f5ceb")
+horizontal_alignment = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Skip2"]
+position = Vector2(1823.5, 98)
+shape = SubResource("RectangleShape2D_xlcn5")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Skip2"]
+position = Vector2(1925, 99)
+shape = SubResource("RectangleShape2D_uaiif")
+
+[connection signal="frame_changed" from="AnimatedSprite2D2" to="." method="_on_animated_sprite_2d_2_frame_changed"]
+[connection signal="animation_finished" from="AnimatedSprite2D3" to="." method="_on_animated_sprite_2d_3_animation_finished"]
+[connection signal="mouse_entered" from="Skip2" to="Skip2" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="Skip2" to="Skip2" method="_on_mouse_exited"]

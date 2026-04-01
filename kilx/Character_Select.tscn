@@ -1,4 +1,4 @@
-[gd_scene load_steps=47 format=3 uid="uid://wfnuoe54gfie"]
+[gd_scene load_steps=49 format=3 uid="uid://wfnuoe54gfie"]
 
 [ext_resource type="Script" uid="uid://fqn8fwdchygx" path="res://character_select.gd" id="1_lb8x7"]
 [ext_resource type="Texture2D" uid="uid://cdvncspkted6e" path="res://Assets/Character Select/Character Select_20260302194320.jpg" id="2_03uj1"]
@@ -77,6 +77,9 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_jqf11"]
 size = Vector2(330, 1038)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_w2p1e"]
+size = Vector2(352, 346)
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_tylr0"]
 animations = [{
 "frames": [{
@@ -110,6 +113,9 @@ animations = [{
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qku3p"]
 size = Vector2(341, 982)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g7gcu"]
+size = Vector2(341, 341)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wrvxb"]
 size = Vector2(465.5, 166)
@@ -228,6 +234,10 @@ sprite_frames = SubResource("SpriteFrames_nh3c4")
 position = Vector2(974, 567)
 shape = SubResource("RectangleShape2D_jqf11")
 
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Select Levri"]
+position = Vector2(208, 192)
+shape = SubResource("RectangleShape2D_w2p1e")
+
 [node name="Select Lyx" type="Area2D" parent="."]
 visible = false
 script = ExtResource("10_03uj1")
@@ -253,6 +263,10 @@ centered = false
 position = Vector2(970.5, 595)
 shape = SubResource("RectangleShape2D_qku3p")
 metadata/_edit_lock_ = true
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Select Lyx"]
+position = Vector2(208.5, 561.5)
+shape = SubResource("RectangleShape2D_g7gcu")
 
 [node name="Battle Button" type="Area2D" parent="."]
 script = ExtResource("12_4bii4")

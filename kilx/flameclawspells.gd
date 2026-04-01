@@ -16,6 +16,7 @@ func _on_flame_claw_lyxfire() -> void:
 	await $FlameClawAttack.animation_finished
 	$"Fire (Lyx)".show()
 	$"Fire (Lyx)".play("default")
+	$FireSfx.play()
 	
 	await $"Fire (Lyx)".animation_finished
 	$FlameClawAttack.stop()
@@ -31,6 +32,7 @@ func _on_flame_claw_levrifire() -> void:
 	await $FlameClawAttack.animation_finished
 	$"Fire (Levri)".show()
 	$"Fire (Levri)".play("default")
+	$FireSfx.play()
 	
 	await $"Fire (Levri)".animation_finished
 	$FlameClawAttack.stop()
@@ -46,6 +48,7 @@ func _on_flame_claw_lyxburn() -> void:
 	await $FlameClawAttack.animation_finished
 	$"Burn (Lyx)".show()
 	$"Burn (Lyx)".play("default")
+	$BurnSfx.play()
 	
 	await $"Burn (Lyx)".animation_finished
 	$FlameClawAttack.stop()
@@ -61,6 +64,7 @@ func _on_flame_claw_levriburn() -> void:
 	await $FlameClawAttack.animation_finished
 	$"Burn (Levri)".show()
 	$"Burn (Levri)".play("default")
+	$BurnSfx.play()
 	
 	await $"Burn (Levri)".animation_finished
 	$FlameClawAttack.stop()
@@ -76,6 +80,7 @@ func _on_flame_claw_cauterize() -> void:
 	await $FlameClawAttack.animation_finished
 	$Cauterize.show()
 	$Cauterize.play("default")
+	$CauterizeSfx.play()
 	
 	await $Cauterize.animation_finished
 	$FlameClawAttack.stop()
@@ -87,6 +92,7 @@ func _on_flame_claw_cauterize() -> void:
 signal fcburnstatusover
 
 func _on_turns_fcburnstatus() -> void:
+	$BurnSfx.play()
 	$"Burn (Levri)".show()
 	$"Burn (Levri)".play("default")
 	await $"Burn (Levri)".animation_finished
@@ -96,6 +102,7 @@ func _on_turns_fcburnstatus() -> void:
 func _on_flame_claw_missed() -> void:
 	$Smoke.show()
 	$Smoke.play("default")
+	$SmokeSfx.play()
 	
 	await $Smoke.animation_finished
 	$Smoke.hide()

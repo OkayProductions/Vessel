@@ -1,7 +1,8 @@
 extends Area2D
 
 var inside := false
-var myturn := true
+var myturn := false
+var notenemyturn := true
 
 signal waityourturn
 signal youturn
@@ -19,7 +20,7 @@ func _on_mouse_exited():
 	inside = false
 
 func _process(_delta):
-	if Input.is_action_just_pressed("Interact") and inside and myturn:
+	if Input.is_action_just_pressed("Interact") and inside and myturn and notenemyturn:
 		if $"LevriInfo".visible:
 			$LevriInfo.hide()
 			emit_signal("youturn")
@@ -115,6 +116,7 @@ func _on_spells_strike_over() -> void:
 	myturn = true
 	emit_signal("youturn")
 	emit_signal("levriturnover")
+	notenemyturn = false
 	
 	for i in range(1):
 		vampirism_trait()
@@ -130,6 +132,7 @@ func _on_spells_rip_over() -> void:
 	myturn = true
 	emit_signal("youturn")
 	emit_signal("levriturnover")
+	notenemyturn = false
 	
 	for i in range(1):
 		vampirism_trait()
@@ -145,6 +148,7 @@ func _on_spells_rush_over() -> void:
 	myturn = true
 	emit_signal("youturn")
 	emit_signal("levriturnover")
+	notenemyturn = false
 	
 	for i in range(1):
 		vampirism_trait()
@@ -160,6 +164,7 @@ func _on_spells_guard_over() -> void:
 	myturn = true
 	emit_signal("youturn")
 	emit_signal("levriturnover")
+	notenemyturn = false
 	guard = true
 
 # Damage intake starts here
@@ -209,18 +214,39 @@ func _on_turns_guardoff() -> void:
 func _on_spells_heavyguard_over() -> void:
 	heavyguard = true
 
+func _on_turns_heavyguardofflyx() -> void:
+	heavyguard = false
+
 func _on_spells_aid_over() -> void:
-	if health >100:
+	if health >= 100:
 		pass
-	elif health >90:
+	elif health >= 90:
 		health = 100
 	else:
 		health += 10
 
 func _on_spells_giver_over() -> void:
-	if health >100:
+	if health >= 100:
 		pass
-	elif health >90:
+	elif health >= 50:
 		health = 100
 	else:
-		health += 10
+		health += 50
+
+
+func _on_arena_1_start() -> void:
+	myturn = true
+
+
+func _on_turns_levri_turn() -> void:
+	notenemyturn = true
+
+func _on_turns_lyx_turn() -> void:
+	notenemyturn = true
+
+
+func _on_menu_cease() -> void:
+	myturn = false
+
+func _on_menu_uncease() -> void:
+	myturn = true

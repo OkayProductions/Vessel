@@ -1,7 +1,7 @@
 extends Area2D
 
 var inside := false
-var myturn := true
+var myturn := false
 
 signal waityourturn
 signal youturn
@@ -117,7 +117,7 @@ func _on_spells_giver_over() -> void:
 	myturn = true
 	emit_signal("youturn")
 	emit_signal("lyxturnover")
-	health -= 40
+	health -= 50
 
 # Damage intake starts here
 signal lyxguarddown
@@ -141,3 +141,14 @@ func _on_spells_breathlesslyx_over() -> void:
 		emit_signal("lyxguarddown")
 	else:
 		health -= 20
+
+
+func _on_arena_2_start() -> void:
+	myturn = true
+
+
+func _on_menu_cease() -> void:
+	myturn = false
+
+func _on_menu_uncease() -> void:
+	myturn = true

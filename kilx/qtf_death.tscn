@@ -1,0 +1,115 @@
+[gd_scene load_steps=6 format=3 uid="uid://u6cu4fr0e876"]
+
+[ext_resource type="Script" uid="uid://cl4kst0s3aey" path="res://qtf_death.gd" id="1_tvnl3"]
+[ext_resource type="Texture2D" uid="uid://1ssiiklc2kky" path="res://Assets/Colours/Untitled790_20260307120229.png" id="2_tr2do"]
+[ext_resource type="FontFile" uid="uid://b0go2ne76k1ud" path="res://Assets/Misc/Font - Jex.ttf" id="3_v5xlg"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_m8i78"]
+font = ExtResource("3_v5xlg")
+font_size = 100
+
+[sub_resource type="LabelSettings" id="LabelSettings_bfb1h"]
+font = ExtResource("3_v5xlg")
+font_size = 70
+
+[node name="QTF Death" type="Node2D"]
+script = ExtResource("1_tvnl3")
+
+[node name="Black" type="Sprite2D" parent="."]
+texture = ExtResource("2_tr2do")
+centered = false
+
+[node name="Wield" type="Label" parent="."]
+visible = false
+offset_left = 446.0
+offset_top = 539.0
+offset_right = 1527.0
+offset_bottom = 614.0
+text = "Even a staff pains me to wield."
+label_settings = SubResource("LabelSettings_m8i78")
+horizontal_alignment = 1
+
+[node name="Wake" type="Label" parent="."]
+visible = false
+offset_left = 446.0
+offset_top = 539.0
+offset_right = 1527.0
+offset_bottom = 614.0
+text = "I want to wake up."
+label_settings = SubResource("LabelSettings_m8i78")
+horizontal_alignment = 1
+
+[node name="Hurt" type="Label" parent="."]
+visible = false
+offset_left = 392.0
+offset_top = 536.0
+offset_right = 1648.0
+offset_bottom = 611.0
+text = "Please, I don't want to hurt anyone."
+label_settings = SubResource("LabelSettings_m8i78")
+horizontal_alignment = 1
+
+[node name="Ironic" type="Label" parent="."]
+visible = false
+offset_left = 392.0
+offset_top = 536.0
+offset_right = 1648.0
+offset_bottom = 611.0
+text = "I know I'm capable. How ironic."
+label_settings = SubResource("LabelSettings_m8i78")
+horizontal_alignment = 1
+
+[node name="Live" type="Label" parent="."]
+visible = false
+offset_left = 392.0
+offset_top = 536.0
+offset_right = 1648.0
+offset_bottom = 611.0
+text = "Is this really how I have to live?"
+label_settings = SubResource("LabelSettings_m8i78")
+horizontal_alignment = 1
+
+[node name="Again" type="Label" parent="."]
+visible = false
+offset_left = -2183.0
+offset_top = 18.0
+offset_right = 4186.0
+offset_bottom = 1107.0
+text = "Again and again and again and again and again and again
+and again and again and again and again and again and
+and again and again and again and again and again and
+and again and again and again and again and again and
+and again and again and again and again and again and
+and again and again and again and again and again and
+and again and again and again and again and again and
+and again and again and again and again and again and
+and again and again and again and again and again and
+and again and again and again and again and again and
+and again and again and again and again and again and
+and again and again and again and again and again and
+and again and again and again and again and again and
+and again and again and again and again and again and"
+label_settings = SubResource("LabelSettings_m8i78")
+horizontal_alignment = 1
+
+[node name="Restart" type="Label" parent="."]
+visible = false
+offset_left = 622.0
+offset_top = 641.0
+offset_right = 1373.0
+offset_bottom = 702.0
+text = "Click or press e to restart."
+label_settings = SubResource("LabelSettings_bfb1h")
+horizontal_alignment = 1
+
+[node name="Timer" type="Timer" parent="."]
+wait_time = 4.0
+one_shot = true
+autostart = true
+
+[node name="Timer2" type="Timer" parent="."]
+one_shot = true
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="timeout" from="Timer2" to="." method="_on_timer_2_timeout"]

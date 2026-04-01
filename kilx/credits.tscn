@@ -1,0 +1,118 @@
+[gd_scene load_steps=17 format=3 uid="uid://bp08l8t3jcnx4"]
+
+[ext_resource type="Script" uid="uid://cx32r0guoe5mk" path="res://end_credits.gd" id="1_604bw"]
+[ext_resource type="Texture2D" uid="uid://bb7dr4dtn65ka" path="res://Assets/End/Credits.jpg" id="2_0343s"]
+[ext_resource type="Script" uid="uid://d044m8qqvacki" path="res://sprite_2d.gd" id="3_eh8ii"]
+[ext_resource type="Texture2D" uid="uid://dagvkj3e7hlmw" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122455.png" id="4_3w3uj"]
+[ext_resource type="Texture2D" uid="uid://bimwewd5jmxq7" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122451.png" id="5_rle8t"]
+[ext_resource type="Texture2D" uid="uid://cd4hbtoyy714n" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122446.png" id="6_xcmwb"]
+[ext_resource type="Texture2D" uid="uid://dxfqpf11t4b8g" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122442.png" id="7_fa2y2"]
+[ext_resource type="Texture2D" uid="uid://duu6s013fqwrc" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122439.png" id="8_hh5ci"]
+[ext_resource type="Texture2D" uid="uid://bhqe80bkomq82" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122436.png" id="9_3wb5j"]
+[ext_resource type="Texture2D" uid="uid://cyqjsnyeo62it" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122417.png" id="10_e03yg"]
+[ext_resource type="Texture2D" uid="uid://dcoxl6gy5jhp8" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122413.png" id="11_yxhg5"]
+[ext_resource type="Texture2D" uid="uid://dfofm3w8dw1wa" path="res://Assets/Colours/Fade to Black/Untitled675_20251023122408.png" id="12_12gt1"]
+[ext_resource type="Texture2D" uid="uid://1ssiiklc2kky" path="res://Assets/Colours/Untitled790_20260307120229.png" id="13_g3ady"]
+[ext_resource type="AudioStream" uid="uid://cltttk0dhomqx" path="res://Assets/End/Us Quietly.mp3" id="14_0343s"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gq1oh"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_3w3uj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_rle8t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_xcmwb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_fa2y2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_hh5ci")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_3wb5j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_e03yg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_yxhg5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_12gt1")
+}, {
+"duration": 60.0,
+"texture": ExtResource("13_g3ady")
+}],
+"loop": false,
+"name": &"default",
+"speed": 20.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_604bw"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("12_12gt1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_yxhg5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_e03yg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_3wb5j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_hh5ci")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_fa2y2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_xcmwb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_rle8t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_3w3uj")
+}],
+"loop": false,
+"name": &"default",
+"speed": 20.0
+}]
+
+[node name="Credits" type="Node2D"]
+script = ExtResource("1_604bw")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_0343s")
+centered = false
+script = ExtResource("3_eh8ii")
+
+[node name="Fadetoblack" type="AnimatedSprite2D" parent="."]
+visible = false
+sprite_frames = SubResource("SpriteFrames_gq1oh")
+centered = false
+
+[node name="Fadefromblack" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_604bw")
+centered = false
+
+[node name="Timer" type="Timer" parent="."]
+one_shot = true
+
+[node name="UsQuietly" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("14_0343s")
+autoplay = true
+
+[connection signal="move" from="." to="Sprite2D" method="_on_credits_move"]
+[connection signal="end" from="Sprite2D" to="." method="_on_sprite_2d_end"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="finished" from="UsQuietly" to="." method="_on_us_quietly_finished"]

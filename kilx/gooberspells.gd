@@ -14,6 +14,7 @@ func _on_goober_mouthlyx() -> void:
 	await $GooberAttack.animation_finished
 	$"Mouth (Lyx)".show()
 	$"Mouth (Lyx)".play("default")
+	$MouthSfx.play()
 	
 	await $"Mouth (Lyx)".animation_finished
 	$GooberAttack.stop()
@@ -29,6 +30,7 @@ func _on_goober_mouthlevri() -> void:
 	await $GooberAttack.animation_finished
 	$"Mouth (Levri)".show()
 	$"Mouth (Levri)".play("default")
+	$MouthSfx.play()
 	
 	await $"Mouth (Levri)".animation_finished
 	$GooberAttack.stop()
@@ -44,6 +46,7 @@ func _on_goober_coingoober() -> void:
 	await $GooberAttack.animation_finished
 	$"Coin (Goober)".show()
 	$"Coin (Goober)".play("default")
+	$CoinSfx.play()
 	
 	await $"Coin (Goober)".animation_finished
 	$GooberAttack.stop()

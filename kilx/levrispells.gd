@@ -12,6 +12,7 @@ func _on_royal_order_royalorder() -> void:
 	await $LevriAttack.animation_finished
 	$"Royal Order".show()
 	$"Royal Order".play("default")
+	$RoyalOrderSfx.play()
 	
 	await $"Royal Order".animation_finished
 	$LevriAttack.stop()
@@ -57,6 +58,7 @@ func _on_rush_rush() -> void:
 	await $LevriAttack.animation_finished
 	$Rush.show()
 	$Rush.play("default")
+	$RushSfx.play()
 	
 	await $Rush.animation_finished
 	$LevriAttack.stop()

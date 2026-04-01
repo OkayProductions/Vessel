@@ -15,6 +15,7 @@ func _on_ptsd_shocklyx() -> void:
 	await $ZapAttack.animation_finished
 	$"Shock (Lyx)".show()
 	$"Shock (Lyx)".play("default")
+	$ShockSfx.play()
 	
 	await $"Shock (Lyx)".animation_finished
 	$ZapAttack.stop()
@@ -30,6 +31,7 @@ func _on_ptsd_shocklevri() -> void:
 	await $ZapAttack.animation_finished
 	$"Shock (Levri)".show()
 	$"Shock (Levri)".play("default")
+	$ShockSfx.play()
 	
 	await $"Shock (Levri)".animation_finished
 	$ZapAttack.stop()
@@ -45,6 +47,7 @@ func _on_ptsd_zapstatic() -> void:
 	await $ZapAttack.animation_finished
 	$"Static".show()
 	$"Static".play("default")
+	$StaticSfx.play()
 	
 	await $"Static".animation_finished
 	$ZapAttack.stop()
@@ -60,6 +63,7 @@ func _on_ptsd_zaprevive() -> void:
 	await $ZapAttack.animation_finished
 	$"Revive (Zap)".show()
 	$"Revive (Zap)".play("default")
+	$ZapReviveSfx.play()
 	
 	await $"Revive (Zap)".animation_finished
 	$ZapAttack.stop()
@@ -88,6 +92,7 @@ func _on_ptsd_breathlesslyx() -> void:
 	await $VortexAttack.animation_finished
 	$"Breathless (Lyx)".show()
 	$"Breathless (Lyx)".play("default")
+	$BreathlessSfx.play()
 	
 	await $"Breathless (Lyx)".animation_finished
 	$VortexAttack.stop()
@@ -103,6 +108,7 @@ func _on_ptsd_breathlesslevri() -> void:
 	await $VortexAttack.animation_finished
 	$"Breathless (Levri)".show()
 	$"Breathless (Levri)".play("default")
+	$BreathlessSfx.play()
 	
 	await $"Breathless (Levri)".animation_finished
 	$VortexAttack.stop()
@@ -116,6 +122,7 @@ func _on_ptsd_incorporeal() -> void:
 	$VortexAttack.show()
 	$VortexAttack.play()
 	await $VortexAttack.animation_finished
+	$IncorporealSfx.play()
 	$Timer2.start()
 func _on_timer_2_timeout():
 	$VortexAttack.stop()
@@ -130,6 +137,7 @@ func _on_ptsd_vortexrevive() -> void:
 	await $VortexAttack.animation_finished
 	$"Revive (Vortex)".show()
 	$"Revive (Vortex)".play("default")
+	$VortexReviveSfx.play()
 	
 	await $"Revive (Vortex)".animation_finished
 	$VortexAttack.stop()

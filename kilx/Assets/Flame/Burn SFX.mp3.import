@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bbalhg11jdypq"
+path="res://.godot/imported/Burn SFX.mp3-eaca9e0dfdf73e4ddb7a7814b5d46f35.mp3str"
+
+[deps]
+
+source_file="res://Assets/Flame/Burn SFX.mp3"
+dest_files=["res://.godot/imported/Burn SFX.mp3-eaca9e0dfdf73e4ddb7a7814b5d46f35.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

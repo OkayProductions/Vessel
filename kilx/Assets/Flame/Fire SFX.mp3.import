@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://7ulw7vj54vne"
+path="res://.godot/imported/Fire SFX.mp3-e694a8c3a2aef06e41ecd7733e54c2d5.mp3str"
+
+[deps]
+
+source_file="res://Assets/Flame/Fire SFX.mp3"
+dest_files=["res://.godot/imported/Fire SFX.mp3-e694a8c3a2aef06e41ecd7733e54c2d5.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
