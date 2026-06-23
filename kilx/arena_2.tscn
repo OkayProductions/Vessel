@@ -2758,8 +2758,6 @@ centered = false
 
 [node name="Storm" type="AudioStreamPlayer" parent="."]
 stream = ExtResource("252_prx7m")
-autoplay = true
-parameters/looping = true
 
 [node name="Menu" type="Node2D" parent="."]
 visible = false
@@ -3002,6 +3000,9 @@ centered = false
 [connection signal="zapburnstatus" from="Turns" to="Levri/Spells" method="_on_turns_zapburnstatus"]
 [connection signal="zapshieldoff" from="Turns" to="PTSD" method="_on_turns_zapshieldoff"]
 [connection signal="zapshieldoff" from="Turns" to="PTSD/Spells" method="_on_turns_zapshieldoff"]
+[connection signal="musicstop1" from="Blackscreen" to="." method="_on_blackscreen_musicstop_1"]
+[connection signal="musicstop2" from="BlackscreenLevri2" to="." method="_on_blackscreen_levri_2_musicstop_2"]
+[connection signal="finished" from="Storm" to="." method="_on_storm_finished"]
 [connection signal="cease" from="Menu" to="Levri" method="_on_menu_cease"]
 [connection signal="cease" from="Menu" to="PTSD" method="_on_menu_cease"]
 [connection signal="cease" from="Menu" to="Lyx" method="_on_menu_cease"]

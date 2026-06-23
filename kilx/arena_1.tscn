@@ -2100,8 +2100,6 @@ centered = false
 
 [node name="Fire" type="AudioStreamPlayer" parent="Blackscreen"]
 stream = ExtResource("201_xat6b")
-autoplay = true
-parameters/looping = true
 
 [node name="BlackscreenLevri" type="Sprite2D" parent="."]
 visible = false
@@ -2340,6 +2338,7 @@ centered = false
 [connection signal="heavyguardofflyx" from="Turns" to="Lyx/Spells" method="_on_turns_heavyguardofflyx"]
 [connection signal="levri" from="Turns" to="Turns" method="_on_levri"]
 [connection signal="lyx" from="Turns" to="Turns" method="_on_lyx"]
+[connection signal="finished" from="Blackscreen/Fire" to="Blackscreen" method="_on_fire_finished"]
 [connection signal="firestop" from="BlackscreenLevri" to="Blackscreen" method="_on_blackscreen_levri_firestop"]
 [connection signal="cease" from="Menu" to="Levri" method="_on_menu_cease"]
 [connection signal="cease" from="Menu" to="FlameClaw" method="_on_menu_cease"]

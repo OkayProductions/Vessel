@@ -303,8 +303,6 @@ centered = false
 
 [node name="Choose" type="AudioStreamPlayer" parent="."]
 stream = ExtResource("36_w2p1e")
-autoplay = true
-parameters/looping = true
 
 [connection signal="permissiongranted" from="." to="Battle Button" method="_on_character_select_permissiongranted"]
 [connection signal="next" from="Left Arrow" to="." method="_on_left_arrow_next"]
@@ -315,3 +313,4 @@ parameters/looping = true
 [connection signal="LyxPFP" from="Select Lyx" to="." method="_on_select_lyx_lyx_pfp"]
 [connection signal="timeout" from="Battle Button/Button Timer" to="Battle Button" method="_on_button_timer_timeout"]
 [connection signal="timeout" from="Battle Button/Warning Timer" to="Battle Button" method="_on_warning_timer_timeout"]
+[connection signal="finished" from="Choose" to="." method="_on_choose_finished"]

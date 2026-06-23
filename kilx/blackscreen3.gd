@@ -1,6 +1,9 @@
 extends Sprite2D
 
+signal musicstop1
+
 func _on_venom_king_victory() -> void:
+	emit_signal("musicstop1")
 	self.show()
 	$"Insert Enemy Attack Pose/FlameClawDeathFlash".play()
 	$"Sprite2D/FlameClawDeathFlash".play()

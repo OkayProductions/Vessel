@@ -3178,8 +3178,6 @@ centered = false
 
 [node name="Poison" type="AudioStreamPlayer" parent="."]
 stream = ExtResource("268_ybbhn")
-autoplay = true
-parameters/looping = true
 
 [node name="Menu" type="Node2D" parent="."]
 visible = false
@@ -3528,6 +3526,9 @@ centered = false
 [connection signal="venomkingshieldoff" from="Turns" to="VenomKing/Spells" method="_on_turns_venomkingshieldoff"]
 [connection signal="venomkingshieldoff" from="Turns" to="Goopy" method="_on_turns_venomkingshieldoff"]
 [connection signal="venomkingshieldoff" from="Turns" to="Goober" method="_on_turns_venomkingshieldoff"]
+[connection signal="musicstop1" from="Blackscreen" to="." method="_on_blackscreen_musicstop_1"]
+[connection signal="musicstop2" from="BlackscreenLevri3" to="." method="_on_blackscreen_levri_3_musicstop_2"]
+[connection signal="finished" from="Poison" to="." method="_on_poison_finished"]
 [connection signal="cease" from="Menu" to="Levri" method="_on_menu_cease"]
 [connection signal="cease" from="Menu" to="Lyx" method="_on_menu_cease"]
 [connection signal="cease" from="Menu" to="VenomKing" method="_on_menu_cease"]

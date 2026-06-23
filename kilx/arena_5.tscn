@@ -366,8 +366,6 @@ one_shot = true
 
 [node name="Void" type="AudioStreamPlayer" parent="Floating Staff"]
 stream = ExtResource("26_vsf06")
-autoplay = true
-parameters/looping = true
 
 [node name="LyxLimp" type="CharacterBody2D" parent="."]
 visible = false
@@ -423,4 +421,5 @@ metadata/_edit_lock_ = true
 [connection signal="body_entered" from="Floating Staff" to="Floating Staff" method="_on_body_entered"]
 [connection signal="lyxdone" from="Floating Staff" to="LyxLimp" method="_on_floating_staff_lyxdone"]
 [connection signal="timeout" from="Floating Staff/Timer" to="Floating Staff" method="_on_timer_timeout"]
+[connection signal="finished" from="Floating Staff/Void" to="Floating Staff" method="_on_void_finished"]
 [connection signal="frame_changed" from="Transition" to="." method="_on_transition_frame_changed"]

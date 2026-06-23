@@ -1,11 +1,11 @@
 Arena 1:
-- Lyx's Aid heals 10
-- Lyx takes plus 10 damage
-- Levri's Rush does 10-30 damage
+- Lyx's Aid heals 10 x
+- Lyx takes plus 10 damage x
+- Levri's Rush does 10-30 damage x
 
 Arena 2:
-- Lyx's Giver takes and gives 50
+- Lyx's Giver takes and gives 50 x
 
 Arena 3:
-- Goon moves do 20 damage
+- Goon moves do 20 damage x
 

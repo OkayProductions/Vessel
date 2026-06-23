@@ -55,7 +55,7 @@ offset_left = 392.0
 offset_top = 536.0
 offset_right = 1648.0
 offset_bottom = 611.0
-text = "I know I'm capable. How ironic."
+text = "I know I'm capable. I hate it."
 label_settings = SubResource("LabelSettings_m8i78")
 horizontal_alignment = 1
 

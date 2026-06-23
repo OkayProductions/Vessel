@@ -1,6 +1,9 @@
 extends Sprite2D
 
+signal musicstop1
+
 func _on_ptsd_ptsddeath() -> void:
+	emit_signal("musicstop1")
 	self.show()
 	$"Insert Enemy Attack Pose/FlameClawDeathFlash".play()
 	$"Vortex ded/FlameClawDeathFlash".play()

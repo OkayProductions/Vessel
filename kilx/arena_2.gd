@@ -1,8 +1,19 @@
 extends Node2D
 
+var songfinished := false
+func _process(_delta):
+	if songfinished:
+		$Storm.play()
+	else:
+		pass
+func _on_storm_finished() -> void:
+	songfinished = true
+
 signal start
 
 func _ready():
+	$Storm.play()
+	
 	$Versus.show()
 	$Versus.play()
 	await $Versus.animation_finished
@@ -19,3 +30,12 @@ func _on_lyx_lyxdead() -> void:
 	await $LyxDead.animation_finished
 	$LyxDead.play("LyxDead")
 	
+
+
+func _on_blackscreen_musicstop_1() -> void:
+	songfinished = false
+	$Storm.stop()
+
+func _on_blackscreen_levri_2_musicstop_2() -> void:
+	songfinished = false
+	$Storm.stop()

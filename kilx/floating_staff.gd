@@ -1,9 +1,14 @@
 extends Area2D
 
+var songfinished := false
+func _on_void_finished() -> void:
+	songfinished = true
+
 signal lyxdone
 
 func _ready():
 	$AnimatedSprite2D.play()
+	$Void.play()
 
 func _on_body_entered(_body: Node2D) -> void:
 	emit_signal("lyxdone")
@@ -21,6 +26,9 @@ var clicktwo := false
 var clickthree := false
 
 func _process(_delta):
+	if songfinished:
+		$Void.play()
+	
 	if clickone:
 		if Input.is_action_pressed("Interact"):
 			clickone = false

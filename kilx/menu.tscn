@@ -1,5 +1,6 @@
-[gd_scene load_steps=34 format=3 uid="uid://ct5t73x0egec6"]
+[gd_scene load_steps=35 format=3 uid="uid://ct5t73x0egec6"]
 
+[ext_resource type="Script" uid="uid://dmb6m1jtb1ry5" path="res://mainmenu.gd" id="1_k5x1w"]
 [ext_resource type="Texture2D" uid="uid://bola0agng353n" path="res://Assets/Menu/Menu_20260331122949.jpg" id="2_28d1b"]
 [ext_resource type="Script" uid="uid://cfkjr1dqsumn8" path="res://start.gd" id="3_gd0jp"]
 [ext_resource type="Script" uid="uid://dvq0pjr1n0k6i" path="res://level_select_button.gd" id="4_4ndjb"]
@@ -132,6 +133,10 @@ animations = [{
 size = Vector2(387, 105)
 
 [node name="Menu" type="Node2D"]
+script = ExtResource("1_k5x1w")
+
+[node name="Weighed" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("11_td6mg")
 
 [node name="Menu" type="Sprite2D" parent="."]
 texture = ExtResource("2_28d1b")
@@ -210,11 +215,7 @@ centered = false
 position = Vector2(245.5, 841.5)
 shape = SubResource("RectangleShape2D_oil5j")
 
-[node name="Weighed" type="AudioStreamPlayer" parent="."]
-stream = ExtResource("11_td6mg")
-autoplay = true
-parameters/looping = true
-
+[connection signal="finished" from="Weighed" to="." method="_on_weighed_finished"]
 [connection signal="mouse_entered" from="Start" to="Start" method="_on_mouse_entered"]
 [connection signal="mouse_exited" from="Start" to="Start" method="_on_mouse_exited"]
 [connection signal="mouse_entered" from="Lvl Slct" to="Lvl Slct" method="_on_mouse_entered"]

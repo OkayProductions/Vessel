@@ -1,6 +1,6 @@
 extends Sprite2D
 
-@export var speed = 0.41
+@export var speed = 0.27
 var move := false
 signal end
 
